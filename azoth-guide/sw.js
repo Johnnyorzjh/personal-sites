@@ -1,4 +1,4 @@
-const prefix='azoth-fc133-', version=prefix+'a1918a9139d8';
+const prefix='azoth-fc133-', version=prefix+'864b5e695179';
 const assets=['./','./apple-touch-icon.png','./icon-32.png','./icon-192.png','./icon-512.png','./manifest.webmanifest'];
 const url=p=>new URL(p,self.registration.scope).href;
 const paths=new Set(assets.map(url));
