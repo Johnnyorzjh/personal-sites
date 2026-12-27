@@ -3,12 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f9f9f4">
-<meta name="description" content="宝可梦水银 FC 1.33 中文攻略。搜索支线、道具、精灵和视频，复制金手指，在本机核对游戏版本。">
+<meta name="theme-color" id="themeMeta" content="#f6f8f4">
+<meta name="application-name" content="水银手册">
+<meta name="apple-mobile-web-app-title" content="水银手册">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="宝可梦水银 FC 1.33 中文攻略。查询八座道馆和联盟队伍、精灵分布、视频与金手指。">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>水银手册 · 宝可梦 水银 FC 1.33</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%20shape-rendering%3D%22crispEdges%22%3E%3Cpath%20fill%3D%22%23154b43%22%20d%3D%22M3%204h10v2h6V4h10v2h2v22H19v2h-6v-2H1V6h2Z%22%2F%3E%3Cpath%20fill%3D%22%2354a689%22%20d%3D%22M3%207h10v2h2v17h-2v-1H3Z%22%2F%3E%3Cpath%20fill%3D%22%23fff1c7%22%20d%3D%22M17%209h2V7h10v18H19v1h-2Z%22%2F%3E%3Cpath%20fill%3D%22%23e46a32%22%20d%3D%22M21%206h5v12h-2v-2h-1v2h-2Z%22%2F%3E%3Cpath%20fill%3D%22%23ffedb8%22%20d%3D%22M8%2011h2v3h3v2h-3v3H8v-3H5v-2h3Z%22%2F%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('azoth.133.theme')||'auto'}catch{}</script>
 <style>:root{--ink:#173a36;--teal:#12685c;--muted:#61746e;--soft:#e5f2eb;--paper:#f8f9f4;--line:#dfe5de;--gold:#b65322;--orange:#f68748;--white:#fff;--radius:16px}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
@@ -147,10 +156,177 @@ h2{font-size:20px}.heading{margin-bottom:12px}.chips{gap:7px;margin-bottom:14px}
 @media(max-width:380px){.wrap{width:calc(100% - 24px)}.version{font-size:11px}.hot{gap:10px}.tabs button{gap:4px}.tabs button i{display:none}.tabs #find i{display:flex}.searchbox input::placeholder{font-size:13px}.chips button{padding:6px 9px}.right{gap:10px}.copy i{display:none}.codeblock pre{font-size:13px}.eyebrow{font-size:10px}h1{font-size:27px}.art>svg{height:151px}#useful{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:440px){.chips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.chips button{padding:6px 0;min-height:38px}}
 @media(max-width:310px){.chips{grid-template-columns:repeat(3,minmax(0,1fr))}}
+:root{--paper:#f6f8f4;--ink:#143b38;--muted:#536c68;--teal:#08695f;--line:#dae5df;--card:#fff;--tealfill:#08695f;--surface:#ecf5ef;--shadow:0 2px 3px #16382904,0 6px 16px #16382903;--answer:#344e49;--hero:#fff8e7;--safe-b:env(safe-area-inset-bottom,0px);--safe-t:env(safe-area-inset-top,0px);--radius:16px}
+html{scroll-padding-top:0;-webkit-text-size-adjust:100%;background:var(--paper)}body{min-height:100svh;padding-top:var(--safe-t);padding-inline:env(safe-area-inset-left,0px) env(safe-area-inset-right,0px)}
+button,a,summary{touch-action:manipulation}
+.brand img{border-radius:10px}.top{height:76px}.brand{font-weight:800;letter-spacing:.02em}.right{gap:12px}.version{background:var(--surface);border:none;padding:8px 11px;border-radius:8px}.right #theme{width:42px;height:44px}.right #theme svg{width:21px;height:21px}
+.savedTop{gap:7px}.savedTop span{font-size:12px;font-weight:700;min-width:19px;line-height:19px;color:var(--teal);background:var(--surface);border-radius:6px;padding-inline:4px}
+.hero{height:292px;border-radius:22px}.art{width:83%}.lead{padding:36px 4% 0}.lead p{margin-top:8px}
+#shelf{position:relative;z-index:3;margin-top:-125px}
+.searchbox{margin:0 0 0 4%;width:min(48%,510px);height:55px;padding:0 16px;box-shadow:0 5px 15px #0e2e2b0a;gap:12px}
+.searchbox input{font-size:16px;line-height:1.4;height:100%}.searchbox button{min-width:36px}
+.hot{position:relative;z-index:2;gap:16px;height:70px;padding:0 0 18px min(4%,44px);margin-top:0}.hot button{min-height:40px}.hot button:hover{text-decoration:underline;text-underline-offset:5px}
+.tabs{padding-top:0;gap:38px}.tabs button{height:64px}
+.side,.card,.box{background:var(--card);box-shadow:var(--shadow)}.card.open{border-color:#a7cec3}.card:hover{border-color:#b5cfc7}
+.card.open .question{padding-bottom:13px}.question{gap:6px}.meta b{color:var(--teal)}.meta em{font-style:normal;font-size:12px;font-weight:600;display:inline-block;color:#98521f;border-left:1px solid var(--line);padding-left:9px;margin-left:9px}
+.star,.watched,.video .star,.video .watched{min-width:44px;height:44px}.star svg,.watched svg{width:20px;height:20px}
+.answer{font-size:16px;line-height:1.8;color:var(--answer);letter-spacing:.008em}.answer p+p{margin-top:.68em}.answer .links{margin-top:17px}
+.chips button,.primary,.copy,.links a,.links button,.soft{min-height:42px}.chips button,.searchbox{background:var(--card)}.chips button{color:var(--muted);padding-inline:16px}
+.chips button.active,.primary{background:var(--tealfill);border-color:var(--tealfill);color:white}
+.chips-guides button:last-child:not(.active){color:#98521f;background:#fff4e4;border-color:#f2dbbd}
+.links a,.links button,.soft{background:var(--surface)}.links a:hover,.links button:hover,.soft:hover{filter:brightness(.95)}
+aside{position:static;gap:16px}.verifyLink{background:var(--surface)}.side p,.muted,.meta,.count{color:var(--muted)}
+.row{align-items:flex-start}.note{line-height:1.8}.codecard p,.box p{color:var(--answer)}.codecard p.meta{color:var(--muted);font-size:13px}.codeblock pre{min-width:0;user-select:all;-webkit-user-select:all}.copy{flex-shrink:0}.copy:active,.copy:focus-visible{color:#f8ffee}.copy:disabled{opacity:.6}
+.video .openEp{min-width:0}.video .vidnum{background:var(--surface)}.video .star{margin-left:-4px}.video.done .vTitle{color:var(--muted)}.video .watched.on i svg{fill:var(--tealfill)}
+footer{padding-bottom:calc(36px + var(--safe-b))}footer summary,#backtop{display:flex;align-items:center;min-height:44px}footer summary:before{content:'+';padding-right:7px;font-size:16px}footer details[open] summary:before{content:'−'}
+.deckTop,.medals,.enterLeague,.matchup,.roster li>div{display:flex;justify-content:space-between;align-items:center}
+.deckTop button{font-size:16px;gap:5px;line-height:1.6;font-weight:700}.deckTop button i svg,.enterLeague i svg{width:15px;height:15px}
+.deckTop>span{font-size:13px;color:var(--muted)}
+.medals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 2px;margin:15px -5px 4px}
+.medals button{flex-direction:column;font-size:13px;gap:4px;min-height:44px;line-height:1.35}.medals small{font-size:13px;font-weight:550;color:var(--answer)}
+.medal{flex:none;width:40px;height:40px;display:inline-grid;position:relative;place-items:center;color:var(--h);background:color-mix(in srgb,var(--h) 10%,white);border-radius:13px;border:1px solid color-mix(in srgb,var(--h) 23%,white)}
+.medal svg{height:60%;width:60%;stroke:currentColor;fill:color-mix(in srgb,currentColor 12%,transparent);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.medal.earned{background:var(--h);border-color:var(--h);color:white}
+.medal.earned:after{content:'✓';font:800 10px/14px system-ui;position:absolute;bottom:-5px;right:-4px;width:14px;height:14px;background:#ffe397;color:#593914;border-radius:50%;border:2px solid var(--card);text-align:center}
+.enterLeague{color:var(--teal);border-top:1px solid var(--line);margin:15px 0 -9px;min-height:42px;padding-top:5px;width:100%;font-size:14px}
+.refnote{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 16px}
+.inlineBtn{color:var(--teal);padding-block:4px}
+.battleTitle{margin:20px 0 10px;font-size:16px}
+.battle .question{flex-direction:row;align-items:center;gap:14px}.battle .question strong{font-size:19px;vertical-align:middle}.battle .medal{width:47px;height:47px;border-radius:15px}
+.battle .meta{display:block;margin-top:1px}
+.lvl{font:650 13px ui-monospace,monospace;vertical-align:middle;color:var(--teal);margin-left:12px}
+.tactic{background:var(--surface);padding:13px 15px;border-radius:10px;line-height:1.75}.tactic b{color:var(--teal);margin-right:10px}
+.matchup{margin:10px 0 0}.matchup h3{font-size:16px}.win{color:var(--teal);font-size:14px;min-height:44px}.win[aria-pressed=true] i svg{fill:var(--tealfill);stroke:white}
+.roster{padding:0;margin:0;list-style:none}.roster li{padding:10px 0;border-top:1px solid var(--line);font-size:15px}.roster .level{font:600 13px ui-monospace,monospace;color:var(--teal);margin-left:8px}.held{margin-left:auto;color:var(--muted);font-size:13px}
+.roster li .moves{justify-content:flex-start;gap:5px 14px;font-size:14px;color:var(--muted);line-height:1.55;flex-wrap:wrap;margin-top:3px}
+.battle .links{margin-top:6px}
+#spotlight{display:none}
+@media(hover:hover){.medals button:hover .medal{transform:translateY(-3px);transition:.15s}.medals button:hover small{color:var(--teal)}.star:hover{color:#be720e}.qa>.star:hover,.watched:hover{background:var(--surface);border-radius:50%}}
+@media(max-width:940px) and (min-width:761px){.lead{width:62%}.tabs{gap:24px}.tabs button{height:57px}.wrap{width:94%}.chips button{padding-inline:12px}main.wrap{gap:18px;grid-template-columns:minmax(0,1fr) 228px}.question{padding:15px 82px 15px 16px}.qa>.star{right:5px}.battle .question{gap:10px}.hero{height:274px}.art{width:88%}.lead{padding-top:30px}#shelf{margin-top:-114px}.searchbox{height:51px}.hot{height:63px}.medal{width:36px;height:36px}}
+@media(max-width:760px){
+ :root{--gutter:16px}
+ html{scroll-padding-bottom:calc(80px + var(--safe-b))}body{padding-bottom:calc(68px + var(--safe-b))}
+ .wrap{width:calc(100% - var(--gutter)*2)}
+ .top{height:61px}.brand{font-size:18px;gap:9px}.brand img{width:32px;height:32px;border-radius:9px}.version{font-size:11px;padding:6px 8px}.right{gap:5px}.right #theme{width:41px}.savedTop{font-size:14px;gap:4px}
+ .hero{height:160px;border-radius:17px}.art{inset:0 0 auto auto;height:100%;width:100%}.art>svg{height:100%;min-width:100%;width:auto}.lead{padding:24px 0 0 5.1%}.eyebrow{font-size:10px;letter-spacing:.6px}.eyebrow span{width:7px;height:7px}
+ .art:after{background:linear-gradient(90deg,#fff8e7 0%,#fff8e7d9 22%,transparent 69%),linear-gradient(0deg,#fff8e798,transparent 25%)}
+ h1{margin-top:9px;font-size:clamp(28px,7.9vw,40px);text-shadow:1px 1px #fff7df;letter-spacing:.01em}
+ #shelf{position:sticky;top:var(--safe-t);margin-top:-43px;z-index:9;padding-block:7px;background:transparent;pointer-events:none}
+ #shelf:before{content:'';position:absolute;inset:calc(-1 * var(--safe-t)) 0 0;z-index:-1;pointer-events:none}
+ #shelf.stuck:before{background:color-mix(in srgb,var(--paper) 93%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+ .searchbox{pointer-events:auto;margin:0 12px;width:auto;height:48px;border-radius:14px;box-shadow:0 3px 9px #152b2210;padding-inline:13px;transition:margin .15s ease-out}
+ #shelf.stuck .searchbox,body:not([data-tab=guides]) .searchbox{margin-inline:0}
+ .searchbox input::placeholder{font-size:14px}
+ .hot{margin:0 auto;height:43px;justify-content:center;gap:0;padding:0 0 4px;color:var(--muted);font-size:12px}.hot button{padding:0 clamp(10px,3.6vw,21px);min-height:42px;font-size:14px;position:relative;color:var(--teal)}.hot span{margin-right:5px}
+ .hot button+button:before{content:'';width:1px;height:12px;position:absolute;left:0;background:var(--line)}
+ body:not([data-tab=guides]) .hero,body:not([data-tab=guides]) .hot,body.searching .hot{display:none}
+ body:not([data-tab=guides]) #shelf{margin-top:-5px}
+ #bar{position:fixed;inset:auto 0 0;z-index:11;padding:0 env(safe-area-inset-right,0px) var(--safe-b) env(safe-area-inset-left,0px);background:color-mix(in srgb,var(--card) 92%,transparent);border-top:1px solid var(--line);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 -5px 18px #15362c06}
+ .tabs{width:100%;border:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:3px 6px}
+ .tabs button{flex-direction:column;height:58px;gap:3px;font-size:12px;font-weight:500;line-height:1.3;color:var(--muted)}
+ .tabs button i{display:flex;width:48px;height:28px;border-radius:13px}
+ .tabs button i svg{width:21px;height:21px}
+ .tabs button[aria-pressed=true] i{background:var(--surface);color:var(--teal)}
+ .tabs button[aria-pressed=true] i svg{stroke-width:2.2}
+ .tabs button[aria-pressed=true]:after,.tabs #find,.tabs #find i{display:none}
+ #toast{bottom:calc(85px + var(--safe-b))}
+ main.wrap{padding:11px 0 22px;min-height:46svh}
+ .heading{margin-bottom:11px}.count{font-size:13px}
+ .chips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin-bottom:14px}
+ .chips-guides{grid-template-columns:repeat(7,minmax(0,1fr))}.chips-battles{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .chips button{padding:0;min-height:40px;font-size:14px;line-height:1.3;border-radius:11px}
+ .question{padding:16px 76px 16px 15px;gap:6px}.question strong{font-size:17px;line-height:1.52}.question>i{right:48px}
+ .qa>.star{top:50%;transform:translateY(-50%);right:2px}.qa.open>.star{top:17px;transform:none}.battle.open>.star{top:18px}
+ .answer{font-size:16px;line-height:1.78}.links{gap:7px}.links a,.links button{font-size:13px;min-height:41px;padding:6px 10px}
+ .card{scroll-margin-top:calc(var(--safe-t) + 73px);border-radius:15px}
+ .codeblock{align-items:flex-start}.codeblock pre{padding:7px 0;line-height:1.7;max-height:148px}.copy{padding-inline:9px;min-height:40px}
+ .video{padding-left:11px}.video .star{margin-left:0}.vTitle{font-size:15px}.video .openEp{gap:10px}.video .vidnum{padding:11px 5px;font-size:13px}
+ .badgeSide{display:none}#spotlight:not(:empty){display:block;margin:0 0 19px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:11px 13px 10px;box-shadow:var(--shadow)}
+ .medals{grid-template-columns:repeat(8,minmax(0,1fr));gap:0;margin:4px -5px 0}.deckTop button{font-size:16px}.deckTop>span{font-size:12px}
+ .medal{width:clamp(30px,8.65vw,42px);height:auto;aspect-ratio:1;border-radius:10px}
+ .battle .medal{width:42px;height:42px;border-radius:13px}.battle .question strong{font-size:17px}.battle .question{gap:12px}
+ .battle .lvl{font-size:12px;margin-left:9px}.battle .meta{font-size:13px}.tactic{padding:11px 13px;font-size:15px}
+ .matchup h3{font-size:15px}.roster li>div.moves{font-size:14px;gap:5px 11px}
+ footer{padding:15px 0 26px}#useful a{min-height:44px}
+}
+@media(max-width:370px){
+ :root{--gutter:12px}.version{display:none}.hero{height:143px}.lead{padding:19px 0 0 15px}.hot button{font-size:13px;padding-inline:10px}.searchbox{margin:0 8px}.searchbox input::placeholder{font-size:13px}
+ .chips{gap:4px}.chips button{font-size:13px}.chips-guides button{font-size:12.5px}.meta em{padding-left:6px;margin-left:6px}
+ .question{padding-left:13px}.question strong{font-size:16px}.qa .answer,.codecard{padding-inline:13px}.lvl{display:inline-block}
+ .battle .medal{width:36px;height:36px}.battle .question{gap:8px}.battle .lvl{font-size:11px;margin-left:6px}
+ .copy{padding-inline:6px}.codeblock{padding-inline:8px}.codeblock pre{font-size:12.8px}
+}
+@media(max-width:340px){
+ .medal{width:27px}.battle .medal{display:none}
+ .video .openEp{gap:6px}.video .star,.video .watched{min-width:40px}
+ .links a,.links button{padding-inline:8px}.tactic{font-size:14px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ .hero,.hot{display:none}body #shelf{margin:0}#bar .tabs button{height:42px;flex-direction:row;font-size:14px;gap:5px}.tabs button i{width:30px}
+ body{padding-bottom:45px}
+}
+:root[data-palette=dark]{color-scheme:dark;--paper:#0e1e20;--ink:#edf6f0;--muted:#a3b9b6;--teal:#80dfca;--line:#2d4646;--card:#172d2e;--surface:#203d3b;--tealfill:#126b61;--answer:#d5e5df;--shadow:none}
+:root[data-palette=dark] .hero{background:#122b2e;border-color:#2a4849}
+:root[data-palette=dark] .art>svg{filter:brightness(.67) hue-rotate(22deg) saturate(.85)}
+:root[data-palette=dark] .art:after{background:linear-gradient(90deg,#122b2e 0%,#122b2edb 26%,transparent 72%)}
+:root[data-palette=dark] h1{color:#f0fcf4;text-shadow:0 1px 4px #143837}
+:root[data-palette=dark] .lead p,:root[data-palette=dark] .hot{color:#cce8e0}
+:root[data-palette=dark] .eyebrow,:root[data-palette=dark] .meta b.rare,:root[data-palette=dark] .meta em{color:#fac184}
+:root[data-palette=dark] .card.open,:root[data-palette=dark] .verifyLink,:root[data-palette=dark] .searchbox,:root[data-palette=dark] .card:hover{border-color:#39605b}
+:root[data-palette=dark] .medal:not(.earned){background:color-mix(in srgb,var(--h) 28%,#192b2d);color:color-mix(in srgb,var(--h) 47%,white);border-color:color-mix(in srgb,var(--h) 55%,#143635)}
+:root[data-palette=dark] .hot button,:root[data-palette=dark] .win,:root[data-palette=dark] .watched.on,:root[data-palette=dark] #verdict.good{color:var(--teal)}
+:root[data-palette=dark] .meter{background:var(--line)}
+:root[data-palette=dark] .codeblock{background:#0e2123}
+:root[data-palette=dark] .note,:root[data-palette=dark] .chips-guides button:last-child:not(.active){background:#3b3027;color:#ffd299;border-color:#675341}
+:root[data-palette=dark] .note.info{color:#cdf3df;background:var(--surface);border-color:#36594a}
+:root[data-palette=dark] .star,:root[data-palette=dark] .watched,:root[data-palette=dark] input::placeholder,:root[data-palette=dark] .tabs button:not([aria-pressed=true]),:root[data-palette=dark] .empty{color:var(--muted)}
+:root[data-palette=dark] #verdict.bad{color:#ffbb9f}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.tabs{border-color:var(--line)}
+.battle .question{justify-content:flex-start}
+.battle .question>span:not(.medal){flex:1;min-width:0}
+body[data-tab=battles] .deckTop button{color:var(--teal)}
+.roster li .moves{letter-spacing:0}
+#transfer{scroll-margin-top:92px}
+#transfer h3{margin-bottom:6px}
+#transfer input{margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:16px/1.5 ui-monospace,monospace;background:var(--paper)}
+#transfer input:focus{border-color:var(--teal)}
+#transfer .links{margin-top:9px}
+#transfer p:last-child:empty{display:none}
+.box .inlineBtn{font-size:14px}
+@media(min-width:761px){
+ :root[data-palette=dark] .art:after{background:linear-gradient(90deg,#122b2e 0%,#122b2e 24%,#122b2eec 32%,#122b2e8c 50%,transparent 76%)}
+ .hero .lead{padding-top:30px}
+ .hero .lead p{margin-top:5px}
+ .hero + #shelf{margin-top:-119px}
+ .hot{height:64px;padding-bottom:12px}
+}
+@media(max-width:760px){
+ .tabs{gap:0}
+ .tabs button{width:100%;white-space:nowrap}
+ .battle .question{padding-right:72px}
+ .searchbox{transition:none}
+ #shelf.stuck .searchbox{height:47px}
+ .chips-guides button,.medals button{position:relative}
+ .chips-guides button:after,.medals button:after{position:absolute;content:'';inset:-2px}
+ #theme,.brand{min-height:44px}
+ .note .inlineBtn,.refnote .inlineBtn{min-height:40px}
+ .note button{min-height:35px}
+ .note.info{padding:12px 14px}
+ .answer p,.tactic,.note,.box p{text-wrap:pretty}
+}
+@media(max-height:520px) and (min-width:761px){
+ body .hero + #shelf{margin-top:8px}.searchbox{margin-left:0;width:100%}
+}
 </style>
 </head>
-<body>
-<header class="top wrap"><button class="brand" data-page="guides" aria-label="水银手册首页"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#154b43" d="M3 4h10v2h6V4h10v2h2v22H19v2h-6v-2H1V6h2Z"/><path fill="#54a689" d="M3 7h10v2h2v17h-2v-1H3Z"/><path fill="#fff1c7" d="M17 9h2V7h10v18H19v1h-2Z"/><path fill="#e46a32" d="M21 6h5v12h-2v-2h-1v2h-2Z"/><path fill="#ffedb8" d="M8 11h2v3h3v2h-3v3H8v-3H5v-2h3Z"/></svg><span>水银手册</span></button><div class="right"><button data-page="tools" id="topVer" class="version">FC 1.33</button><button class="savedTop" data-page="saved"><i data-ico="star"></i>收藏 <span id="starTotal">0</span></button></div></header>
+<body data-tab="guides">
+<header class="top wrap">
+<button class="brand" data-page="guides" aria-label="水银手册首页"><img src="./apple-touch-icon.png" alt="" width="36" height="36"><span>水银手册</span></button>
+<div class="right">
+<button data-page="tools" id="topVer" class="version">FC 1.33</button>
+<button id="theme" aria-label="切换外观"><i data-ico="moon"></i></button>
+<button class="savedTop" data-page="saved"><i data-ico="star"></i>收藏 <span id="starTotal" hidden>0</span></button></div></header>
 <div class="wrap hero">
 <div class="art"><svg aria-hidden="true" preserveAspectRatio="xMaxYMid slice" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 200" shape-rendering="crispEdges">
 <defs>
@@ -353,29 +529,39 @@ h2{font-size:20px}.heading{margin-bottom:12px}.chips{gap:7px;margin-bottom:14px}
 </svg>
 </div>
 <div class="lead">
-<div class="eyebrow"><span></span> JOHTO　/　冒险指南</div>
+<div class="eyebrow"><span></span> JOHTO　/　城都地区</div>
 <h1>宝可梦 水银</h1>
-<p>从若叶镇出发，查路线、找精灵、领道具。</p>
-<div class="searchbox"><i data-ico="search"></i><input type="search" aria-label="全站搜索" placeholder="搜索精灵、地点、道具或金手指" id="q" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"><button id="clear" aria-label="清除搜索" hidden><i data-ico="close"></i></button><kbd>/</kbd></div>
-<div class="hot">常查 <button data-query="大师球">大师球</button><button data-query="圆陆鲨">圆陆鲨</button><button data-query="必闪">必闪</button><button data-query="进化">进化</button></div>
+<p>从若叶镇出发，查路线、找搭档、收集徽章。</p>
 </div></div>
-<nav id="bar"><div class="wrap tabs"><button data-page="guides"><i data-ico="book"></i>攻略</button><button data-page="cheats"><i data-ico="bolt"></i>金手指</button><button data-page="videos"><i data-ico="play"></i>视频</button><button data-page="tools"><i data-ico="box"></i>工具</button><button id="find" aria-label="返回搜索框"><i data-ico="search"></i></button></div></nav>
+<div id="shelf"><div class="wrap">
+<div class="searchbox"><i data-ico="search"></i><input type="search" aria-label="全站搜索" placeholder="搜精灵、馆主、道具、金手指…" id="q" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"><button id="clear" aria-label="清除搜索" hidden><i data-ico="close"></i></button><kbd>/</kbd></div>
+</div></div>
+<div class="wrap hot"><span>常查</span><button data-query="圆陆鲨">圆陆鲨</button><button data-query="大师球">大师球</button><button data-query="必闪">必闪</button><button data-query="碎岩">碎岩</button></div>
+<nav id="bar" aria-label="手册导航"><div class="wrap tabs">
+<button data-page="guides"><i data-ico="book"></i>攻略</button>
+<button data-page="battles"><i data-ico="badge"></i>对战</button>
+<button data-page="cheats"><i data-ico="bolt"></i>金手指</button>
+<button data-page="videos"><i data-ico="play"></i>视频</button>
+<button data-page="tools"><i data-ico="box"></i>工具</button>
+<button id="find" aria-label="返回搜索框"><i data-ico="search"></i></button></div></nav>
 <main class="wrap">
 <section id="main">
-<div id="content"></div>
+<div id="spotlight"></div><div id="content"></div>
 <noscript>请在浏览器中启用 JavaScript 以搜索本站，或打开<a href="https://sum-light.github.io/azoth-wiki/">水银百科</a>。</noscript>
 </section>
 <aside id="aside">
-<div class="side"><div class="sidehead"><h3>旅途进度</h3><i data-ico="flag"></i></div>
+<div class="side badgeSide" id="badges"></div>
+<div class="side"><div class="sidehead"><h3>视频进度</h3><i data-ico="flag"></i></div>
 <p class="muted" id="progress"></p><div class="meter"><div id="fill"></div></div><button data-page="videos" id="next"></button></div>
 <div class="side"><h3>水银百科</h3><div id="useful"></div></div>
 <button class="side verifyLink" data-page="tools"><i data-ico="check"></i><div><h3>核对游戏版本</h3><p class="muted">本地识别 FC 1.33 文件</p></div><i data-ico="right"></i></button>
 </aside>
 </main>
 <div class="wrap"><footer><details><summary>资料来源与开源许可</summary>
-<p>独立整理的非官方攻略，更新于 2026 年 12 月 27 日。本站不提供游戏文件。收藏与观看标记仅保存在当前浏览器，清除网站数据会丢失。</p>
+<p>独立整理的非官方攻略，更新于 2026 年 12 月 27 日。本站不提供游戏文件。收藏、对战与观看进度仅保存在当前浏览器或主屏幕应用，清除网站数据会丢失。</p>
 <p><a href="https://sum-light.github.io/azoth-wiki/news/">水银百科与制作组公告</a>　<a href="https://www.bilibili.com/video/BV1Bqad6TEm1/">靖宇rainy 的流程视频</a>　<a href="https://manicemu.site/zh-cn/guides/cheats/">Manic EMU 指南</a></p>
 <p>版本专用码依据 <a href="https://github.com/g0dw5/gen3-save-editor/blob/main/CHANGELOG.md">Gen III ROM Hack Editor 0.3.1</a> 的 FC 1.33 版本数据整理。<a href="https://github.com/g0dw5/gen3-save-editor/blob/main/crates/gen3-core/src/cheats.rs">生成规则</a>　<a href="https://github.com/g0dw5/gen3-save-editor/blob/main/docs/cheats.md">使用说明</a>　<a href="https://www.bilibili.com/video/BV1zb4F6qEnq/">社区代码来源</a>　<a href="https://github.com/mgba-emu/mgba/blob/master/src/gba/cheats/codebreaker.c">CodeBreaker 格式</a></p>
+<p>对战资料参考 <a href="https://github.com/RiFa-Innovation/pkmn-azoth-translation/blob/main/docs/guide/walkthrough.html#L303-L337">RiFa 英文城都攻略</a>，用<a href="https://sum-light.github.io/azoth-wiki/locations/content/">水银百科对战表</a>复核各队等级、携带物与招式。中文打法建议按队伍配置整理，未收录 River Edition 专属内容。</p>
 <pre>MIT License
 
 Copyright (c) 2026 gen3-save-editor contributors
@@ -432,10 +618,14 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 !function(){var t="input is invalid type",r="object"==typeof window,e=r?window:{};e.JS_MD5_NO_WINDOW&&(r=!1);var i="undefined"!=typeof WorkerGlobalScope&&"undefined"!=typeof self&&self instanceof WorkerGlobalScope,s=!e.JS_MD5_NO_NODE_JS&&!r&&"object"==typeof process&&process.versions&&process.versions.node;s?e=global:i&&(e=self);var h=!e.JS_MD5_NO_COMMON_JS&&"object"==typeof module&&module.exports,n="function"==typeof define&&define.amd,o=!e.JS_MD5_NO_ARRAY_BUFFER&&"undefined"!=typeof ArrayBuffer,a="0123456789abcdef".split(""),f=[128,32768,8388608,-2147483648],u=[0,8,16,24],y=["hex","array","digest","arrayBuffer"];y.push("buffer"),y.push("base64");var c,p="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".split(""),d=[];if(o){var l=new ArrayBuffer(68);c=new Uint8Array(l),d=new Uint32Array(l)}var b=Array.isArray;!e.JS_MD5_NO_NODE_JS&&b||(b=function(t){return"[object Array]"===Object.prototype.toString.call(t)});var v=o?ArrayBuffer.isView:null;!o||!e.JS_MD5_NO_ARRAY_BUFFER_IS_VIEW&&v||(v=function(t){return"object"==typeof t&&t.buffer&&t.buffer.constructor===ArrayBuffer});var w=function(r){var e=typeof r;if("string"===e)return[r,!0];if("object"!==e||null===r)throw new Error(t);if(o&&r.constructor===ArrayBuffer)return[new Uint8Array(r),!1];if(b(r))return[r,!1];if(!o||!v(r))throw new Error(t);return[new Uint8Array(r.buffer,r.byteOffset,r.byteLength),!1]},A=function(t){return function(r){return new g(!0).update(r)[t]()}},_=function(r){var i=require("crypto"),s=require("buffer").Buffer,h=s.from;!e.JS_MD5_NO_BUFFER_FROM&&h||(h=function(t){return new s(t)});return function(e){if("string"==typeof e)return i.createHash("md5").update(e,"utf8").digest("hex");if(null==e)throw new Error(t);return e.constructor===ArrayBuffer?e=new Uint8Array(e):o&&v(e)&&e.constructor!==s&&(e=new Uint8Array(e.buffer,e.byteOffset,e.byteLength)),b(e)||v(e)||e.constructor===s?i.createHash("md5").update(h(e)).digest("hex"):r(e)}},B=function(t){return function(r,e){return new O(r,!0).update(e)[t]()}};function g(t){if(t)d[0]=d[16]=d[1]=d[2]=d[3]=d[4]=d[5]=d[6]=d[7]=d[8]=d[9]=d[10]=d[11]=d[12]=d[13]=d[14]=d[15]=0,this.blocks=d,this.buffer8=c;else if(o){var r=new ArrayBuffer(68);this.buffer8=new Uint8Array(r),this.blocks=new Uint32Array(r)}else this.blocks=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];this.h0=this.h1=this.h2=this.h3=this.start=this.bytes=this.hBytes=0,this.finalized=this.hashed=!1,this.first=!0}function O(t,r){var e,i=w(t);if(t=i[0],i[1]){var s,h,n=[],o=t.length,a=0;for(e=0;e<o;++e)(s=t.charCodeAt(e))<128?n[a++]=s:s<2048?(n[a++]=192|s>>>6,n[a++]=128|63&s):s<55296||s>=57344?(n[a++]=224|s>>>12,n[a++]=128|s>>>6&63,n[a++]=128|63&s):s<56320&&(h=t.charCodeAt(e+1))>=56320&&h<57344?(++e,s=65536+((1023&s)<<10|1023&h),n[a++]=240|s>>>18,n[a++]=128|s>>>12&63,n[a++]=128|s>>>6&63,n[a++]=128|63&s):(n[a++]=239,n[a++]=191,n[a++]=189);t=n}t.length>64&&(t=new g(!0).update(t).array());var f=[],u=[];for(e=0;e<64;++e){var y=t[e]||0;f[e]=92^y,u[e]=54^y}g.call(this,r),this.update(u),this.oKeyPad=f,this.inner=!0,this.sharedMemory=r}g.prototype.update=function(t){if(this.finalized)throw new Error("finalize already called");var r=w(t);t=r[0];for(var e,i,s,h=r[1],n=0,a=t.length,f=this.blocks,y=this.buffer8;n<a;){if(this.hashed&&(this.hashed=!1,f[0]=f[16],f[16]=f[1]=f[2]=f[3]=f[4]=f[5]=f[6]=f[7]=f[8]=f[9]=f[10]=f[11]=f[12]=f[13]=f[14]=f[15]=0),h)if(o)for(s=this.start;n<a&&s<64;++n)(e=t.charCodeAt(n))<128?y[s++]=e:e<2048?(y[s++]=192|e>>>6,y[s++]=128|63&e):e<55296||e>=57344?(y[s++]=224|e>>>12,y[s++]=128|e>>>6&63,y[s++]=128|63&e):e<56320&&(i=t.charCodeAt(n+1))>=56320&&i<57344?(++n,e=65536+((1023&e)<<10|1023&i),y[s++]=240|e>>>18,y[s++]=128|e>>>12&63,y[s++]=128|e>>>6&63,y[s++]=128|63&e):(y[s++]=239,y[s++]=191,y[s++]=189);else for(s=this.start;n<a&&s<64;++n)(e=t.charCodeAt(n))<128?f[s>>>2]|=e<<u[3&s++]:e<2048?(f[s>>>2]|=(192|e>>>6)<<u[3&s++],f[s>>>2]|=(128|63&e)<<u[3&s++]):e<55296||e>=57344?(f[s>>>2]|=(224|e>>>12)<<u[3&s++],f[s>>>2]|=(128|e>>>6&63)<<u[3&s++],f[s>>>2]|=(128|63&e)<<u[3&s++]):e<56320&&(i=t.charCodeAt(n+1))>=56320&&i<57344?(++n,e=65536+((1023&e)<<10|1023&i),f[s>>>2]|=(240|e>>>18)<<u[3&s++],f[s>>>2]|=(128|e>>>12&63)<<u[3&s++],f[s>>>2]|=(128|e>>>6&63)<<u[3&s++],f[s>>>2]|=(128|63&e)<<u[3&s++]):(f[s>>>2]|=239<<u[3&s++],f[s>>>2]|=191<<u[3&s++],f[s>>>2]|=189<<u[3&s++]);else if(o)for(s=this.start;n<a&&s<64;++n)y[s++]=t[n];else for(s=this.start;n<a&&s<64;++n)f[s>>>2]|=t[n]<<u[3&s++];this.lastByteIndex=s,this.bytes+=s-this.start,s>=64?(this.start=s-64,this.hash(),this.hashed=!0):this.start=s}return this.bytes>4294967295&&(this.hBytes+=this.bytes/4294967296|0,this.bytes=this.bytes%4294967296),this},g.prototype.finalize=function(){if(!this.finalized){this.finalized=!0;var t=this.blocks,r=this.lastByteIndex;t[r>>>2]|=f[3&r],r>=56&&(this.hashed||this.hash(),t[0]=t[16],t[16]=t[1]=t[2]=t[3]=t[4]=t[5]=t[6]=t[7]=t[8]=t[9]=t[10]=t[11]=t[12]=t[13]=t[14]=t[15]=0),t[14]=this.bytes<<3,t[15]=this.hBytes<<3|this.bytes>>>29,this.hash()}},g.prototype.hash=function(){var t,r,e,i,s,h,n=this.blocks;this.first?r=((r=((t=((t=n[0]-680876937)<<7|t>>>25)-271733879|0)^(e=((e=(-271733879^(i=((i=(-1732584194^2004318071&t)+n[1]-117830708)<<12|i>>>20)+t|0)&(-271733879^t))+n[2]-1126478375)<<17|e>>>15)+i|0)&(i^t))+n[3]-1316259209)<<22|r>>>10)+e|0:(t=this.h0,r=this.h1,e=this.h2,r=((r+=((t=((t+=((i=this.h3)^r&(e^i))+n[0]-680876936)<<7|t>>>25)+r|0)^(e=((e+=(r^(i=((i+=(e^t&(r^e))+n[1]-389564586)<<12|i>>>20)+t|0)&(t^r))+n[2]+606105819)<<17|e>>>15)+i|0)&(i^t))+n[3]-1044525330)<<22|r>>>10)+e|0),r=((r+=((t=((t+=(i^r&(e^i))+n[4]-176418897)<<7|t>>>25)+r|0)^(e=((e+=(r^(i=((i+=(e^t&(r^e))+n[5]+1200080426)<<12|i>>>20)+t|0)&(t^r))+n[6]-1473231341)<<17|e>>>15)+i|0)&(i^t))+n[7]-45705983)<<22|r>>>10)+e|0,r=((r+=((t=((t+=(i^r&(e^i))+n[8]+1770035416)<<7|t>>>25)+r|0)^(e=((e+=(r^(i=((i+=(e^t&(r^e))+n[9]-1958414417)<<12|i>>>20)+t|0)&(t^r))+n[10]-42063)<<17|e>>>15)+i|0)&(i^t))+n[11]-1990404162)<<22|r>>>10)+e|0,r=((r+=((t=((t+=(i^r&(e^i))+n[12]+1804603682)<<7|t>>>25)+r|0)^(e=((e+=(r^(i=((i+=(e^t&(r^e))+n[13]-40341101)<<12|i>>>20)+t|0)&(t^r))+n[14]-1502002290)<<17|e>>>15)+i|0)&(i^t))+n[15]+1236535329)<<22|r>>>10)+e|0,r=((r+=((i=((i+=(r^e&((t=((t+=(e^i&(r^e))+n[1]-165796510)<<5|t>>>27)+r|0)^r))+n[6]-1069501632)<<9|i>>>23)+t|0)^t&((e=((e+=(t^r&(i^t))+n[11]+643717713)<<14|e>>>18)+i|0)^i))+n[0]-373897302)<<20|r>>>12)+e|0,r=((r+=((i=((i+=(r^e&((t=((t+=(e^i&(r^e))+n[5]-701558691)<<5|t>>>27)+r|0)^r))+n[10]+38016083)<<9|i>>>23)+t|0)^t&((e=((e+=(t^r&(i^t))+n[15]-660478335)<<14|e>>>18)+i|0)^i))+n[4]-405537848)<<20|r>>>12)+e|0,r=((r+=((i=((i+=(r^e&((t=((t+=(e^i&(r^e))+n[9]+568446438)<<5|t>>>27)+r|0)^r))+n[14]-1019803690)<<9|i>>>23)+t|0)^t&((e=((e+=(t^r&(i^t))+n[3]-187363961)<<14|e>>>18)+i|0)^i))+n[8]+1163531501)<<20|r>>>12)+e|0,r=((r+=((i=((i+=(r^e&((t=((t+=(e^i&(r^e))+n[13]-1444681467)<<5|t>>>27)+r|0)^r))+n[2]-51403784)<<9|i>>>23)+t|0)^t&((e=((e+=(t^r&(i^t))+n[7]+1735328473)<<14|e>>>18)+i|0)^i))+n[12]-1926607734)<<20|r>>>12)+e|0,r=((r+=((h=(i=((i+=((s=r^e)^(t=((t+=(s^i)+n[5]-378558)<<4|t>>>28)+r|0))+n[8]-2022574463)<<11|i>>>21)+t|0)^t)^(e=((e+=(h^r)+n[11]+1839030562)<<16|e>>>16)+i|0))+n[14]-35309556)<<23|r>>>9)+e|0,r=((r+=((h=(i=((i+=((s=r^e)^(t=((t+=(s^i)+n[1]-1530992060)<<4|t>>>28)+r|0))+n[4]+1272893353)<<11|i>>>21)+t|0)^t)^(e=((e+=(h^r)+n[7]-155497632)<<16|e>>>16)+i|0))+n[10]-1094730640)<<23|r>>>9)+e|0,r=((r+=((h=(i=((i+=((s=r^e)^(t=((t+=(s^i)+n[13]+681279174)<<4|t>>>28)+r|0))+n[0]-358537222)<<11|i>>>21)+t|0)^t)^(e=((e+=(h^r)+n[3]-722521979)<<16|e>>>16)+i|0))+n[6]+76029189)<<23|r>>>9)+e|0,r=((r+=((h=(i=((i+=((s=r^e)^(t=((t+=(s^i)+n[9]-640364487)<<4|t>>>28)+r|0))+n[12]-421815835)<<11|i>>>21)+t|0)^t)^(e=((e+=(h^r)+n[15]+530742520)<<16|e>>>16)+i|0))+n[2]-995338651)<<23|r>>>9)+e|0,r=((r+=((i=((i+=(r^((t=((t+=(e^(r|~i))+n[0]-198630844)<<6|t>>>26)+r|0)|~e))+n[7]+1126891415)<<10|i>>>22)+t|0)^((e=((e+=(t^(i|~r))+n[14]-1416354905)<<15|e>>>17)+i|0)|~t))+n[5]-57434055)<<21|r>>>11)+e|0,r=((r+=((i=((i+=(r^((t=((t+=(e^(r|~i))+n[12]+1700485571)<<6|t>>>26)+r|0)|~e))+n[3]-1894986606)<<10|i>>>22)+t|0)^((e=((e+=(t^(i|~r))+n[10]-1051523)<<15|e>>>17)+i|0)|~t))+n[1]-2054922799)<<21|r>>>11)+e|0,r=((r+=((i=((i+=(r^((t=((t+=(e^(r|~i))+n[8]+1873313359)<<6|t>>>26)+r|0)|~e))+n[15]-30611744)<<10|i>>>22)+t|0)^((e=((e+=(t^(i|~r))+n[6]-1560198380)<<15|e>>>17)+i|0)|~t))+n[13]+1309151649)<<21|r>>>11)+e|0,r=((r+=((i=((i+=(r^((t=((t+=(e^(r|~i))+n[4]-145523070)<<6|t>>>26)+r|0)|~e))+n[11]-1120210379)<<10|i>>>22)+t|0)^((e=((e+=(t^(i|~r))+n[2]+718787259)<<15|e>>>17)+i|0)|~t))+n[9]-343485551)<<21|r>>>11)+e|0,this.first?(this.h0=t+1732584193|0,this.h1=r-271733879|0,this.h2=e-1732584194|0,this.h3=i+271733878|0,this.first=!1):(this.h0=this.h0+t|0,this.h1=this.h1+r|0,this.h2=this.h2+e|0,this.h3=this.h3+i|0)},g.prototype.hex=function(){this.finalize();var t=this.h0,r=this.h1,e=this.h2,i=this.h3;return a[t>>>4&15]+a[15&t]+a[t>>>12&15]+a[t>>>8&15]+a[t>>>20&15]+a[t>>>16&15]+a[t>>>28&15]+a[t>>>24&15]+a[r>>>4&15]+a[15&r]+a[r>>>12&15]+a[r>>>8&15]+a[r>>>20&15]+a[r>>>16&15]+a[r>>>28&15]+a[r>>>24&15]+a[e>>>4&15]+a[15&e]+a[e>>>12&15]+a[e>>>8&15]+a[e>>>20&15]+a[e>>>16&15]+a[e>>>28&15]+a[e>>>24&15]+a[i>>>4&15]+a[15&i]+a[i>>>12&15]+a[i>>>8&15]+a[i>>>20&15]+a[i>>>16&15]+a[i>>>28&15]+a[i>>>24&15]},g.prototype.toString=g.prototype.hex,g.prototype.digest=function(){this.finalize();var t=this.h0,r=this.h1,e=this.h2,i=this.h3;return[255&t,t>>>8&255,t>>>16&255,t>>>24&255,255&r,r>>>8&255,r>>>16&255,r>>>24&255,255&e,e>>>8&255,e>>>16&255,e>>>24&255,255&i,i>>>8&255,i>>>16&255,i>>>24&255]},g.prototype.array=g.prototype.digest,g.prototype.arrayBuffer=function(){this.finalize();var t=new ArrayBuffer(16),r=new Uint32Array(t);return r[0]=this.h0,r[1]=this.h1,r[2]=this.h2,r[3]=this.h3,t},g.prototype.buffer=g.prototype.arrayBuffer,g.prototype.base64=function(){for(var t,r,e,i="",s=this.array(),h=0;h<15;)t=s[h++],r=s[h++],e=s[h++],i+=p[t>>>2]+p[63&(t<<4|r>>>4)]+p[63&(r<<2|e>>>6)]+p[63&e];return t=s[h],i+=p[t>>>2]+p[t<<4&63]+"=="},O.prototype=new g,O.prototype.finalize=function(){if(g.prototype.finalize.call(this),this.inner){this.inner=!1;var t=this.array();g.call(this,this.sharedMemory),this.update(this.oKeyPad),this.update(t),g.prototype.finalize.call(this)}};var S=function(){var t=A("hex");s&&(t=_(t)),t.create=function(){return new g},t.update=function(r){return t.create().update(r)};for(var r=0;r<y.length;++r){var e=y[r];t[e]=A(e)}return t}();S.md5=S,S.md5.hmac=function(){var t=B("hex");t.create=function(t){return new O(t)},t.update=function(r,e){return t.create(r).update(e)};for(var r=0;r<y.length;++r){var e=y[r];t[e]=B(e)}return t}(),h?module.exports=S:(e.md5=S,n&&define(function(){return S}))}();
 </script>
 <script>
-const DATA={"guides":[{"title":"开局先开哪些设置？","category":"开荒","area":"若叶镇","answer":"开启「明雷」和「快速战斗」。等级比地图上的野生宝可梦高至少 5 级，就可以在场外快速战胜并拿奖励。\n切换「虚拟时钟」后，可在菜单用「消磨时间」跨到指定时段，别改设备时间。打开任务页按 SELECT 查看进度。","tags":"新手 入门 速度 快速升级 早晨 黄昏 夜晚 调时间 跳过战斗 进度 任务概览","url":"news/","p":1},{"title":"竹兰的 6V 圆陆鲨怎么领？","category":"开荒","area":"配信中心","answer":"先在主线拿到皮丘，正常保存，留一份备份并关闭游戏。进「配信」选竹兰的圆陆鲨，点领取进入水银 HOME。这只 Lv.5 圆陆鲨是固执性格、粗糙皮肤，自带龙之舞。\n网页玩家用同一浏览器读 FC 1.33 网页存档。模拟器玩家导入 .sav 副本。在 HOME 中点选它，再点游戏盒子的空格。\n网页玩家点「保存到浏览器」。模拟器玩家点「保存 HOME 和 SAV」并导回新存档。重开后从标题页继续，别读旧即时档。","tags":"领取 精灵 烈咬陆鲨 地龙 礼物 赠送 梦特 个体值 神秘礼物 开局 下载","url":"distribution/","links":[["水银 HOME","home/"]]},{"title":"小猫怪在哪抓？给少年看完还能留吗？","category":"开荒","area":"29 号道路","answer":"夜晚在 29 号道路草丛里找，遭遇概率 14%，黄昏只有 5%。给短裤少年展示即可，小猫怪可以留下。\n奖励为 3,000 元和 5 个橙橙果。","tags":"小猫怪的耳朵 015 刷钱 赚钱 夜间 夜里","url":"sidequests/015/","links":[["遭遇表","locations/map_3_79/"]],"p":6},{"title":"绿毛虫委托怎么拿 5,000 元？","category":"开荒","area":"吉野市","answer":"进吉野市女孩家接任务，白天到 30 号道路草丛捕捉绿毛虫，概率 20%。交给女孩后可获得 5,000 元和 2 颗经验糖果 XS。\n这次要送出宝可梦，想自己养就多抓一只。","tags":"021 要进化的绿毛虫 赚钱 刷钱 吉野市","url":"sidequests/021/","links":[["30 号道路","locations/map_3_82/"]],"p":6},{"title":"单机怎么让鬼斯通进化成耿鬼？","category":"养成","area":"30 号道路","answer":"找精灵爷爷接「精灵爷爷的实验」，先领 1 根通信电缆。1.33 可以直接领，不必等到第三枚徽章。\n对鬼斯通使用，带进化后的耿鬼回去展示，还能再拿 3 根电缆。","tags":"通信进化 通讯 交换 联机 鬼斯 耿鬼 电线 017","url":"sidequests/017/","links":[["版本公告","news/"]],"p":9},{"title":"遗失的玩偶在哪？怎么拿大师球？","category":"道具","area":"满金市","answer":"到满金地下商业街的玩偶与挂件店接任务。先去游戏城拿皮可西玩偶，交给少爷辨认，听到垃圾桶提示后才开始调查。\n查商业区（57，11）的垃圾桶，拿到卡比玩偶后交回。奖励有大师球、金色王冠和 10,000 元。\n顺路查（57，33）拿银色王冠、（9，53）拿吃剩的东西，每个桶只能领一次。","tags":"剩饭 金冠 银冠 大师球 056 满金地下街 垃圾桶 卡比兽 刷钱 赚钱","url":"sidequests/056/","links":[["商业区地图","locations/map_3_76/"]],"p":20},{"title":"金色王冠在哪用？","category":"养成","area":"桔梗市","answer":"到桔梗市宝可梦中心找阿始。从「阿始的新节目」开始，接着做「阿始的极限秀」与「最后的大哥秀」。\n完成后会拿到金色王冠，并能用金色或银色王冠为 50 级以上宝可梦做极限特训。","tags":"金冠 银冠 银色王冠 个体值 极限训练 031 032 033 6v","url":"sidequests/033/","links":[["第 1 阶段","sidequests/031/"],["第 2 阶段","sidequests/032/"]],"p":33},{"title":"怎样避免通关时把努力值练乱？","category":"养成","area":"游戏设置","answer":"打开将战斗努力值转为羽毛的选项，之后再用羽毛定向培养。携带学习装置时，羽毛数量还会按队伍宝可梦数相乘。\n调整努力值会优先消耗已有的努力药，不足部分用对应羽毛补。快速战斗也有概率掉落羽毛。","tags":"EV 分配 能力值 羽毛 学习装置 练级","url":"news/"},{"title":"除了圆陆鲨，还有哪些 6V 配信？","category":"收集","area":"配信中心","answer":"想要火系可选内敛、猛火的呆火鳄。想要草系可选固执、变换自如的新叶喵。\n另外两只是慎重、大力士的芭瓢虫和内敛、共生的永恒之花花叶蒂。这四只均为 Lv.5、6V。领取后记得移入游戏盒子并保存。","tags":"新叶猫 魔幻假面喵 骨纹巨声鳄 神秘礼物 花叶蒂 梦特 御三家","url":"distribution/","links":[["水银 HOME","home/"]]},{"title":"iPhone 上怎么导入游戏和存档？","category":"开荒","area":"Manic EMU","answer":"主线公告写作 1.3.3，文件常标 1.33。对战塔 3.0 只包含战斗设施。\n在 Manic EMU 选择「导入 → 文件」，选择 .7z 或解压出的 .gba。可先试 mGBA 核心。制作组在 iOS 上推荐 Delta。\n在游戏菜单里正常存档，备份 .sav 后再使用金手指或整理盒子。网页端可从「更多」导出和导入存档。","tags":"iOS 苹果手机 安装 模拟器 不能打开 死机 卡顿 存档 sav GBA 游戏版本","url":"https://manicemu.site/zh-cn/guides/import/","links":[["版本公告","news/"],["核心说明","https://manicemu.site/zh-cn/changelog/"]]},{"title":"金手指怎么加？没有生效怎么办？","category":"开荒","area":"Manic EMU","answer":"先在战斗外正常保存并备份 .sav。在准备页或游戏内打开「金手指编辑」，每次粘贴一组，保存，回列表启用。\nGameShark Advance V1/V2 条目按整组开启，重启后从游戏内存档继续。关闭整组后也要重启。CodeBreaker 的持续守住可在战斗中开启，战后关闭。\n如果没有生效，先停用，确认版本、代码类型和行数。不要用读回旧即时档的方式刷新，也不要将旧版火红的代码混用。","tags":"作弊码 无效 卡死 自动识别 教程 代码 游戏鲨 金手指加","url":"https://manicemu.site/zh-cn/guides/cheats/","links":[["格式说明","https://github.com/g0dw5/gen3-save-editor/blob/main/docs/cheats.md"]]},{"title":"想指定野生精灵、修改性格或背包？","category":"养成","area":"桌面工具","answer":"在电脑上用三代改版修改器打开精确匹配的 FC 1.33 游戏文件。想指定野生种类和等级，点「金手指」选目标再复制整组代码。关闭暂停随机遇敌后才会遇见。\n要改性格、个体值、招式、背包道具或神奇糖果，另载入 .sav 副本，核对差异后导出。工具支持 Apple Silicon Mac 与 Windows，发行包未做商业签名。","tags":"修改器 生成 遇宠 大师球 经验糖果 神奇糖果 无限道具 传送 改精灵 野生指定","url":"https://github.com/g0dw5/gen3-save-editor/blob/main/README.zh-CN.md","links":[["金手指说明","https://github.com/g0dw5/gen3-save-editor/blob/main/docs/cheats.md"]]},{"title":"桐树林祠堂没反应，怎么遇到刺刺耳皮丘？","area":"桐树林","category":"流程","answer":"在若叶镇接下寻找玩伴的委托后，先去吉野市找黄马尾的小黄。夜晚去 29 号道路草丛抓咕咕（25%），带回去给她看。听完线索，把皮丘放进队伍，调查桐树林祠堂并选择放出皮丘，便能收下 Lv.5 刺刺耳皮丘。","tags":"皮丘的旅途 咕咕 小黄 祠堂 没反应","url":"https://sum-light.github.io/azoth-wiki/sidequests/001/","p":6},{"title":"怎么完成「进化之谜」拿月之石？","area":"若叶镇","category":"养成","answer":"去进化研究员的家找女孩，接过她的 Lv.5 皮皮。目标是让她看到皮宝宝，可以在 34 号道路培育屋让皮皮和百变怪产蛋，再把孵出的皮宝宝带回去展示。完成后获得月之石和 4,000 元。","tags":"皮可西 皮宝宝 皮皮 孵蛋 进化石 培育屋","url":"https://sum-light.github.io/azoth-wiki/sidequests/013/","p":7},{"title":"为什么带了小火焰猴还交不了任务？","area":"29 号道路","category":"收集","answer":"「红色火球之谜」会检查捕获地点。按委托提示，周四夜间在 29 号道路开启明雷并播放「神奥之声」，小火焰猴占该广播遭遇池的 20%。带在这里抓的那只给男子看，交任务不受星期和时段限制，奖励金珠 2 个。","tags":"火球 红色火球之谜 神奥 广播 收音机 星期四 烈焰猴 金珠 29号道路","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_79/","p":14},{"title":"神奇糖果、特性胶囊和王冠用多少积分？","area":"吉野市","category":"养成","answer":"在宝可梦中心（6，4）找协会柜台，选择「兑换道具」。PP 提升剂 12 点、神奇糖果 18 点、银色王冠 24 点、特性胶囊 48 点、金色王冠 64 点，均可重复兑换。这里使用协会积分（BracerPoints），「学习招式」另行解锁。","tags":"协会点数 BP 稀有糖果 奇异甜食 大糖 金冠 银冠 金王冠 银王冠 特性切换 刷级","url":"https://sum-light.github.io/azoth-wiki/locations/map_45_0/"},{"title":"护符金币能在哪里拿？","area":"连接洞","category":"道具","answer":"护送同行者穿过连接洞，到入口主洞道下方（25，54）或（26，54）附近完成告别剧情。金币由同行者在告别时赠送，两处坐标对应不同站位，只能领一枚。","tags":"赚钱 刷钱 双倍金钱 护符金币 互连洞 联结洞","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_86/"},{"title":"拉普拉斯什么时候出现，怎么找到水池？","area":"连接洞","category":"收集","answer":"先在入口主洞道（10，46）找收集者接「洞穴深处的回响」。学会冲浪后等到周五，在地下分岔水道找（29，44）的出口，进入深处水池。抓到拉普拉斯后带回去展示，拿潮湿岩石和 4,000 元。","tags":"乘龙 星期五 周五 互连洞 B2F 冲浪 水池","url":"https://sum-light.github.io/azoth-wiki/sidequests/038/","p":70},{"title":"情书交给谁能同时拿红线和讲究眼镜？","area":"桧皮镇","category":"道具","answer":"先在桧皮镇（17，20）找青年领信，再到满金市伊布姐妹的公寓。第一次就交给室内（7，7）的二姐，能拿红线和讲究眼镜。若先送错人，仍能完成任务拿红线，但会失去眼镜。","tags":"传达情书 送信 满金市 伊布五姐妹 孵蛋 遗传 红线 讲究眼镜","url":"https://sum-light.github.io/azoth-wiki/locations/map_50_32/"},{"title":"百变怪在哪抓，什么时候概率高？","area":"34 号道路","category":"养成","answer":"到满金市住宅区南面的 34 号道路，找培育屋旁的草丛。Lv.10–12 百变怪白天和黄昏的遭遇率均为 4%，夜晚升至 14%。抓到后可就近去（17，25）的培育屋配对。","tags":"孵蛋 生蛋 育成屋 寄养屋 百变怪 捕捉 夜晚 34号道路","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_88/"},{"title":"想每天领树果，要准备多少树果汁？","area":"30 号道路","category":"道具","answer":"去树果大叔家接「口渴的大叔」。在满金地下商业街服饰与餐饮区（21，30）进入树果汁店，每瓶 500 元，买齐 30 瓶共需 15,000 元。一次交齐拿 3 个金珠，之后每天回来可领 1 颗树果。","tags":"树果汁 树果店 金珠 每日 口渴的大叔 满金市 30号道路","url":"https://sum-light.github.io/azoth-wiki/sidequests/016/","p":8},{"title":"36 号道路的树怎么移开，碎岩在哪里领？","area":"36 号道路","category":"流程","answer":"击败满金道馆的小茜拿到徽章后，去满金商业区（38，48）的花店领取杰尼龟喷壶，并接下「奇怪的树」。对拦路的树才怪使用喷壶，解决后找附近男子领 HM06 碎岩。回花店向女孩交任务，还能拿树果培育皿。","tags":"胡说树 树才怪 喷水壶 洒水壶 果树 浇水 满金花店 碎岩术 岩碎 36号道路","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_85/","p":16},{"title":"火斑喵的蛋和强制锻炼器怎么拿？","area":"满金市","category":"收集","answer":"在阿罗拉移居家庭公寓接「家乡的味道」，备齐刺角果、椰木果、瓜西果各 5 个，可去花店或周二地下街找。交给老人做出大马拉萨达后，分给住宅区（40，43）的火斑喵，收下蛋。另带一份到亲密度评定人的家给孙女，领取强制锻炼器。","tags":"炽焰咆哮虎 火猫 甜点 孵蛋 大马拉萨达 强制训练器 练努力值 树果","url":"https://sum-light.github.io/azoth-wiki/sidequests/047/","p":19},{"title":"满金游戏城能换哪些宝可梦？","area":"满金市","category":"收集","answer":"拿到代币盒后，到商业区（39，31）的游戏城，找宝可梦兑换柜台。穿山鼠要 500 枚、六尾 1,000 枚、滑滑小子 2,800 枚、木棉球 5,500 枚、Lv.26 宝贝龙 9,999 枚。可重复兑换，队伍或寄存箱要留空位。","tags":"宝贝龙 暴飞龙 暴蝾螈 血翼飞龙 六尾 木棉球 代币 游戏币 兑换","url":"https://sum-light.github.io/azoth-wiki/locations/map_50_20/"},{"title":"正辉送的伊布为什么进化成了仙子伊布？","area":"满金市","category":"养成","answer":"正辉回家后，在住宅区（10，34）进屋，留出队伍空位并答应照顾伊布，可得 Lv.20 伊布。亲密度达到 220 且会妖精招式时，升级会优先进化为仙子伊布。想要太阳伊布或月亮伊布，先忘掉妖精招式，再分别于白天（04:00–20:00）或夜晚升级。水、火、雷、叶、冰五种形态可直接用对应进化石。","tags":"亲密度 月精灵 太阳精灵 月亮伊布 火伊布 叶伊布 冰伊布 水伊布 雷伊布 仙子精灵 正辉 进化","url":"https://sum-light.github.io/azoth-wiki/pokemon/0133_%E4%BC%8A%E5%B8%83/","p":76},{"title":"同步器怎么拿？两只皮皮该选哪只？","area":"满金市","category":"流程","answer":"在正辉家找妹妹接任务，往 43 号道路（35，47）问小诚，再回去报告，跟妹妹去花店和游戏城，最后回正辉家。选一直指着电脑的皮皮，再操作电脑分离。首次选对可拿 25 点协会积分和 10,000 元，选错也能拿同步器。","tags":"消失的正辉 同步器 皮皮 牛奶 电脑 小诚 妹妹 43号道路","url":"https://sum-light.github.io/azoth-wiki/sidequests/064/","p":79},{"title":"阿露福遗迹抓齐 26 种未知图腾后怎么办？","area":"阿露福遗迹","category":"流程","answer":"在遗迹听过神秘电波后，解开 3 间石室的拼图，收齐 26 种字母形态，回研究所向研究员汇报。按石室墙上图案的提示进入秘密房间，再汇报一次。最后找齐「！」和「？」两种符号形态，回去交任务。","tags":"阿尔夫 遗迹 未知图腾 未知图腾笔记 谜题 石板 拼图 收音机 化石 秘密琥珀","url":"https://sum-light.github.io/azoth-wiki/sidequests/034/","p":31},{"title":"探宝器和回家的钥匙在哪里？","area":"缘朱市","category":"道具","answer":"加入协会后，在市内（27，26）接「遗失的钥匙」，接取时就能拿到探宝器。到（63，26）调查隐藏道具，拿到钥匙后交还给委托人，领取 TM56 和经验糖果 S。","tags":"探测器 寻宝器 探宝仪 钥匙 遗失的钥匙 隐藏物品 圆朱市","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_70/","p":41},{"title":"幸运蛋怎么拿？三份外卖分别送到哪里？","area":"浅葱市","category":"养成","answer":"找浅葱市食堂老板接单，每送完一单都要回店再领下一单。第一单去浅葱港口候船室（12，3），第二单去武术修行者的家（8，4），第三单去 40 号水路海滩（29，18）。最后回店领取幸运蛋和 3,000 元。","tags":"练级 刷经验 外卖订单 配送 送餐 港口 武术 40号水路","url":"https://sum-light.github.io/azoth-wiki/sidequests/078/","p":44},{"title":"利欧路的蛋和路卡利欧的 Mega 怎么解锁？","area":"寂静之丘","category":"养成","answer":"在寂静之丘与亚玄同行，完成山顶试炼及合影，队伍留空位，在告别时收下利欧路的蛋。孵出后把亲密度提升到 220，白天（04:00–20:00）升级进化。带进化后的路卡利欧回到山顶修炼区找亚玄，完成对战解锁超级进化波动。","tags":"利欧路 路卡利欧 鲁卡里奥 亚玄的修炼 波导的勇者 超进化 亲密度 白天 孵蛋","url":"https://sum-light.github.io/azoth-wiki/sidequests/092/","p":59}],"codes":[{"key":"catch","title":"野生宝可梦必捕","kind":"捕捉","tags":"必抓 必中 100% 捕获率 抓宠 必捉 捉宠","note":"只对允许捕获的野生目标生效，仍消耗所选的球。","format":"GameShark V1/V2","code":"5204BE71 4866A15C"},{"key":"shiny","title":"普通野生必闪","kind":"捕捉","tags":"异色 闪光 闪光精灵 刷闪 shiny","note":"只影响新遇到的普通野生宝可梦。务必完整粘贴 129 行，若模拟器截断内容，请勿开启。","format":"GameShark V1/V2","code":"8AFC0725 5FBEFF7B\nB1C4A352 C0560B55\n7333D57C 9950D170\n99C56D4D 72589ACE\n5E7CF631 49BD8EE7\nEE1A45F0 1D26D8A6\nEDF5B7EB FDD37632\n12027D00 EDFBB79A\nB8C0F3DA C465E554\n431FE08F 56B49E3A\nF6E68225 5B5DB5BD\n7B7DD610 B2F7BC47\n0E20B789 6DBD0682\nD0197728 D0476AB3\nA999822F BFBFF5B7\n0D8F5E16 6F793DC6\n04EF5C8B FBEBA1BE\nC44A566E BA14C4A3\n6252BF6B 08949DAC\n292F3688 A4C1FAFE\n56ED9447 DFD86955\nBB7518AE 5A61F085\n26B982D8 B0B5722C\nE489D400 E87DEF6B\nBEF4861C 20D7098B\nC38FACE9 C97E78EE\n164EDCE9 AF46BAFE\n6BD7DA8F A90F8D67\n4C104422 6E0F9724\nE3943CE5 19627A77\nDC787BD8 DD9A038E\n63DA04DD 9D10EB7B\n1C1EC12C 6AAACC77\nD8F68156 464997D1\n21C284A3 AC741A37\n6FE9EF37 6F96D16B\n03AF15DA 3AF90078\nB54DD784 49CF0FA3\nFC8CC39E 85792FCF\n4E18C672 934B0DDA\nA9E28C21 1EE85CFA\n3D22955A 8EFE66B3\n72B3AE53 0D0072D0\n591475A6 41F17612\n1F209EEA 3ABB3228\nF8FFDF5B 8F40DFBB\n2A2F6772 B71DFFEC\nA8F43149 160FCBF4\n9089F7BF 06C38E77\n394F6F75 4123047C\nF3636DD6 2231254A\n08393650 EA0F4A74\n33C05243 203897BC\nEC76C66E 97C1CA5D\nC2957053 720A4128\nF6032C5E 97EA71EC\nC86387F4 1C981B10\nD426520E 0E898F14\n9AEF43C1 712A2B49\nB2FD3E2E AB89DDBB\n257AB9D0 D81AF26D\n85E9EF38 C7DF0365\n847C7EFB 4DE670A2\n8EDA33E8 802EE2FB\nF72521A1 F50DD906\n16E0DE4C B2552F8C\nAF6D282F E3057515\n3EB68AFF 10344E5C\n1E8047FE 8AF37511\n7E0DC3BE 047E25F3\n1F74278E 5C5FEB9D\n4C15D048 51F83956\n49CB8444 92F205F4\nAA1FFFEE CC8807CE\nDA5B89AD CF5B638A\n8BF3A599 D96C20DE\n56D5EC4D 8882C313\nDB9E1C75 C951625B\n44081C96 7798A844\n90AECEA2 D7909D29\n1EF0757F CE1F59CC\n2F1F1A84 A9984CEA\n789DB2F8 4A00F830\n58905887 A99D1B9F\n2F35BB1A 579748A8\nF60E3CB9 E66A7096\n4D64910C 627D09B4\nAE59ECA6 AD8234BD\nF8DAE9BE 1D8FD80C\nDC4AE466 66B79730\n508913CE 67165C34\nE522A259 F1D69B8E\n4D09BFFF DC917FF8\n4F46FB0D CD43F82C\nFBDAA0C4 F2FC6242\n71285810 1AACC5F4\n18C1AB69 8C9233B5\nBC86B76F 818DA44A\nD3C72D98 3D0B0266\n1D29A744 9FA406C0\nF1E0D92E 638340DE\n762BCB53 88DAFA51\n9C55F5C3 F8944D81\n3AA790AD 0081FE94\n2185FB3C 7E60E531\nB233AEB7 C624B8F9\nD1A7AF0C A1E53081\n0C8274C0 4975324A\n786FAB66 AAA90B20\n41AA9547 DABA61EA\n7AD0BE56 CBC0CC97\n67030317 BE622AB8\n66F4C3AA 2A23FE11\n472915C3 5B1D2745\n6C08AA74 7E6B371E\n0C376BAE 26029CF9\n7F77A8DF 95A83C3D\n4AC74289 057F5D45\n25246880 F8D63557\nBD17A040 C165A221\n61B2BE3E 0A45D920\n2BFC12AF 40D220AC\n76983884 678F9CC6\n25CE9C63 2ADD7CB6\n157A2B26 2538CD38\n721DCDDA 6CF39C74\nC073D7C6 33C29A56\nD380E870 5C3010DF\n97B713E6 EEFA17D4"},{"key":"pause","title":"暂停随机遇敌","kind":"便利","tags":"不遇怪 免遇敌 走路 骑车 冲浪 无遇敌","note":"行走、骑车和冲浪时暂停随机遇敌。仍可触发钓鱼、碎岩、甜甜香气和剧情战。","format":"GameShark V1/V2","code":"BB50617A 183A08BA"},{"key":"pc","title":"随身电脑","kind":"便利","tags":"仓库 盒子 pc 存取 远程电脑","note":"在能自由行走的地图按 SELECT，临时占用登记道具的快捷键。正常退出电脑后再关码。","format":"GameShark V1/V2","code":"81C7D09C 924EBD21\n649553ED B170C19B\nBCF6CC28 3AF503F0\nDC2E1F2A DBFEB247\nEF59A005 7F9AFC99\nD7AFDE3E AD7C8988\nB7336FE6 EADC3ECA"},{"key":"hatch","title":"快速孵蛋","kind":"培育","tags":"孵化 生蛋 孵蛋 育成屋","note":"将蛋放进队伍后继续走路，加快孵化进度。盒子里的蛋不受影响。","format":"GameShark V1/V2","code":"196E6BF6 8FF1CF0E"},{"key":"egg","title":"相容组合必定产蛋","kind":"培育","tags":"生蛋 孵蛋 产蛋 亲代 孵化 培育屋","note":"在正常检查点生效。先取走已有的蛋，配对不相容时仍不会产蛋。","format":"GameShark V1/V2","code":"A6D80178 3791CE14"},{"key":"protect","title":"己方持续守住","kind":"战斗","tags":"保护 防御 无敌 免伤","note":"拦下原本可被守住的招式。天气伤害、混乱自伤及穿透守住的招式仍生效，联机及伙伴战不要用。","format":"CodeBreaker","code":"A3004F84 0000\n22023E8C 0001\nA3004F84 0000\n22023EAC 0001"},{"key":"bp","title":"BP 100 点","kind":"资源","tags":"BP 点数 积分","note":"玩家分享的原码为 0203B5DE:0064，下方已转为 CodeBreaker 格式。只选一种格式。","format":"CodeBreaker","code":"8203B5DE 0064"},{"key":"coin","title":"游戏币 30,000","kind":"资源","tags":"代币 游戏城 硬币 金币 赌场","note":"游戏币和商店现金分开。玩家分享的原码为 0203B814:7530，下方已转为 CodeBreaker 格式。","format":"CodeBreaker","code":"8203B814 7530"},{"key":"sale","title":"卖出物品时修改金额","kind":"资源","tags":"金钱 无限钱 刷钱 999万 金币 现金","note":"视频标注为 999 万。用廉价物品试卖，异常就立即停用，并还原备份。","format":"CodeBreaker","code":"830050A8 FFFF"}],"videos":[{"p":1,"title":"选初始搭档，迎战小银","kind":"主线","time":"14:52","tags":"开局 若叶镇 御三家 皮丘 劲敌"},{"p":2,"title":"飞行馆与喇叭芽塔路线","kind":"主线","time":"08:20","tags":"桔梗市 生日礼物 飞行道馆 喇叭芽之塔 阿速"},{"p":3,"title":"波克比与大牙狸委托","kind":"支线","time":"01:31","tags":"少女的烦恼 不变之石 若叶镇"},{"p":4,"title":"穿过连接洞，寻找菊草叶和钓竿","kind":"主线","time":"05:35","tags":"御三家 菊叶草 鱼竿"},{"p":5,"title":"虫系馆与呆呆兽传说","kind":"主线","time":"07:54","tags":"桧皮镇 阿笔 虫系道馆 水滴石板"},{"p":6,"title":"桐树林路线与三只精灵的委托","kind":"主线","time":"05:06","tags":"皮丘 小猫怪 绿毛虫 支线"},{"p":7,"title":"收音机、妖精馆与皮皮进化","kind":"主线","time":"06:56","tags":"满金市 妖精道馆 进化之谜 小茜"},{"p":8,"title":"帮大叔解渴，领取每日树果","kind":"支线","time":"01:21","tags":"口渴的大叔 树果汁"},{"p":9,"title":"通信进化与鬼斯任务","kind":"养成","time":"02:54","tags":"通信电缆 通讯电缆 耿鬼 鬼斯通 精灵爷爷 红色碎片"},{"p":10,"title":"训练家学校谜团与大嘴娃","kind":"支线","time":"05:00","tags":"七大不可思议 训练家第一步 帅与可爱"},{"p":11,"title":"塔中修行与毛头小鹰","kind":"收集","time":"01:05","tags":"修行的难题 喇叭芽之塔"},{"p":12,"title":"寻找姆克儿，参加阿始的节目","kind":"支线","time":"01:24","tags":"桔梗市 阿始的新节目"},{"p":13,"title":"桧皮镇到桐树林的委托","kind":"支线","time":"04:18","tags":"桧皮镇 桐树林"},{"p":14,"title":"调查道路上的红色火球","kind":"支线","time":"00:45","tags":"29号道路 红色火球之谜 小火焰猴"},{"p":15,"title":"寻找失约的朋友与一般系特训","kind":"支线","time":"01:53","tags":"满金市 如期未至的朋友 一般属性大师"},{"p":16,"title":"碎岩与拦路树的处理方法","kind":"支线","time":"02:22","tags":"碎岩术 奇怪的树 奇异的树 36号道路 哈欠"},{"p":17,"title":"调整特性、性格与遗传招式","kind":"养成","time":"02:47","tags":"蛋招式 改性格 改特性 遗传技能 孩子一生平安 时拉比"},{"p":18,"title":"自行车与阿球的朝圣行程","kind":"收集","time":"02:14","tags":"单车 头号球迷 钢铁先生"},{"p":19,"title":"火斑喵与强制锻炼器","kind":"养成","time":"01:33","tags":"家乡的味道 故乡的味道 大马拉萨达"},{"p":20,"title":"满金地下街的玩偶和代币盒","kind":"收集","time":"05:55","tags":"遗失的玩偶 大师球 金色王冠 闪耀的一等星 游戏币"},{"p":21,"title":"参加满金市的装扮大会","kind":"支线","time":"03:31","tags":"Cosplay Cos大会 岩铁 8bit"},{"p":22,"title":"刷游戏币与聂梓签名","kind":"收集","time":"03:28","tags":"无限金币 代币 满金市 游戏城"},{"p":23,"title":"平息黑暗洞穴的暴动","kind":"支线","time":"01:39","tags":"狂暴宝可梦 黑暗穴"},{"p":24,"title":"调查公寓绿光与寻找失踪的父亲","kind":"支线","time":"01:48","tags":"满金市 桐树林 玛琳"},{"p":25,"title":"找回过动猿，收集黄色头巾","kind":"收集","time":"05:38","tags":"失散的过动猿 怯场的男友 华丽大赛"},{"p":26,"title":"为美发师寻找时髦精灵","kind":"支线","time":"00:58","tags":"时髦的宝可梦 美发兄弟"},{"p":27,"title":"满金大楼的挖矿与分布工具","kind":"收集","time":"04:32","tags":"满金综合大楼 百货大楼 挖矿套装 挖掘 道路分布器"},{"p":28,"title":"自然公园与极巨喇叭芽","kind":"主线","time":"05:28","tags":"碧绿石板 极巨化"},{"p":29,"title":"夏日祭与走失的小锯鳄","kind":"主线","time":"17:34","tags":"迷路的小锯鳄 小巨鳄 迷途"},{"p":30,"title":"怪力术与冰系馆路线","kind":"主线","time":"06:16","tags":"冰系道馆 卡吉镇 柳伯"},{"p":31,"title":"遗迹收集与化石研究","kind":"收集","time":"07:25","tags":"阿露福遗迹 研究所"},{"p":32,"title":"卡吉镇解谜与地下偶像的委托","kind":"主线","time":"13:27","tags":"闪耀的电波 闪耀的暗影 爱"},{"p":33,"title":"阿始的后续节目与金色王冠","kind":"养成","time":"04:38","tags":"极限特训 极限秀 最后的大哥秀 金冠"},{"p":34,"title":"解锁超级进化与潮旋","kind":"主线","time":"03:31","tags":"Mega 进化 钥石 漩涡 寻找百合"},{"p":35,"title":"追查超级进化失控事件（一）","kind":"支线","time":"03:58","tags":"失控超级进化 1 Mega"},{"p":36,"title":"大食花的超级进化路线","kind":"养成","time":"01:36","tags":"痛苦的大食花 Mega 桔梗市"},{"p":37,"title":"灯塔救援与攀岩路线","kind":"主线","time":"19:15","tags":"浅葱市 雷电石板 攀岩术"},{"p":38,"title":"钢系馆挑战超级大钢蛇","kind":"主线","time":"03:07","tags":"钢系道馆 Mega"},{"p":39,"title":"格斗馆挑战与飞翔解锁","kind":"主线","time":"02:03","tags":"格斗道馆 Mega 姆克鹰 飞空术"},{"p":40,"title":"送信与追查假货商人","kind":"支线","time":"01:38","tags":"传递信件 奸商 缘朱市 35号道路 31号道路"},{"p":41,"title":"找到舞伴，用探宝器找钥匙","kind":"收集","time":"01:35","tags":"花舞鸟 遗失的钥匙 舞者 缘朱市"},{"p":42,"title":"图书逾期与烧焦塔的气球","kind":"支线","time":"01:17","tags":"缘朱市 周三 气球宝可梦"},{"p":43,"title":"赴约与照料牧场大奶罐","kind":"支线","time":"02:30","tags":"遥远的约定 哞哞牧场 没精神"},{"p":44,"title":"海边外卖与粉红头巾","kind":"收集","time":"02:58","tags":"彼岸的宝可梦 浅葱市 粉色头巾"},{"p":45,"title":"电气鼠聚会与电视里的洛托姆","kind":"收集","time":"03:34","tags":"深夜电视异闻录 电气鼠派对 洋馆"},{"p":46,"title":"探访洋馆，寻找幽灵石板","kind":"收集","time":"02:05","tags":"森之洋馆"},{"p":47,"title":"白裙女孩与沙奈朵","kind":"收集","time":"00:41","tags":"浅葱市 灯塔 周二 白色长裙"},{"p":48,"title":"好钓竿与宝石海星的超级进化","kind":"养成","time":"01:46","tags":"鱼竿 Mega 海星连接宇宙"},{"p":49,"title":"海上传说与蓝色头巾","kind":"收集","time":"04:55","tags":"海之传说 神兽 黑色千针鱼 41号水路"},{"p":50,"title":"追查超级进化失控事件（二）","kind":"支线","time":"05:31","tags":"失控超级进化 2 Mega"},{"p":51,"title":"凑齐五色头巾，找红绿两色","kind":"收集","time":"01:59","tags":"五彩斑斓的头巾 红色头巾 绿色头巾 梅丽莎"},{"p":52,"title":"追寻服装店梦中的银色精灵","kind":"支线","time":"02:35","tags":"如梦似幻般的银"},{"p":53,"title":"追查超级进化失控事件（三）","kind":"支线","time":"03:22","tags":"失控超级进化 3 Mega"},{"p":54,"title":"帕底亚商人与忍者捉迷藏","kind":"支线","time":"02:00","tags":"卡吉镇 帕迪亚 礼物梦 忍法"},{"p":55,"title":"异界气息与忍者的错位修行","kind":"支线","time":"01:57","tags":"擂钵山 周日 非现世的气息 错位的忍道"},{"p":56,"title":"龙系馆挑战与龙穴解谜","kind":"主线","time":"12:57","tags":"龙系道馆 龙之石板 龙穴危机"},{"p":57,"title":"愤怒之湖和卡吉镇基地","kind":"主线","time":"08:48","tags":"闪光暴鲤龙 红色暴鲤龙 火箭队"},{"p":58,"title":"寂静之丘的失控事件（四）","kind":"支线","time":"06:25","tags":"失控超级进化 4 Mega"},{"p":59,"title":"亚玄的试炼与波导之力","kind":"养成","time":"05:25","tags":"波导的勇者 利欧路 路卡利欧 孵蛋"},{"p":60,"title":"火箭队事件与三圣兽的考验","kind":"主线","time":"28:14","tags":"洛奇亚 黑化 三神兽"},{"p":61,"title":"凤王拼图与幽灵馆路线","kind":"主线","time":"11:15","tags":"凤王解谜 幽灵道馆 散华"},{"p":62,"title":"跨越一百五十年的故事结局","kind":"主线","time":"12:37","tags":"致150年后的你 最终章"},{"p":63,"title":"夺回精灵与调配能量餐","kind":"支线","time":"00:50","tags":"湛蓝市 被抢走的宝可梦 药店 完美的能量餐"},{"p":64,"title":"追查太阳珊瑚不安的原因","kind":"支线","time":"01:59","tags":"湛蓝市 极巨好坏星"},{"p":65,"title":"解除封印与化解宝石误会","kind":"支线","time":"02:33","tags":"楔石 黑暗洞穴 勾魂眼 小碎钻"},{"p":66,"title":"遗忘爷爷与招式回忆","kind":"养成","time":"01:03","tags":"被遗忘的遗忘 回忆技能 遗忘招式"},{"p":67,"title":"集齐五色玻璃哨与属性宝石","kind":"收集","time":"02:44","tags":"无限属性宝石 玻璃笛"},{"p":68,"title":"追踪三只精灵的山顶之旅","kind":"支线","time":"04:44","tags":"水与火的修罗场 山顶的秘密 来自未来的回响 木木枭 水水獭 火球鼠"},{"p":69,"title":"龙穴里捣乱的圆陆鲨","kind":"收集","time":"00:59","tags":"周六 是谁在捣乱 烈咬陆鲨"},{"p":70,"title":"连接洞深处寻找拉普拉斯","kind":"收集","time":"01:34","tags":"周五 乘龙 洞穴深处的回响"},{"p":71,"title":"阿速与大比鸟的超级进化","kind":"养成","time":"03:34","tags":"向往天空的理由 Mega 比雕"},{"p":72,"title":"柳伯与雪妖女的超级进化","kind":"养成","time":"04:41","tags":"无法冻结的时间 Mega 冰天地"},{"p":73,"title":"桐树林与巨钳螳螂的超级进化","kind":"养成","time":"02:23","tags":"阿笔 钢铁与黑曜 黑曜与钢铁 Mega"},{"p":74,"title":"小茜与皮可西的超级进化","kind":"养成","time":"02:37","tags":"霓虹灯外的月光 Mega"},{"p":75,"title":"追查希鲁夫遗产与多边兽进化","kind":"支线","time":"06:01","tags":"连接未来的牵绊 精灵爷爷 黑暗穴"},{"p":76,"title":"呆壳兽的超级进化与伊布","kind":"养成","time":"02:01","tags":"异样的呆呆兽 呆呆兽之井 Mega"},{"p":77,"title":"追踪被海浪卷走的乌波","kind":"支线","time":"01:37","tags":"漆黑的魅影 吉野市 51号水路"},{"p":78,"title":"胡桃的摄影委托与闪光催眠貘","kind":"收集","time":"03:10","tags":"风景特辑 拍照"},{"p":79,"title":"寻找正辉，解锁同步器","kind":"收集","time":"03:54","tags":"消失的正辉"},{"p":80,"title":"一周目联盟决战与初始伙伴","kind":"主线","time":"25:16","tags":"联盟冠军 御三家 通关"},{"p":81,"title":"通关后的对战开拓区","kind":"主线","time":"01:53","tags":"完结 对战塔"}]};
+const DATA={"guides":[{"title":"开局先开哪些设置？","category":"开荒","area":"若叶镇","answer":"开启「明雷」和「快速战斗」。等级比地图上的野生宝可梦高至少 5 级，就可以在场外快速战胜并拿奖励。\n切换「虚拟时钟」后，可在菜单用「消磨时间」跨到指定时段，别改设备时间。打开任务页按 SELECT 查看进度。","tags":"新手 入门 速度 快速升级 早晨 黄昏 夜晚 调时间 跳过战斗 进度 任务概览","url":"news/","p":1},{"title":"竹兰的 6V 圆陆鲨怎么领？","category":"开荒","area":"配信中心","answer":"先在主线拿到皮丘，正常保存，留一份备份并关闭游戏。进「配信」选竹兰的圆陆鲨，点领取进入水银 HOME。这只 Lv.5 圆陆鲨是固执性格、粗糙皮肤，自带龙之舞。\n网页玩家用同一浏览器读 FC 1.33 网页存档。模拟器玩家导入 .sav 副本。在 HOME 中点选它，再点游戏盒子的空格。\n网页玩家点「保存到浏览器」。模拟器玩家点「保存 HOME 和 SAV」并导回新存档。重开后从标题页继续，别读旧即时档。","tags":"领取 精灵 烈咬陆鲨 地龙 礼物 赠送 梦特 个体值 神秘礼物 开局 下载","url":"distribution/","links":[["水银 HOME","home/"]]},{"title":"小猫怪在哪抓？给少年看完还能留吗？","category":"开荒","area":"29 号道路","answer":"夜晚在 29 号道路草丛里找，遭遇概率 14%，黄昏只有 5%。给短裤少年展示即可，小猫怪可以留下。\n奖励为 3,000 元和 5 个橙橙果。","tags":"小猫怪的耳朵 015 刷钱 赚钱 夜间 夜里","url":"sidequests/015/","links":[["遭遇表","locations/map_3_79/"]],"p":6},{"title":"绿毛虫委托怎么拿 5,000 元？","category":"开荒","area":"吉野市","answer":"进吉野市女孩家接任务，白天到 30 号道路草丛捕捉绿毛虫，概率 20%。交给女孩后可获得 5,000 元和 2 颗经验糖果 XS。\n这次要送出宝可梦，想自己养就多抓一只。","tags":"021 要进化的绿毛虫 赚钱 刷钱 吉野市","url":"sidequests/021/","links":[["30 号道路","locations/map_3_82/"]],"p":6},{"title":"单机怎么让鬼斯通进化成耿鬼？","category":"养成","area":"30 号道路","answer":"找精灵爷爷接「精灵爷爷的实验」，先领 1 根通信电缆。1.33 可以直接领，不必等到第三枚徽章。\n对鬼斯通使用，带进化后的耿鬼回去展示，还能再拿 3 根电缆。","tags":"通信进化 通讯 交换 联机 鬼斯 耿鬼 电线 017","url":"sidequests/017/","links":[["版本公告","news/"]],"p":9},{"title":"遗失的玩偶在哪？怎么拿大师球？","category":"道具","area":"满金市","answer":"到满金地下商业街的玩偶与挂件店接任务。先去游戏城拿皮可西玩偶，交给少爷辨认，听到垃圾桶提示后才开始调查。\n查商业区（57，11）的垃圾桶，拿到卡比玩偶后交回。奖励有大师球、金色王冠和 10,000 元。\n顺路查（57，33）拿银色王冠、（9，53）拿吃剩的东西，每个桶只能领一次。","tags":"剩饭 金冠 银冠 大师球 056 满金地下街 垃圾桶 卡比兽 刷钱 赚钱","url":"sidequests/056/","links":[["商业区地图","locations/map_3_76/"],["英文实况 11:18","https://www.youtube.com/watch?v=38KN7so_TQo&t=678s"]],"p":20,"foreign":"英文实况"},{"title":"金色王冠在哪用？","category":"养成","area":"桔梗市","answer":"到桔梗市宝可梦中心找阿始。从「阿始的新节目」开始，接着做「阿始的极限秀」与「最后的大哥秀」。\n完成后会拿到金色王冠，并能用金色或银色王冠为 50 级以上宝可梦做极限特训。","tags":"金冠 银冠 银色王冠 个体值 极限训练 031 032 033 6v","url":"sidequests/033/","links":[["第 1 阶段","sidequests/031/"],["第 2 阶段","sidequests/032/"],["英文实况 11:49","https://www.youtube.com/watch?v=3dMZfWx-S54&t=709s"]],"p":33,"foreign":"英文实况"},{"title":"怎样避免通关时把努力值练乱？","category":"养成","area":"游戏设置","answer":"打开将战斗努力值转为羽毛的选项，之后再用羽毛定向培养。携带学习装置时，羽毛数量还会按队伍宝可梦数相乘。\n调整努力值会优先消耗已有的努力药，不足部分用对应羽毛补。快速战斗也有概率掉落羽毛。","tags":"EV 分配 能力值 羽毛 学习装置 练级","url":"news/"},{"title":"除了圆陆鲨，还有哪些 6V 配信？","category":"收集","area":"配信中心","answer":"想要火系可选内敛、猛火的呆火鳄。想要草系可选固执、变换自如的新叶喵。\n另外两只是慎重、大力士的芭瓢虫和内敛、共生的永恒之花花叶蒂。这四只均为 Lv.5、6V。领取后记得移入游戏盒子并保存。","tags":"新叶猫 魔幻假面喵 骨纹巨声鳄 神秘礼物 花叶蒂 梦特 御三家","url":"distribution/","links":[["水银 HOME","home/"]]},{"title":"iPhone 上怎么导入游戏和存档？","category":"开荒","area":"Manic EMU","answer":"主线公告写作 1.3.3，文件常标 1.33。对战塔 3.0 只包含战斗设施。\n在 Manic EMU 选择「导入 → 文件」，选择 .7z 或解压出的 .gba。可先试 mGBA 核心。制作组在 iOS 上推荐 Delta。\n在游戏菜单里正常存档，备份 .sav 后再使用金手指或整理盒子。网页端可从「更多」导出和导入存档。","tags":"iOS 苹果手机 安装 模拟器 不能打开 死机 卡顿 存档 sav GBA 游戏版本","url":"https://manicemu.site/zh-cn/guides/import/","links":[["版本公告","news/"],["核心说明","https://manicemu.site/zh-cn/changelog/"]]},{"title":"金手指怎么加？没有生效怎么办？","category":"开荒","area":"Manic EMU","answer":"先在战斗外正常保存并备份 .sav。在准备页或游戏内打开「金手指编辑」，每次粘贴一组，保存，回列表启用。\nGameShark Advance V1/V2 条目按整组开启，重启后从游戏内存档继续。关闭整组后也要重启。CodeBreaker 的持续守住可在战斗中开启，战后关闭。\n如果没有生效，先停用，确认版本、代码类型和行数。不要用读回旧即时档的方式刷新，也不要将旧版火红的代码混用。","tags":"作弊码 无效 卡死 自动识别 教程 代码 游戏鲨 金手指加","url":"https://manicemu.site/zh-cn/guides/cheats/","links":[["格式说明","https://github.com/g0dw5/gen3-save-editor/blob/main/docs/cheats.md"]]},{"title":"想指定野生精灵、修改性格或背包？","category":"养成","area":"桌面工具","answer":"在电脑上用三代改版修改器打开精确匹配的 FC 1.33 游戏文件。想指定野生种类和等级，点「金手指」选目标再复制整组代码。关闭暂停随机遇敌后才会遇见。\n要改性格、个体值、招式、背包道具或神奇糖果，另载入 .sav 副本，核对差异后导出。工具支持 Apple Silicon Mac 与 Windows，发行包未做商业签名。","tags":"修改器 生成 遇宠 大师球 经验糖果 神奇糖果 无限道具 传送 改精灵 野生指定","url":"https://github.com/g0dw5/gen3-save-editor/blob/main/README.zh-CN.md","links":[["金手指说明","https://github.com/g0dw5/gen3-save-editor/blob/main/docs/cheats.md"]]},{"title":"桐树林祠堂没反应，怎么遇到刺刺耳皮丘？","area":"桐树林","category":"流程","answer":"在若叶镇接下寻找玩伴的委托后，先去吉野市找黄马尾的小黄。夜晚去 29 号道路草丛抓咕咕（25%），带回去给她看。听完线索，把皮丘放进队伍，调查桐树林祠堂并选择放出皮丘，便能收下 Lv.5 刺刺耳皮丘。","tags":"皮丘的旅途 咕咕 小黄 祠堂 没反应","url":"https://sum-light.github.io/azoth-wiki/sidequests/001/","p":6},{"title":"怎么完成「进化之谜」拿月之石？","area":"若叶镇","category":"养成","answer":"去进化研究员的家找女孩，接过她的 Lv.5 皮皮。目标是让她看到皮宝宝，可以在 34 号道路培育屋让皮皮和百变怪产蛋，再把孵出的皮宝宝带回去展示。完成后获得月之石和 4,000 元。","tags":"皮可西 皮宝宝 皮皮 孵蛋 进化石 培育屋","url":"https://sum-light.github.io/azoth-wiki/sidequests/013/","p":7},{"title":"为什么带了小火焰猴还交不了任务？","area":"29 号道路","category":"收集","answer":"「红色火球之谜」会检查捕获地点。按委托提示，周四夜间在 29 号道路开启明雷并播放「神奥之声」，小火焰猴占该广播遭遇池的 20%。带在这里抓的那只给男子看，交任务不受星期和时段限制，奖励金珠 2 个。","tags":"火球 红色火球之谜 神奥 广播 收音机 星期四 烈焰猴 金珠 29号道路","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_79/","p":14},{"title":"神奇糖果、特性胶囊和王冠用多少积分？","area":"吉野市","category":"养成","answer":"在宝可梦中心（6，4）找协会柜台，选择「兑换道具」。PP 提升剂 12 点、神奇糖果 18 点、银色王冠 24 点、特性胶囊 48 点、金色王冠 64 点，均可重复兑换。这里使用协会积分（BracerPoints），「学习招式」另行解锁。","tags":"协会点数 BP 稀有糖果 奇异甜食 大糖 金冠 银冠 金王冠 银王冠 特性切换 刷级","url":"https://sum-light.github.io/azoth-wiki/locations/map_45_0/"},{"title":"护符金币能在哪里拿？","area":"连接洞","category":"道具","answer":"护送同行者穿过连接洞，到入口主洞道下方（25，54）或（26，54）附近完成告别剧情。金币由同行者在告别时赠送，两处坐标对应不同站位，只能领一枚。","tags":"赚钱 刷钱 双倍金钱 护符金币 互连洞 联结洞","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_86/"},{"title":"拉普拉斯什么时候出现，怎么找到水池？","area":"连接洞","category":"收集","answer":"先在入口主洞道（10，46）找收集者接「洞穴深处的回响」。学会冲浪后等到周五，在地下分岔水道找（29，44）的出口，进入深处水池。抓到拉普拉斯后带回去展示，拿潮湿岩石和 4,000 元。","tags":"乘龙 星期五 周五 互连洞 B2F 冲浪 水池","url":"https://sum-light.github.io/azoth-wiki/sidequests/038/","p":70},{"title":"情书交给谁能同时拿红线和讲究眼镜？","area":"桧皮镇","category":"道具","answer":"先在桧皮镇（17，20）找青年领信，再到满金市伊布姐妹的公寓。第一次就交给室内（7，7）的二姐，能拿红线和讲究眼镜。若先送错人，仍能完成任务拿红线，但会失去眼镜。","tags":"传达情书 送信 满金市 伊布五姐妹 孵蛋 遗传 红线 讲究眼镜","url":"https://sum-light.github.io/azoth-wiki/locations/map_50_32/","links":[["英文实况 05:56","https://www.youtube.com/watch?v=38KN7so_TQo&t=356s"]],"foreign":"英文实况"},{"title":"百变怪在哪抓，什么时候概率高？","area":"34 号道路","category":"养成","answer":"到满金市住宅区南面的 34 号道路，找培育屋旁的草丛。Lv.10–12 百变怪白天和黄昏的遭遇率均为 4%，夜晚升至 14%。抓到后可就近去（17，25）的培育屋配对。","tags":"孵蛋 生蛋 育成屋 寄养屋 百变怪 捕捉 夜晚 34号道路","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_88/"},{"title":"想每天领树果，要准备多少树果汁？","area":"30 号道路","category":"道具","answer":"去树果大叔家接「口渴的大叔」。在满金地下商业街服饰与餐饮区（21，30）进入树果汁店，每瓶 500 元，买齐 30 瓶共需 15,000 元。一次交齐拿 3 个金珠，之后每天回来可领 1 颗树果。","tags":"树果汁 树果店 金珠 每日 口渴的大叔 满金市 30号道路","url":"https://sum-light.github.io/azoth-wiki/sidequests/016/","p":8},{"title":"36 号道路的树怎么移开，碎岩在哪里领？","area":"36 号道路","category":"流程","answer":"击败满金道馆的小茜拿到徽章后，去满金商业区（38，48）的花店领取杰尼龟喷壶，并接下「奇怪的树」。对拦路的树才怪使用喷壶，解决后找附近男子领 HM06 碎岩。回花店向女孩交任务，还能拿树果培育皿。","tags":"胡说树 树才怪 喷水壶 洒水壶 果树 浇水 满金花店 碎岩术 岩碎 36号道路","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_85/","p":16,"links":[["英文实况 1:04:18","https://www.youtube.com/watch?v=38KN7so_TQo&t=3858s"]],"foreign":"英文实况"},{"title":"火斑喵的蛋和强制锻炼器怎么拿？","area":"满金市","category":"收集","answer":"在阿罗拉移居家庭公寓接「家乡的味道」，备齐刺角果、椰木果、瓜西果各 5 个，可去花店或周二地下街找。交给老人做出大马拉萨达后，分给住宅区（40，43）的火斑喵，收下蛋。另带一份到亲密度评定人的家给孙女，领取强制锻炼器。","tags":"炽焰咆哮虎 火猫 甜点 孵蛋 大马拉萨达 强制训练器 练努力值 树果","url":"https://sum-light.github.io/azoth-wiki/sidequests/047/","p":19},{"title":"满金游戏城能换哪些宝可梦？","area":"满金市","category":"收集","answer":"拿到代币盒后，到商业区（39，31）的游戏城，找宝可梦兑换柜台。穿山鼠要 500 枚、六尾 1,000 枚、滑滑小子 2,800 枚、木棉球 5,500 枚、Lv.26 宝贝龙 9,999 枚。可重复兑换，队伍或寄存箱要留空位。","tags":"宝贝龙 暴飞龙 暴蝾螈 血翼飞龙 六尾 木棉球 代币 游戏币 兑换","url":"https://sum-light.github.io/azoth-wiki/locations/map_50_20/"},{"title":"正辉送的伊布为什么进化成了仙子伊布？","area":"满金市","category":"养成","answer":"正辉回家后，在住宅区（10，34）进屋，留出队伍空位并答应照顾伊布，可得 Lv.20 伊布。亲密度达到 220 且会妖精招式时，升级会优先进化为仙子伊布。想要太阳伊布或月亮伊布，先忘掉妖精招式，再分别于白天（04:00–20:00）或夜晚升级。水、火、雷、叶、冰五种形态可直接用对应进化石。","tags":"亲密度 月精灵 太阳精灵 月亮伊布 火伊布 叶伊布 冰伊布 水伊布 雷伊布 仙子精灵 正辉 进化","url":"https://sum-light.github.io/azoth-wiki/pokemon/0133_%E4%BC%8A%E5%B8%83/","p":76},{"title":"同步器怎么拿？两只皮皮该选哪只？","area":"满金市","category":"流程","answer":"在正辉家找妹妹接任务，往 43 号道路（35，47）问小诚，再回去报告，跟妹妹去花店和游戏城，最后回正辉家。选一直指着电脑的皮皮，再操作电脑分离。首次选对可拿 25 点协会积分和 10,000 元，选错也能拿同步器。","tags":"消失的正辉 同步器 皮皮 牛奶 电脑 小诚 妹妹 43号道路","url":"https://sum-light.github.io/azoth-wiki/sidequests/064/","p":79},{"title":"阿露福遗迹抓齐 26 种未知图腾后怎么办？","area":"阿露福遗迹","category":"流程","answer":"在遗迹听过神秘电波后，解开 3 间石室的拼图，收齐 26 种字母形态，回研究所向研究员汇报。按石室墙上图案的提示进入秘密房间，再汇报一次。最后找齐「！」和「？」两种符号形态，回去交任务。","tags":"阿尔夫 遗迹 未知图腾 未知图腾笔记 谜题 石板 拼图 收音机 化石 秘密琥珀","url":"https://sum-light.github.io/azoth-wiki/sidequests/034/","p":31},{"title":"探宝器和回家的钥匙在哪里？","area":"缘朱市","category":"道具","answer":"加入协会后，在市内（27，26）接「遗失的钥匙」，接取时就能拿到探宝器。到（63，26）调查隐藏道具，拿到钥匙后交还给委托人，领取 TM56 和经验糖果 S。","tags":"探测器 寻宝器 探宝仪 钥匙 遗失的钥匙 隐藏物品 圆朱市","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_70/","p":41},{"title":"幸运蛋怎么拿？三份外卖分别送到哪里？","area":"浅葱市","category":"养成","answer":"找浅葱市食堂老板接单，每送完一单都要回店再领下一单。第一单去浅葱港口候船室（12，3），第二单去武术修行者的家（8，4），第三单去 40 号水路海滩（29，18）。最后回店领取幸运蛋和 3,000 元。","tags":"练级 刷经验 外卖订单 配送 送餐 港口 武术 40号水路","url":"https://sum-light.github.io/azoth-wiki/sidequests/078/","p":44},{"title":"利欧路的蛋和路卡利欧的 Mega 怎么解锁？","area":"寂静之丘","category":"养成","answer":"在寂静之丘与亚玄同行，完成山顶试炼及合影，队伍留空位，在告别时收下利欧路的蛋。孵出后把亲密度提升到 220，白天（04:00–20:00）升级进化。带进化后的路卡利欧回到山顶修炼区找亚玄，完成对战解锁超级进化波动。","tags":"利欧路 路卡利欧 鲁卡里奥 亚玄的修炼 波导的勇者 超进化 亲密度 白天 孵蛋","url":"https://sum-light.github.io/azoth-wiki/sidequests/092/","p":59},{"title":"换手机或换核心，怎样把进度带过去？","category":"开荒","area":"Manic EMU · 英文指南","answer":"先在游戏菜单里正式记录一次，再正常退出游戏。在 Manic EMU 游戏库里长按图标，选择导出存档，单独保留原始 .sav 副本。\n新设备用同版游戏导入存档，从标题画面选「继续」，核对地点、队伍和徽章。模拟器的即时档依赖运行环境，别把它当作换机备份。确认进度无误前保留原设备的存档。","url":"https://manicemu.site/guides/faq/","links":[["中文公告","news/"]],"tags":"换机 换核心 导出存档 即时存档 迁移 备份 保存 sav 安卓 苹果 iPhone iPad 手机上 存档丢失","foreign":"英文指南"},{"title":"开过金手指，重启后还是卡住怎么办？","category":"开荒","area":"Manic EMU · 英文指南","answer":"Manic EMU 每次启动都会自动加载已启用的代码。先在游戏准备页把所有金手指关闭，再完整重启，从游戏标题页读取游戏内存档。\n若可以正常进入，保留一份干净的 .sav 副本，核对版本与代码类型后再逐组排查。若仍异常，先保留现有文件，再尝试较早的正常存档。","url":"https://manicemu.site/guides/cheats/","links":[["存档说明","https://manicemu.site/guides/faq/"]],"tags":"黑屏 白屏 作弊码 卡死 卡顿 闪退 不生效 进入不了 无法启动 自动加载 金手指关不掉","foreign":"英文指南"},{"title":"加速游戏时，怎样让背景音乐跟上倍速？","category":"开荒","area":"声音设置","answer":"在模拟器的倍速选项里设置固定倍率。制作组说明，电脑上临时长按空格键加速不会触发音乐同步，Delta 也不支持这一适配。\n想听完整配乐可以先用原速。需要赶路时再开加速，制作组建议尽量别超过 2 倍。","url":"news/","tags":"BGM 速度 快进 空格 音频 音乐不同步 加速没声音 Delta 播放"},{"title":"小猫怪值得练到通关吗？","category":"养成","area":"29 号道路","answer":"值得留作物攻手。小猫怪在 15 级进化为勒克猫，30 级进化为伦琴猫。优先选「强壮之颚」，让啃咬类招式打得更疼。\n伦琴猫在 39 级学雷电牙、44 级学咬碎。想补龙系或地面系打击面，可通过招式教学补冰冻牙。面对会地震的对手，别让它硬吃一击。","tags":"伦琴猫 小猫怪 配招 队伍推荐 组队 开荒精灵 勒克猫 雷电牙 强壮之颚 韩文","url":"pokemon/0458_伦琴猫/","links":[["韩语原帖","https://gall.dcinside.com/mgallery/board/view/?id=rayquaza&no=244708&page=1"],["捕获位置","locations/map_3_79/"]],"foreign":"韩语心得"},{"title":"火球鼠开局，火暴兽怎么打出满血先手？","category":"养成","area":"火系搭档","answer":"普通火暴兽的隐藏特性「日照」能开晴天。韩语玩家先让火暴兽触发日照，再按对局需要超级进化。此时特性变成「燃烧之魂」，满血时火属性招式可以先出手。对面已经铺了隐形岩，就先清场。\n火暴兽要到 78 级才学喷火，通关途中可先用熔岩爆弹。这招兼有火和岩石属性，威力 95、命中 100。","tags":"御三家 火爆兽 火岩鼠 配队 配招 Mega 超进化 太阳 火主 喷火 晴天 韩文","url":"pokemon/0157_火暴兽/","links":[["韩语原帖","https://gall.dcinside.com/mgallery/board/view/?exception_mode=recommend&id=rayquaza&no=247400&page=13"],["燃烧之魂","abilities/0273_燃烧之魂/"],["熔岩爆弹","moves/0756_熔岩爆弹/"]],"foreign":"韩语心得"},{"title":"游戏城换了宝贝龙，怎么养成超级暴飞龙？","category":"养成","area":"满金市","answer":"先拿代币盒，用 9,999 枚代币换 26 级宝贝龙。30 级变甲壳龙，50 级变暴飞龙。等不到 64 级的逆鳞，可先用龙爪。\n试试韩语玩家用的「报恩」思路。队首放一只亲密度至少 150 的宝可梦，去百货公司 5 楼（6，4）领 TM27。暴飞龙携带超级石完成超级进化后，「飞行皮肤」能把报恩变成飞行招式，记得提升暴飞龙本身的亲密度。","tags":"宝贝龙 暴蝾螈 血翼飞龙 暴飞龙 组队 配招 TM27 报恩 进化 韩文","url":"pokemon/0397_暴飞龙/","links":[["韩语原帖","https://gall.dcinside.com/mgallery/board/view/?exception_mode=recommend&id=rayquaza&no=247400&page=13"],["领报恩","locations/map_50_18/"],["兑换位置","locations/map_50_20/"],["超级形态","pokemon/0905_超级暴飞龙/"]],"foreign":"韩语心得"},{"title":"帝王拿波带什么招式打快龙？","category":"养成","area":"满金游戏城","answer":"让帝王拿波学 TM13 冰冻光束。拿到代币盒后，在满金游戏城学习机柜台（18，3）或（14，4）花 3,000 枚代币兑换。\n韩语通关玩家使用讲究眼镜强化特攻。它会锁定招式，想在水招和冰招之间切换就要先换下场。隐藏特性「好胜」还能利用对手的威吓提升特攻。","tags":"波加曼 企鹅 对龙 配招 配队 讲究眼镜 TM13 冰光 快龙 韩文","url":"pokemon/0448_帝王拿波/","links":[["韩语原帖","https://gall.dcinside.com/mgallery/board/view/?exception_mode=recommend&id=rayquaza&no=247400&page=13"],["兑换柜台","locations/map_50_20/"],["讲究眼镜","locations/map_50_32/"]],"foreign":"韩语心得"},{"title":"洗翠索罗亚克在哪出现？","category":"流程","area":"擂钵山","answer":"沿 006 至 009 号委托推进。带木木枭去擂钵山雪屋（7，4）见委托人，跟到雪峰的摄影点。进入纯白冻土后，去湖区（22，42）和山道（30，27）找回火球鼠、水水獭，两处顺序不限。\n继续找木木枭前先记录。接近假木木枭会触发洗翠索罗亚克的剧情战，这一步不保证捕获。战后接着完成 010 和 011，回雪屋领取包括护符金币、精灵球模具和森之羊羹在内的奖励。","tags":"索罗亚 克 洗翠雪山 纯白冻土 木木枭 拉苯 006 007 008 009 010 011 韩文","url":"sidequests/009/","links":[["韩语原帖","https://gall.dcinside.com/mgallery/board/view/?id=rayquaza&no=244628&page=1"],["开始任务","sidequests/006/"],["寻找伙伴","sidequests/008/"],["最终奖励","sidequests/011/"]],"foreign":"韩语心得"},{"title":"阿球被拒后，怎么拿究极球和梦境球？","category":"道具","area":"满金地下街","answer":"在满金地下商业街的熏香店休息区找阿球，带他去桧皮镇拜访钢铁。被拒绝后，替他展示究极球，再带 1 颗白球果回来。桧皮镇（14，7）的果树每天可免费摘一次。\n首次完成给究极球和梦境球各 5 颗。后续再和阿球对战，只随机给某一种球 5 颗。","tags":"头号球迷 头号粉丝 060 梦境球 白球果 究极球 钢铁 手工 速度球 英文","url":"sidequests/060/","links":[["白球果","locations/map_3_69/"],["英文实况 21:34","https://www.youtube.com/watch?v=38KN7so_TQo&t=1294s"],["领奖 23:32","https://www.youtube.com/watch?v=38KN7so_TQo&t=1412s"]],"foreign":"英文实况"},{"title":"海之神美极套装的三条线索在哪里？","category":"收集","area":"满金服装店","answer":"在满金市服装店接下 052 号委托。依次找缘朱市见过银色宝可梦的老人、浅葱市灯塔附近的水手、湛蓝市北端民居的太太。\n回到满金市找店员，再一同前往漩涡岛。完成后解锁海之神主题服装，还有 2 个银之护符、8 点 BP 和 10,000 元。","tags":"052 洛奇亚 银色宝可梦 圆朱市 服装 换装 套装 海神 传说 英文","url":"sidequests/052/","links":[["接任务 18:06","https://www.youtube.com/watch?v=38KN7so_TQo&t=1086s"],["英文实况 1:02:35","https://www.youtube.com/watch?v=3dMZfWx-S54&t=3755s"]],"foreign":"英文实况"},{"title":"波克比的蛋去哪领？孵出后还有什么奖励？","area":"桔梗市","category":"开荒","answer":"打过桔梗道馆，接到空木博士的电话后，给队伍空出一格。进桔梗市友好商店，找助手（5，8），答应照顾蛋。\n图鉴有波克比的捕获记录后，接听博士询问蛋的电话，再回若叶镇空木研究所汇报，可领一次不变之石。","tags":"波克比 波克基斯 空木博士 第一枚徽章 不变石 孵蛋 精灵蛋 Togepi Everstone Violet City","url":"https://sum-light.github.io/azoth-wiki/locations/map_46_3/","p":3,"links":[["不变之石条件","https://sum-light.github.io/azoth-wiki/locations/map_43_6/"]]},{"title":"开局没选菊草叶，在哪里能抓到？","area":"32 号道路","category":"开荒","answer":"白天或黄昏去 32 号道路的草丛找，菊草叶为 Lv.4–6，遭遇率 2%。夜晚的草丛里没有它。\n想顺路补队伍，白天的咩利羊、小猫怪和姆克儿各占 20%。想找赫拉克罗斯，黄昏在这条路撞树，概率为 5%。","tags":"野生御三家 菊草叶 月桂叶 大竺葵 咩利羊 小猫怪 姆克儿 赫拉克罗斯 撞树 32号道路 Chikorita Heracross Mareep Shinx Starly","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_84/","p":4},{"title":"破旧钓竿和好钓竿分别在哪领？","area":"32 号道路 · 浅葱市","category":"道具","answer":"破旧钓竿在 32 号道路的宝可梦中心。进门找钓鱼爱好者（8，14），回答喜欢钓鱼。\n好钓竿在浅葱市。到（20，24）进钓鱼大师哥哥的家，找屋内（5，4）的人答应他的邀请。两处都要给背包留空位。","tags":"鱼竿 旧钓竿 钓杆 破钓竿 好钓竿 钓鱼 32号道路 Old Rod Good Rod Olivine","url":"https://sum-light.github.io/azoth-wiki/locations/map_46_8/","p":4,"links":[["浅葱市入口","https://sum-light.github.io/azoth-wiki/locations/map_3_72/"],["好钓竿","https://sum-light.github.io/azoth-wiki/locations/map_49_7/"],["视频 P48","https://www.bilibili.com/video/BV1Bqad6TEm1/?p=48"]]},{"title":"学校第六夜总是睡着，怎么过「七大不可思议」？","area":"桔梗市","category":"流程","answer":"先在桔梗市宝可梦学校 1F 找女孩（14，8）接任务。调查完地下室后，把解眠药放进背包再去参加第六夜调查。若总是睡到天亮，先去 36 号道路（23，17）找隐藏的解眠药。\n第七夜再去二楼走廊，走到（6，7）触发事件。完成委托后能拿到电气球和 8 点协会积分。","tags":"七大不可思议 时间跳跃 催眠 谜拟Q 皮卡丘 解眠药 解睡药 电气球 训练家学校 030 Light Ball Awakening","url":"https://sum-light.github.io/azoth-wiki/sidequests/030/","p":10,"links":[["解眠药位置","https://sum-light.github.io/azoth-wiki/locations/map_3_85/"]]},{"title":"砍树和推石头需要的居合劈、怪力去哪里拿？","area":"桐树林 · 擂钵山","category":"流程","answer":"砍树用 HM01 居合劈。找回桐树林的大葱鸭后，和工匠（5，56）交谈。想在野外使用，还得有桧皮道馆徽章。\n推石头用 HM04 怪力。前往擂钵山瀑布入口区（65，25）附近，帮全息研究员击败火箭队，战后继续对话领取，研究所也会开放。","tags":"秘传 秘传技 HM01 HM04 一字斩 居合斩 砍树 推石头 大葱鸭 怪力术 桧皮镇 Cut Strength Ilex Forest","url":"https://sum-light.github.io/azoth-wiki/locations/map_1_121/","p":6,"links":[["怪力位置","https://sum-light.github.io/azoth-wiki/locations/map_55_8/"],["视频 P30","https://www.bilibili.com/video/BV1Bqad6TEm1/?p=30"]]},{"title":"满金市自行车店在哪里？怎么借车？","area":"满金市","category":"道具","answer":"到满金市商业区，沿百货大楼往南找自行车店。店门在（21，35），位于游戏城西侧稍偏南。进门找店主（5，5），答应骑车替他宣传，登记姓名和电话就能借到自行车。","tags":"脚踏车 单车 骑车 自行车 自行车店 交通工具 Bicycle Bike Goldenrod City","url":"https://sum-light.github.io/azoth-wiki/locations/map_50_21/","p":18,"links":[["商业区地图","https://sum-light.github.io/azoth-wiki/locations/map_3_76/"]]},{"title":"冲浪在哪里拿？打完五名和服女孩后找谁？","area":"缘朱市","category":"流程","answer":"在缘朱舞场打赢全部五名和服女孩，再去观众席找（10，16）的男子领取 HM03 冲浪。\n五场分别要应对火伊布、太阳伊布、水伊布、雷伊布和月亮伊布。水伊布有自我再生，月亮伊布会剧毒、守住和月光，建议备好解毒药。","tags":"秘传 HM03 冲浪术 缘朱市 圆朱市 和服少女 舞蹈场 舞厅 五姐妹 Surf Ecruteak City Kimono Girls","url":"https://sum-light.github.io/azoth-wiki/locations/map_48_5/","links":[["秘传招式表","https://sum-light.github.io/azoth-wiki/machines/"]]},{"title":"为什么有潮旋还过不了漩涡？飞翔能一起拿吗？","area":"39 号道路 · 湛蓝市","category":"流程","answer":"在 39 号道路哞哞牧场外，完成寻找百合前辈的连续剧情即可拿到 HM05 潮旋。野外使用还要湛蓝道馆徽章。\n打赢阿四后，出道馆找他的妻子（18，30），顺手领走 HM02 飞翔。","tags":"潮漩 潮旋 漩涡 旋涡 飞翔 飞天 过海 龙穴 39号道路 百合前辈 秘传 HM05 HM02 Whirlpool Fly Cianwood City","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_93/","p":34,"links":[["飞翔位置","https://sum-light.github.io/azoth-wiki/locations/map_3_73/"],["视频 P39","https://www.bilibili.com/video/BV1Bqad6TEm1/?p=39"]]},{"title":"攀岩和攀瀑，分别在哪段剧情结束后领取？","area":"光辉灯塔 · 卡吉镇","category":"流程","answer":"爬岩壁用 HM08 攀岩。初到光辉灯塔灯室还拿不到，先推进救治电龙的剧情，和伙伴一起通过灯塔挑战，电次会把它交给你。\n上瀑布用 HM07 攀瀑。去卡吉镇火箭队基地解除顽皮雷弹供电装置，停止进化电波，再完成与渡的战后对话。","tags":"秘传 HM07 HM08 攀爬 攀岩术 爬墙 爬瀑布 攀瀑术 登瀑 浅葱市 电龙 渡 Rock Climb Waterfall Lighthouse","url":"https://sum-light.github.io/azoth-wiki/locations/map_49_15/","p":37,"links":[["攀瀑位置","https://sum-light.github.io/azoth-wiki/locations/map_56_45/"],["视频 P57","https://www.bilibili.com/video/BV1Bqad6TEm1/?p=57"]]},{"title":"龙穴怎么找迷你龙、龙之牙和龙之波动？","area":"烟墨市 · 龙穴","category":"收集","answer":"走到龙穴的水域修炼区。直接在水面冲浪能遇到 Lv.5–20 迷你龙，概率 10%。往东南走，在（50，52）的地上精灵球里拿龙之牙。\n通过龙穴考验后回到水域修炼区，找小椿（25，14）完成对话，领取 TM59 龙之波动。","tags":"快龙 哈克龙 迷你龙 龙牙 龙之牙 龙之波动 TM59 小椿 龙穴 龙之祠堂 Dratini Dragon Pulse Dragon Fang Blackthorn City","url":"https://sum-light.github.io/azoth-wiki/locations/map_54_2/","p":56,"links":[["招式效果","https://sum-light.github.io/azoth-wiki/machines/"]]},{"title":"怎么免费遗忘招式？心之鳞片要交给谁？","area":"烟墨市","category":"养成","answer":"在吉野市（8，6）可捡到 1 片心之鳞片，浅葱市（48，41）还能捡到 3 片，都是地上的精灵球。\n去烟墨市（9，31）的招式达人家。找遗忘爷爷接「被遗忘的遗忘」，再把心之鳞片交给旁边的招式教学狂。完成后就能找爷爷免费删招。","tags":"遗忘招式 遗忘老人 忘记技能 删技能 秘传技 心之鳞片 心之鳞 093 招式回忆 Move Deleter Heart Scale","url":"https://sum-light.github.io/azoth-wiki/sidequests/093/","p":66,"links":[["吉野市","https://sum-light.github.io/azoth-wiki/locations/map_3_67/"],["浅葱市","https://sum-light.github.io/azoth-wiki/locations/map_3_72/"],["烟墨市","https://sum-light.github.io/azoth-wiki/locations/map_3_71/"]]},{"title":"第二只城都御三家由什么决定？怎么升级全国图鉴？","area":"若叶镇 · 空木研究所","category":"收集","answer":"完成冰封洞窟的洛奇亚事件，在若叶镇休养后回空木研究所。这次赠送的 Lv.5 伙伴由开局选择决定。选火球鼠会收到菊草叶，选菊草叶会收到小锯鳄，选小锯鳄会收到火球鼠。\n完成这段对话还能升级全国图鉴，拿到大师球、超级石和对应伙伴的超级进化波动。波动是解锁的能力，背包里只会看到超级石。","tags":"洛奇亚 洛基亚 第二只初始伙伴 菊草叶 小锯鳄 火球鼠 御三家 全国图鉴 超级进化 Mega 大师球 空木博士 Lugia Totodile Cyndaquil Chikorita National Dex","url":"https://sum-light.github.io/azoth-wiki/locations/map_43_6/","p":80}],"codes":[{"key":"catch","title":"野生宝可梦必捕","kind":"捕捉","tags":"必抓 必中 100% 捕获率 抓宠 必捉 捉宠","note":"只对允许捕获的野生目标生效，仍消耗所选的球。","format":"GameShark V1/V2","code":"5204BE71 4866A15C"},{"key":"shiny","title":"普通野生必闪","kind":"捕捉","tags":"异色 闪光 闪光精灵 刷闪 shiny","note":"只影响新遇到的普通野生宝可梦。务必完整粘贴 129 行，若模拟器截断内容，请勿开启。","format":"GameShark V1/V2","code":"8AFC0725 5FBEFF7B\nB1C4A352 C0560B55\n7333D57C 9950D170\n99C56D4D 72589ACE\n5E7CF631 49BD8EE7\nEE1A45F0 1D26D8A6\nEDF5B7EB FDD37632\n12027D00 EDFBB79A\nB8C0F3DA C465E554\n431FE08F 56B49E3A\nF6E68225 5B5DB5BD\n7B7DD610 B2F7BC47\n0E20B789 6DBD0682\nD0197728 D0476AB3\nA999822F BFBFF5B7\n0D8F5E16 6F793DC6\n04EF5C8B FBEBA1BE\nC44A566E BA14C4A3\n6252BF6B 08949DAC\n292F3688 A4C1FAFE\n56ED9447 DFD86955\nBB7518AE 5A61F085\n26B982D8 B0B5722C\nE489D400 E87DEF6B\nBEF4861C 20D7098B\nC38FACE9 C97E78EE\n164EDCE9 AF46BAFE\n6BD7DA8F A90F8D67\n4C104422 6E0F9724\nE3943CE5 19627A77\nDC787BD8 DD9A038E\n63DA04DD 9D10EB7B\n1C1EC12C 6AAACC77\nD8F68156 464997D1\n21C284A3 AC741A37\n6FE9EF37 6F96D16B\n03AF15DA 3AF90078\nB54DD784 49CF0FA3\nFC8CC39E 85792FCF\n4E18C672 934B0DDA\nA9E28C21 1EE85CFA\n3D22955A 8EFE66B3\n72B3AE53 0D0072D0\n591475A6 41F17612\n1F209EEA 3ABB3228\nF8FFDF5B 8F40DFBB\n2A2F6772 B71DFFEC\nA8F43149 160FCBF4\n9089F7BF 06C38E77\n394F6F75 4123047C\nF3636DD6 2231254A\n08393650 EA0F4A74\n33C05243 203897BC\nEC76C66E 97C1CA5D\nC2957053 720A4128\nF6032C5E 97EA71EC\nC86387F4 1C981B10\nD426520E 0E898F14\n9AEF43C1 712A2B49\nB2FD3E2E AB89DDBB\n257AB9D0 D81AF26D\n85E9EF38 C7DF0365\n847C7EFB 4DE670A2\n8EDA33E8 802EE2FB\nF72521A1 F50DD906\n16E0DE4C B2552F8C\nAF6D282F E3057515\n3EB68AFF 10344E5C\n1E8047FE 8AF37511\n7E0DC3BE 047E25F3\n1F74278E 5C5FEB9D\n4C15D048 51F83956\n49CB8444 92F205F4\nAA1FFFEE CC8807CE\nDA5B89AD CF5B638A\n8BF3A599 D96C20DE\n56D5EC4D 8882C313\nDB9E1C75 C951625B\n44081C96 7798A844\n90AECEA2 D7909D29\n1EF0757F CE1F59CC\n2F1F1A84 A9984CEA\n789DB2F8 4A00F830\n58905887 A99D1B9F\n2F35BB1A 579748A8\nF60E3CB9 E66A7096\n4D64910C 627D09B4\nAE59ECA6 AD8234BD\nF8DAE9BE 1D8FD80C\nDC4AE466 66B79730\n508913CE 67165C34\nE522A259 F1D69B8E\n4D09BFFF DC917FF8\n4F46FB0D CD43F82C\nFBDAA0C4 F2FC6242\n71285810 1AACC5F4\n18C1AB69 8C9233B5\nBC86B76F 818DA44A\nD3C72D98 3D0B0266\n1D29A744 9FA406C0\nF1E0D92E 638340DE\n762BCB53 88DAFA51\n9C55F5C3 F8944D81\n3AA790AD 0081FE94\n2185FB3C 7E60E531\nB233AEB7 C624B8F9\nD1A7AF0C A1E53081\n0C8274C0 4975324A\n786FAB66 AAA90B20\n41AA9547 DABA61EA\n7AD0BE56 CBC0CC97\n67030317 BE622AB8\n66F4C3AA 2A23FE11\n472915C3 5B1D2745\n6C08AA74 7E6B371E\n0C376BAE 26029CF9\n7F77A8DF 95A83C3D\n4AC74289 057F5D45\n25246880 F8D63557\nBD17A040 C165A221\n61B2BE3E 0A45D920\n2BFC12AF 40D220AC\n76983884 678F9CC6\n25CE9C63 2ADD7CB6\n157A2B26 2538CD38\n721DCDDA 6CF39C74\nC073D7C6 33C29A56\nD380E870 5C3010DF\n97B713E6 EEFA17D4"},{"key":"pause","title":"暂停随机遇敌","kind":"便利","tags":"不遇怪 免遇敌 走路 骑车 冲浪 无遇敌","note":"行走、骑车和冲浪时暂停随机遇敌。仍可触发钓鱼、碎岩、甜甜香气和剧情战。","format":"GameShark V1/V2","code":"BB50617A 183A08BA"},{"key":"pc","title":"随身电脑","kind":"便利","tags":"仓库 盒子 pc 存取 远程电脑","note":"在能自由行走的地图按 SELECT，临时占用登记道具的快捷键。正常退出电脑后再关码。","format":"GameShark V1/V2","code":"81C7D09C 924EBD21\n649553ED B170C19B\nBCF6CC28 3AF503F0\nDC2E1F2A DBFEB247\nEF59A005 7F9AFC99\nD7AFDE3E AD7C8988\nB7336FE6 EADC3ECA"},{"key":"hatch","title":"快速孵蛋","kind":"培育","tags":"孵化 生蛋 孵蛋 育成屋","note":"将蛋放进队伍后继续走路，加快孵化进度。盒子里的蛋不受影响。","format":"GameShark V1/V2","code":"196E6BF6 8FF1CF0E"},{"key":"egg","title":"相容组合必定产蛋","kind":"培育","tags":"生蛋 孵蛋 产蛋 亲代 孵化 培育屋","note":"在正常检查点生效。先取走已有的蛋，配对不相容时仍不会产蛋。","format":"GameShark V1/V2","code":"A6D80178 3791CE14"},{"key":"protect","title":"己方持续守住","kind":"战斗","tags":"保护 防御 无敌 免伤","note":"拦下原本可被守住的招式。天气伤害、混乱自伤及穿透守住的招式仍生效，联机及伙伴战不要用。","format":"CodeBreaker","code":"A3004F84 0000\n22023E8C 0001\nA3004F84 0000\n22023EAC 0001"},{"key":"bp","title":"BP 100 点","kind":"资源","tags":"BP 点数 积分","note":"玩家分享的原码为 0203B5DE:0064，下方已转为 CodeBreaker 格式。只选一种格式。","format":"CodeBreaker","code":"8203B5DE 0064"},{"key":"coin","title":"游戏币 30,000","kind":"资源","tags":"代币 游戏城 硬币 金币 赌场","note":"游戏币和商店现金分开。玩家分享的原码为 0203B814:7530，下方已转为 CodeBreaker 格式。","format":"CodeBreaker","code":"8203B814 7530"},{"key":"sale","title":"卖出物品时修改金额","kind":"资源","tags":"金钱 无限钱 刷钱 999万 金币 现金","note":"视频标注为 999 万。用廉价物品试卖，异常就立即停用，并还原备份。","format":"CodeBreaker","code":"830050A8 FFFF"}],"videos":[{"p":1,"title":"选初始搭档，迎战小银","kind":"主线","time":"14:52","tags":"开局 若叶镇 御三家 皮丘 劲敌"},{"p":2,"title":"飞行馆与喇叭芽塔路线","kind":"主线","time":"08:20","tags":"桔梗市 生日礼物 飞行道馆 喇叭芽之塔 阿速"},{"p":3,"title":"波克比与大牙狸委托","kind":"支线","time":"01:31","tags":"少女的烦恼 不变之石 若叶镇"},{"p":4,"title":"穿过连接洞，寻找菊草叶和钓竿","kind":"主线","time":"05:35","tags":"御三家 菊叶草 鱼竿"},{"p":5,"title":"虫系馆与呆呆兽传说","kind":"主线","time":"07:54","tags":"桧皮镇 阿笔 虫系道馆 水滴石板"},{"p":6,"title":"桐树林路线与三只精灵的委托","kind":"主线","time":"05:06","tags":"皮丘 小猫怪 绿毛虫 支线"},{"p":7,"title":"收音机、妖精馆与皮皮进化","kind":"主线","time":"06:56","tags":"满金市 妖精道馆 进化之谜 小茜"},{"p":8,"title":"帮大叔解渴，领取每日树果","kind":"支线","time":"01:21","tags":"口渴的大叔 树果汁"},{"p":9,"title":"通信进化与鬼斯任务","kind":"养成","time":"02:54","tags":"通信电缆 通讯电缆 耿鬼 鬼斯通 精灵爷爷 红色碎片"},{"p":10,"title":"训练家学校谜团与大嘴娃","kind":"支线","time":"05:00","tags":"七大不可思议 训练家第一步 帅与可爱"},{"p":11,"title":"塔中修行与毛头小鹰","kind":"收集","time":"01:05","tags":"修行的难题 喇叭芽之塔"},{"p":12,"title":"寻找姆克儿，参加阿始的节目","kind":"支线","time":"01:24","tags":"桔梗市 阿始的新节目"},{"p":13,"title":"桧皮镇到桐树林的委托","kind":"支线","time":"04:18","tags":"桧皮镇 桐树林"},{"p":14,"title":"调查道路上的红色火球","kind":"支线","time":"00:45","tags":"29号道路 红色火球之谜 小火焰猴"},{"p":15,"title":"寻找失约的朋友与一般系特训","kind":"支线","time":"01:53","tags":"满金市 如期未至的朋友 一般属性大师"},{"p":16,"title":"碎岩与拦路树的处理方法","kind":"支线","time":"02:22","tags":"碎岩术 奇怪的树 奇异的树 36号道路 哈欠"},{"p":17,"title":"调整特性、性格与遗传招式","kind":"养成","time":"02:47","tags":"蛋招式 改性格 改特性 遗传技能 孩子一生平安 时拉比"},{"p":18,"title":"自行车与阿球的朝圣行程","kind":"收集","time":"02:14","tags":"单车 头号球迷 钢铁先生"},{"p":19,"title":"火斑喵与强制锻炼器","kind":"养成","time":"01:33","tags":"家乡的味道 故乡的味道 大马拉萨达"},{"p":20,"title":"满金地下街的玩偶和代币盒","kind":"收集","time":"05:55","tags":"遗失的玩偶 大师球 金色王冠 闪耀的一等星 游戏币"},{"p":21,"title":"参加满金市的装扮大会","kind":"支线","time":"03:31","tags":"Cosplay Cos大会 岩铁 8bit"},{"p":22,"title":"刷游戏币与聂梓签名","kind":"收集","time":"03:28","tags":"无限金币 代币 满金市 游戏城"},{"p":23,"title":"平息黑暗洞穴的暴动","kind":"支线","time":"01:39","tags":"狂暴宝可梦 黑暗穴"},{"p":24,"title":"调查公寓绿光与寻找失踪的父亲","kind":"支线","time":"01:48","tags":"满金市 桐树林 玛琳"},{"p":25,"title":"找回过动猿，收集黄色头巾","kind":"收集","time":"05:38","tags":"失散的过动猿 怯场的男友 华丽大赛"},{"p":26,"title":"为美发师寻找时髦精灵","kind":"支线","time":"00:58","tags":"时髦的宝可梦 美发兄弟"},{"p":27,"title":"满金大楼的挖矿与分布工具","kind":"收集","time":"04:32","tags":"满金综合大楼 百货大楼 挖矿套装 挖掘 道路分布器"},{"p":28,"title":"自然公园与极巨喇叭芽","kind":"主线","time":"05:28","tags":"碧绿石板 极巨化"},{"p":29,"title":"夏日祭与走失的小锯鳄","kind":"主线","time":"17:34","tags":"迷路的小锯鳄 小巨鳄 迷途"},{"p":30,"title":"怪力术与冰系馆路线","kind":"主线","time":"06:16","tags":"冰系道馆 卡吉镇 柳伯"},{"p":31,"title":"遗迹收集与化石研究","kind":"收集","time":"07:25","tags":"阿露福遗迹 研究所"},{"p":32,"title":"卡吉镇解谜与地下偶像的委托","kind":"主线","time":"13:27","tags":"闪耀的电波 闪耀的暗影 爱"},{"p":33,"title":"阿始的后续节目与金色王冠","kind":"养成","time":"04:38","tags":"极限特训 极限秀 最后的大哥秀 金冠"},{"p":34,"title":"解锁超级进化与潮旋","kind":"主线","time":"03:31","tags":"Mega 进化 钥石 漩涡 寻找百合"},{"p":35,"title":"追查超级进化失控事件（一）","kind":"支线","time":"03:58","tags":"失控超级进化 1 Mega"},{"p":36,"title":"大食花的超级进化路线","kind":"养成","time":"01:36","tags":"痛苦的大食花 Mega 桔梗市"},{"p":37,"title":"灯塔救援与攀岩路线","kind":"主线","time":"19:15","tags":"浅葱市 雷电石板 攀岩术"},{"p":38,"title":"钢系馆挑战超级大钢蛇","kind":"主线","time":"03:07","tags":"钢系道馆 Mega"},{"p":39,"title":"格斗馆挑战与飞翔解锁","kind":"主线","time":"02:03","tags":"格斗道馆 Mega 姆克鹰 飞空术"},{"p":40,"title":"送信与追查假货商人","kind":"支线","time":"01:38","tags":"传递信件 奸商 缘朱市 35号道路 31号道路"},{"p":41,"title":"找到舞伴，用探宝器找钥匙","kind":"收集","time":"01:35","tags":"花舞鸟 遗失的钥匙 舞者 缘朱市"},{"p":42,"title":"图书逾期与烧焦塔的气球","kind":"支线","time":"01:17","tags":"缘朱市 周三 气球宝可梦"},{"p":43,"title":"赴约与照料牧场大奶罐","kind":"支线","time":"02:30","tags":"遥远的约定 哞哞牧场 没精神"},{"p":44,"title":"海边外卖与粉红头巾","kind":"收集","time":"02:58","tags":"彼岸的宝可梦 浅葱市 粉色头巾"},{"p":45,"title":"电气鼠聚会与电视里的洛托姆","kind":"收集","time":"03:34","tags":"深夜电视异闻录 电气鼠派对 洋馆"},{"p":46,"title":"探访洋馆，寻找幽灵石板","kind":"收集","time":"02:05","tags":"森之洋馆"},{"p":47,"title":"白裙女孩与沙奈朵","kind":"收集","time":"00:41","tags":"浅葱市 灯塔 周二 白色长裙"},{"p":48,"title":"好钓竿与宝石海星的超级进化","kind":"养成","time":"01:46","tags":"鱼竿 Mega 海星连接宇宙"},{"p":49,"title":"海上传说与蓝色头巾","kind":"收集","time":"04:55","tags":"海之传说 神兽 黑色千针鱼 41号水路"},{"p":50,"title":"追查超级进化失控事件（二）","kind":"支线","time":"05:31","tags":"失控超级进化 2 Mega"},{"p":51,"title":"凑齐五色头巾，找红绿两色","kind":"收集","time":"01:59","tags":"五彩斑斓的头巾 红色头巾 绿色头巾 梅丽莎"},{"p":52,"title":"追寻服装店梦中的银色精灵","kind":"支线","time":"02:35","tags":"如梦似幻般的银"},{"p":53,"title":"追查超级进化失控事件（三）","kind":"支线","time":"03:22","tags":"失控超级进化 3 Mega"},{"p":54,"title":"帕底亚商人与忍者捉迷藏","kind":"支线","time":"02:00","tags":"卡吉镇 帕迪亚 礼物梦 忍法"},{"p":55,"title":"异界气息与忍者的错位修行","kind":"支线","time":"01:57","tags":"擂钵山 周日 非现世的气息 错位的忍道"},{"p":56,"title":"龙系馆挑战与龙穴解谜","kind":"主线","time":"12:57","tags":"龙系道馆 龙之石板 龙穴危机"},{"p":57,"title":"愤怒之湖和卡吉镇基地","kind":"主线","time":"08:48","tags":"闪光暴鲤龙 红色暴鲤龙 火箭队"},{"p":58,"title":"寂静之丘的失控事件（四）","kind":"支线","time":"06:25","tags":"失控超级进化 4 Mega"},{"p":59,"title":"亚玄的试炼与波导之力","kind":"养成","time":"05:25","tags":"波导的勇者 利欧路 路卡利欧 孵蛋"},{"p":60,"title":"火箭队事件与三圣兽的考验","kind":"主线","time":"28:14","tags":"洛奇亚 黑化 三神兽"},{"p":61,"title":"凤王拼图与幽灵馆路线","kind":"主线","time":"11:15","tags":"凤王解谜 幽灵道馆 散华"},{"p":62,"title":"跨越一百五十年的故事结局","kind":"主线","time":"12:37","tags":"致150年后的你 最终章"},{"p":63,"title":"夺回精灵与调配能量餐","kind":"支线","time":"00:50","tags":"湛蓝市 被抢走的宝可梦 药店 完美的能量餐"},{"p":64,"title":"追查太阳珊瑚不安的原因","kind":"支线","time":"01:59","tags":"湛蓝市 极巨好坏星"},{"p":65,"title":"解除封印与化解宝石误会","kind":"支线","time":"02:33","tags":"楔石 黑暗洞穴 勾魂眼 小碎钻"},{"p":66,"title":"遗忘爷爷与招式回忆","kind":"养成","time":"01:03","tags":"被遗忘的遗忘 回忆技能 遗忘招式"},{"p":67,"title":"集齐五色玻璃哨与属性宝石","kind":"收集","time":"02:44","tags":"无限属性宝石 玻璃笛"},{"p":68,"title":"追踪三只精灵的山顶之旅","kind":"支线","time":"04:44","tags":"水与火的修罗场 山顶的秘密 来自未来的回响 木木枭 水水獭 火球鼠"},{"p":69,"title":"龙穴里捣乱的圆陆鲨","kind":"收集","time":"00:59","tags":"周六 是谁在捣乱 烈咬陆鲨"},{"p":70,"title":"连接洞深处寻找拉普拉斯","kind":"收集","time":"01:34","tags":"周五 乘龙 洞穴深处的回响"},{"p":71,"title":"阿速与大比鸟的超级进化","kind":"养成","time":"03:34","tags":"向往天空的理由 Mega 比雕"},{"p":72,"title":"柳伯与雪妖女的超级进化","kind":"养成","time":"04:41","tags":"无法冻结的时间 Mega 冰天地"},{"p":73,"title":"桐树林与巨钳螳螂的超级进化","kind":"养成","time":"02:23","tags":"阿笔 钢铁与黑曜 黑曜与钢铁 Mega"},{"p":74,"title":"小茜与皮可西的超级进化","kind":"养成","time":"02:37","tags":"霓虹灯外的月光 Mega"},{"p":75,"title":"追查希鲁夫遗产与多边兽进化","kind":"支线","time":"06:01","tags":"连接未来的牵绊 精灵爷爷 黑暗穴"},{"p":76,"title":"呆壳兽的超级进化与伊布","kind":"养成","time":"02:01","tags":"异样的呆呆兽 呆呆兽之井 Mega"},{"p":77,"title":"追踪被海浪卷走的乌波","kind":"支线","time":"01:37","tags":"漆黑的魅影 吉野市 51号水路"},{"p":78,"title":"胡桃的摄影委托与闪光催眠貘","kind":"收集","time":"03:10","tags":"风景特辑 拍照"},{"p":79,"title":"寻找正辉，解锁同步器","kind":"收集","time":"03:54","tags":"消失的正辉"},{"p":80,"title":"一周目联盟决战与初始伙伴","kind":"主线","time":"25:16","tags":"联盟冠军 御三家 通关"},{"p":81,"title":"通关后的对战开拓区","kind":"主线","time":"01:53","tags":"完结 对战塔"}],"battles":[{"opp":"阿速","last":"map_46_5","seq":"66","mon":[["姆克儿","Lv.7","无","吹飞","电光一闪","翅膀攻击","影子分身"],["毽子花","Lv.8","橙橙果","寄生种子","吸取","光合作用","撞击"],["比比鸟","Lv.9","无","掷泥","电光一闪","起风","羽栖"]],"en":"Falkner","city":"桔梗市","element":"飞行","badge":"wing","p":2,"tip":"用电招对付姆克儿和比比鸟。毽子花会寄生种子和光合作用，换火或飞行招式尽快处理。比比鸟用掷泥降低命中后，可以换人解除影响。","tags":"飞行馆 鸟馆 第一馆 一馆 1馆"},{"opp":"阿笔","last":"map_47_0","seq":"72","mon":[["大针蜂","Lv.14","橙橙果","虫咬","磨砺","乱击","急速折返"],["蜂女王","Lv.14","无","致命针刺","乱击","虫咬","起风"],["飞天螳螂","Lv.16","文柚果","电光一闪","连斩","翅膀攻击","急速折返"]],"en":"Bugsy","city":"桧皮镇","element":"虫","badge":"leaf","p":5,"tip":"把岩石招式留给蜂女王和飞天螳螂，二者都四倍弱岩。飞天螳螂携带文柚果，还能用电光一闪补刀，残血时别贪一回合。","tags":"虫系馆 第二馆 二馆 2馆"},{"opp":"小茜","last":"map_50_28","seq":"111","mon":[["皮皮","Lv.17","进化奇石","天使之吻","暗影球","挥指","月光"],["长耳兔","Lv.19","无","火焰拳","雷电拳","冰冻拳","二连踢"],["姆克鸟","Lv.21","无","翅膀攻击","搏命","燕返","吹飞"],["大奶罐","Lv.23","吃剩的东西","嬉闹","铁头","喝牛奶","重踏"]],"en":"Whitney","city":"满金市","element":"妖精","badge":"heart","p":7,"tip":"先压低姆克鸟的体力，减少「搏命」的威胁。大奶罐有吃剩的东西和喝牛奶，优先用挑衅限制回复，再集中输出。格斗系要提防嬉闹。","tags":"妖精馆 奶牛 第三馆 三馆 3馆 一般系"},{"opp":"柳伯","last":"map_53_3","seq":"278","mon":[["雪妖女","Lv.27","无","暴风雪","极光幕","冰砾","暗影球"],["白海狮","Lv.27","文柚果","冲浪","暴风雪","睡觉","梦话"],["玛狃拉","Lv.29","恶之宝石","冰砾","暗袭要害","冰冻拳","十字剪"],["象牙猪","Lv.30","枝荔果","冰柱坠击","岩崩","地震","冷冻干燥"]],"en":"Pryce","city":"卡吉镇","element":"冰","badge":"snow","p":30,"tip":"火系能打冰系，却怕白海狮的冲浪和象牙猪的地震。用格斗招式处理玛狃拉。若派水系迎战象牙猪，先留意它的冷冻干燥。","tags":"冰系馆 第四馆 四馆 4馆"},{"opp":"蜜柑","last":"map_51_1","seq":"228","mon":[["盔甲鸟","Lv.35","巧可果","羽栖","隐形岩","勇鸟猛攻","吹飞"],["自爆磁怪","Lv.36","无","加农光炮","电磁飘浮","放电","电磁波"],["佛烈托斯","Lv.36","无","地震","大爆炸","剧毒","陀螺球"],["托戈德玛尔","Lv.38","超级石","麻麻刺刺","铁头","尖刺防守","蹭蹭脸颊"],["大钢蛇","Lv.39","超级石","铁尾","尖石攻击","诅咒","陀螺球"]],"en":"Jasmine","city":"浅葱市","element":"钢","badge":"metal","p":38,"tip":"盔甲鸟能用隐形岩和吹飞消耗全队，先限制它撒钉。自爆磁怪有电磁飘浮，别只带地面招式。留火招打佛烈托斯，再用水系特攻压大钢蛇。","tags":"阿蜜 钢系馆 第五馆 第六馆 浅黄市"},{"opp":"阿四","last":"map_51_2","seq":"83","mon":[["铁骨土人","Lv.34","无","爆裂拳","摔打","健美","岩崩"],["蚊香泳士","Lv.35","无","催眠术","冲浪","真气拳","深渊翻滚"],["战舞郎","Lv.36","力量头带","三连踢","近身战","击掌奇袭","音速拳"],["弃世猴","Lv.37","力量头带","愤怒之拳","健美","吸取拳","逆鳞"],["姆克鹰","Lv.35","超级石","近身战","羽栖","守住","勇鸟猛攻"]],"en":"Chuck","city":"湛蓝市","element":"格斗","badge":"fist","p":39,"tip":"蚊香泳士会催眠术，可提前带解眠药或零余果。对弃世猴少用低伤害多段招式，避免愤怒之拳威力越叠越高。留电招或岩招给姆克鹰。","tags":"格斗馆 第五馆 第六馆"},{"opp":"小椿","last":"map_54_0","seq":"375","mon":[["暴鲤龙","Lv.39","烛木果","攀瀑","冰冻牙","咬碎","龙之舞"],["哈克龙","Lv.40","无","龙息","水流尾","电磁波","神速"],["刺龙王","Lv.42","龙之牙","水炮","龙之波动","冰冻光束","烟幕"],["七夕青鸟","Lv.42","无","龙之波动","月亮之力","羽栖","燕返"],["大力鳄","Lv.44","超级石","龙之舞","神速","冰冻牙","水流裂破"]],"en":"Clair","city":"烟墨市","element":"龙","badge":"dragon","p":56,"tip":"暴鲤龙的烛木果能减弱第一次效果绝佳的电招，准备补刀。刺龙王用妖精或龙招处理。暴鲤龙、大力鳄都会龙之舞，别连续给它们强化机会。","tags":"龙系馆 第七馆 七馆 7馆"},{"opp":"松叶","last":"map_51_0","seq":"82","mon":[["随风球","Lv.48","气势披带","暗影球","空气之刃","磷火","吸取力量"],["梦妖魔","Lv.48","博识眼镜","暗影球","魔法火焰","诡计","魔法闪耀"],["水晶灯火灵","Lv.49","咒术之符","暗影球","喷射火焰","能量球","磷火"],["黑夜魔灵","Lv.50","吃剩的东西","暗影拳","冰冻拳","磷火","分担痛楚"],["火暴兽","Lv.51","木炭","喷火","喷射火焰","暗影球","真气弹"],["耿鬼","Lv.52","超级石","暗影球","污泥炸弹","真气弹","诡计"]],"en":"Morty","city":"缘朱市","element":"幽灵","badge":"ghost","p":61,"tip":"随风球有气势披带。它和水晶灯火灵、黑夜魔灵都会磷火，恶系特攻手更稳。先压低火暴兽的体力来削弱喷火，面对耿鬼要提防真气弹。","tags":"幽灵馆 鬼系馆 圆朱市 第八馆 八馆 8馆"},{"opp":"一树","last":"map_1_75","seq":"558","mon":[["天然鸟","Lv.53","气势披带","光墙","反射壁","急速折返","空气之刃"],["青铜钟","Lv.53","吃剩的东西","戏法空间","陀螺球","隐形岩","地震"],["迷唇姐","Lv.53","广角镜","恶魔之吻","精神强念","冰冻光束","戏法空间"],["椰蛋树","Lv.55","文柚果","精神强念","终极吸取","催眠粉","守住"],["奇麒麟","Lv.55","生命宝珠","巨声","精神强念","诡计","守住"],["呆壳兽","Lv.56","超级石","冥想","热水","精神冲击","偷懒"]],"en":"Will","city":"四天王","element":"超能力","badge":"eye","p":80,"tip":"天然鸟带气势披带，能开光墙和反射壁。可先用挑衅，或用劈瓦拆墙。青铜钟和迷唇姐都会戏法空间，要给呆壳兽留能打断冥想和回复的后手。","tags":"超能系 天王一树"},{"opp":"阿桔","last":"map_1_78","seq":"559","mon":[["阿利多斯","Lv.54","气势披带","黏黏网","毒菱","毒击","突袭"],["佛烈托斯","Lv.54","凸凸头盔","隐形岩","撒菱","陀螺球","大爆炸"],["摩鲁蛾","Lv.55","黑色污泥","蝶舞","虫鸣","精神强念","接棒"],["臭臭泥","Lv.55","黑色污泥","变小","睡觉","诅咒","毒击"],["叉字蝠","Lv.56","吃剩的东西","剧毒","羽栖","勇鸟猛攻","挑衅"],["妙蛙花","Lv.57","超级石","寄生种子","光合作用","污泥炸弹","终极吸取"]],"en":"Koga","city":"四天王","element":"毒","badge":"poison","p":80,"tip":"阿利多斯会黏黏网和毒菱，佛烈托斯会隐形岩和撒菱。用挑衅阻止铺场，或留高速旋转清场。火招优先处理佛烈托斯，警惕它的大爆炸。","tags":"毒系 阿橘"},{"opp":"希巴","last":"map_1_77","seq":"560","mon":[["战舞郎","Lv.57","无","击掌奇袭","高速旋转","近身战","音速拳"],["快拳郎","Lv.57","生命宝珠","吸取拳","音速拳","雷电拳","冰冻拳"],["飞腿郎","Lv.57","力量头带","飞膝踢","守住","岩石封锁","佯攻"],["怪力","Lv.57","木子果","爆裂拳","尖石攻击","雷电拳","子弹拳"],["列阵兵","Lv.58","超级石","近身战","尖石攻击","毒击","背水一战"],["大钢蛇","Lv.59","吃剩的东西","扑击","地震","岩石爆击","守住"]],"en":"Bruno","city":"四天王","element":"格斗","badge":"fist","p":80,"tip":"快拳郎的雷电拳、冰冻拳和怪力的尖石攻击都能反打飞行系。带超能力招式对付格斗手，把水或火系特攻留给大钢蛇。","tags":"格斗系"},{"opp":"梨花","last":"map_1_76","seq":"561","mon":[["乌鸦头头","Lv.58","生命宝珠","突袭","暗袭要害","勇鸟猛攻","急速折返"],["月亮伊布","Lv.60","吃剩的东西","祈愿","欺诈","剧毒","守住"],["玛狃拉","Lv.58","气势披带","冰砾","暗袭要害","拍落","踢倒"],["黑鲁加","Lv.59","超级石","诡计","恶之波动","喷射火焰","污泥炸弹"],["霸王花","Lv.59","黑色污泥","催眠粉","寄生种子","污泥炸弹","光合作用"],["班基拉斯","Lv.59","超级石","尖石攻击","拍落","地震","冰冻牙"]],"en":"Karen","city":"四天王","element":"恶","badge":"moon","p":80,"tip":"月亮伊布会祈愿、守住和剧毒，用挑衅限制它，再用妖精系特攻突破。黑鲁加和霸王花都有污泥炸弹，及时换下妖精系。留格斗招式对付班基拉斯。","tags":"恶系 天王梨花"},{"opp":"阿渡","last":"map_1_79","seq":"562","mon":[["化石翼龙","Lv.59","气势披带","隐形岩","挑衅","顺风","咬碎"],["暴鲤龙","Lv.61","生命宝珠","龙之舞","攀瀑","地震","冰冻牙"],["喷火龙","Lv.62","超级石","闪焰冲锋","龙爪","雷电拳","羽栖"],["快龙","Lv.62","机变骰子","鳞射","神速","地震","羽栖"],["快龙","Lv.63","讲究头带","神速","地震","龙爪","火焰拳"],["快龙","Lv.64","超级石","暴风","打雷","流星群","羽栖"]],"en":"Lance","city":"联盟冠军","element":"龙","badge":"crown","p":80,"tip":"化石翼龙带气势披带，会顺风和隐形岩。用电招解决暴鲤龙，给三只快龙留冰或妖精招式。前两只会神速，别靠残血抢先手。最后一只携带超级石，会打雷、暴风、流星群和羽栖。","tags":"渡 冠军 阿渡 快龙 宝可梦联盟"}]};
 'use strict';
 const $=id=>document.getElementById(id);
 const paths={
+ badge:'M12 2 21 6V11Q20 18 12 22 4 18 3 11V6ZM8 10 12 14 16 10',
+ moon:'M21 14A9 9 0 1 1 10 3A8 8 0 0 0 21 14Z',
+ sun:'M12 2V4M12 20V22M2 12H4M20 12H22M5 5L6 6M18 18L19 19M5 19L6 18M18 6L19 5M17 12A5 5 0 1 0 7 12A5 5 0 0 0 17 12',
+ auto:'M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12ZM12 3V21M15 6V18M18 8V16',
  star:'M12 2 15 8.5 22 9.3 17 14.3 18.3 21.5 12 18 5.7 21.5 7 14.3 2 9.3 9 8.5Z',
  search:'M20.5 20.5 16.3 16.3M18.5 10.8A7.7 7.7 0 1 1 3.1 10.8A7.7 7.7 0 1 1 18.5 10.8Z',
  close:'M6 6 18 18M18 6 6 18',
@@ -454,19 +644,24 @@ const icon=name=>'<i>'+svg(name)+'</i>';
 document.querySelectorAll('[data-ico]').forEach(el=>el.innerHTML=svg(el.dataset.ico));
 const wiki='https://sum-light.github.io/azoth-wiki/',video='https://www.bilibili.com/video/BV1Bqad6TEm1/',git='https://github.com/g0dw5/gen3-save-editor/';
 const resources=[['野生分布','locations/'],['道具获取','items/'],['精灵图鉴','pokemon/'],['支线任务','sidequests/'],['城都地图','locations/atlas/'],['时间事件','events/'],['配信中心','distribution/'],['水银 HOME','home/']];
-const titles={guides:'攻略问答',cheats:'金手指',videos:'流程视频',tools:'实用工具',saved:'我的收藏'};
+const titles={guides:'攻略问答',battles:'对战手册',cheats:'金手指',videos:'流程视频',tools:'实用工具',saved:'我的收藏'};
 const esc=x=>String(x).replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]));
 const a=(url,t)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url.startsWith('https://')?url:wiki+url)+'">'+esc(t)+icon('external')+'</a>';
 const letters=x=>String(x||'').toLowerCase().normalize('NFKC').replace(/[\s，,。!?？：:、·“”「」~#]/g,'');
 const guides=DATA.guides.map((g,i)=>({...g,id:'g'+i,type:'guides',kind:g.category}));
 const codes=DATA.codes.map(c=>({...c,id:'c'+c.key,type:'cheats'}));
 const vids=DATA.videos.map(v=>({...v,id:'v'+v.p,type:'videos',url:video+'?p='+v.p}));
-const all=[...guides,...codes,...vids], pages={guides,cheats:codes,videos:vids};
+const battles=DATA.battles.map((r,i)=>{
+ const l=r.mon.map(m=>Number(m[1].slice(3)));
+ const kind=i<8?'道馆':'联盟',lv='Lv.'+Math.min(...l)+'–'+Math.max(...l);
+ return {...r,id:'b'+r.seq,kind,lv,type:'battles',area:r.city,title:r.opp+' '+r.city+' '+r.element+'系'+kind,tags:r.tags+' '+r.en+' '+r.mon.map(m=>m[0]).join(' ')+' '+(kind==='道馆'?r.city.replace(/[市镇]$/,'')+'道馆':'宝可梦联盟')+' 英文攻略',answer:r.tip+' '+r.mon.flat().join(' ')};
+});
+const all=[...guides,...codes,...battles,...vids], pages={guides,cheats:codes,videos:vids,battles};
 let tab='guides',filter='全部',query='',expanded=new Set(['g0']),mode='',rom='',romClass='',checking=false;
 function read(key){
  try{const list=JSON.parse(localStorage.getItem('azoth.133.'+key)||'[]');return new Set(Array.isArray(list)?list:[])}catch{return new Set()}
 }
-const stars=read('stars'),seen=read('watched');
+const stars=read('stars'),seen=read('watched'),won=read('won');
 function save(key,list){
  try{localStorage.setItem('azoth.133.'+key,JSON.stringify([...list]));return true}catch{return false}
 }
@@ -475,11 +670,78 @@ function notify(msg){
  notify.timeout=setTimeout(()=>$('toast').className='',2400)
 }
 const star=r=>'<button class="star '+(stars.has(r.id)?'on':'')+'" data-star="'+r.id+'" aria-pressed="'+stars.has(r.id)+'" aria-label="收藏'+esc(r.title)+'">'+icon('star')+'</button>';
+const medals={
+ wing:['#317abb','M3 6L21 4 17 10H9L15 12 12 15H8L11 17 8 20 4 14Z'],
+ leaf:['#4b8a3c','M20 3C20 15 18 22 6 18 0 9 11 6 20 3ZM4 21 15 10'],
+ heart:['#c74e73','M12 20 4 12C-1 5 8 1 12 7 16 1 25 5 20 12Z'],
+ snow:['#268baf','M12 2V22M3 7 21 17M3 17 21 7M9 4 12 7 15 4M9 20 12 17 15 20M4 10 7 9 6 6M18 18 17 15 20 14M4 14 7 15 6 18M18 6 17 9 20 10'],
+ metal:['#566f86','M7 3H17L22 12 17 21H7L2 12ZM16 12A4 4 0 1 1 8 12A4 4 0 0 1 16 12'],
+ fist:['#c25837','M6 20V16L3 11V7Q5 5 7 8V5Q9 2 11 5Q13 1 15 5Q17 3 19 6V10L21 11V15L17 20ZM7 8V11M11 5V10M15 5V10M19 10H12Q10 13 15 14H16'],
+ dragon:['#6556b0','M4 20 6 13 3 10 10 8 12 3 14 7 20 4 18 10 21 14 15 17 12 15 9 21ZM14 11H15'],
+ ghost:['#8461a5','M4 20V11A8 8 0 1 1 20 11V20L16 17 12 20 8 17ZM9 9V12M15 9V12'],
+ eye:['#b85488','M1 12Q12-3 23 12 12 27 1 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12'],
+ poison:['#9755a1','M12 3 19 12A8 8 0 1 1 5 12ZM9 15Q9 17 12 17'],
+ moon:['#475379','M19 16A9 9 0 1 1 9 4A9 9 0 0 0 19 16Z'],
+ crown:['#a66a1e','M3 6 8 11 12 4 16 11 21 6 19 17H5ZM6 20H18']
+};
+const manual='https://github.com/RiFa-Innovation/pkmn-azoth-translation/blob/main/docs/guide/walkthrough.html';
+function medal(r,earned=false) {
+ const [h,d]=medals[r.badge];
+ return '<span aria-hidden="true" class="medal'+(earned?' earned':'')+'" style="--h:'+h+'"><svg viewBox="0 0 24 24"><path d="'+d+'"/></svg></span>'
+}
+function deck(sidebar=false){
+ const total=battles.slice(0,8).filter(b=>won.has(b.id)).length;
+ const list=battles.slice(0,8).map(b=>'<button data-fight="'+b.id+'" title="'+b.opp+' · '+b.city+'" aria-label="查看'+b.opp+'对战攻略">'+medal(b,won.has(b.id))+(sidebar?'<small>'+b.opp+'</small>':'')+'</button>').join('');
+ return '<div class="deckTop"><button data-page="battles">城都八馆'+icon('right')+'</button><span>'+total+' / 8 枚徽章</span></div><div class="medals">'+list+'</div>'+(sidebar?'<button class="enterLeague" data-league>四天王与冠军'+icon('right')+'</button>':'')
+}
+function fightCard(r){
+ const done=won.has(r.id),op=expanded.has(r.id),id=r.id;
+ const moves=r.mon.map(([name,lv,item,...m])=>'<li><div><b>'+esc(name)+'</b><span class="level">'+lv+'</span><span class="held">'+(item==='无'?'无携带物':esc(item))+'</span></div><div class="moves">'+m.map(s=>'<span>'+esc(s)+'</span>').join('')+'</div></li>').join('');
+ return '<article class="card qa battle '+(op?'open':'')+'" id="'+id+'"><button class="question" data-toggle="'+id+'" aria-expanded="'+op+'" aria-controls="a'+id+'">'+medal(r,done)+'<span><strong>'+r.opp+'</strong><small class="lvl">'+r.lv+'</small><span class="meta">'+r.city+' · '+r.element+'系'+(done?' · 已击败':'')+'</span></span>'+icon('down')+'</button>'+star(r)+
+ '<div class="answer" id="a'+id+'" '+(op?'':'hidden')+'><div class="tactic"><b>打法建议</b>'+esc(r.tip)+'</div><div class="sidehead matchup"><h3>基础阵容 · '+r.mon.length+' 只</h3><button class="win" data-win="'+id+'" aria-pressed="'+done+'">'+icon('seen')+(done?'已击败':'标记击败')+'</button></div><ol class="roster">'+moves+'</ol><div class="links">'+a('locations/'+r.last+'/','中文数据')+a(manual+(r.kind==='道馆'?'#L303-L309':'#L332-L337'),'英文攻略')+a(video+'?p='+r.p,'视频 P'+r.p)+'</div></div></article>';
+}
+function matchupInfo(){
+ return '<p class="refnote">按 RiFa 英文攻略编译，逐队核对中文百科。表内是基础等级，再战可能变化。点开查看招式、携带物和打法，也可以标记胜场。</p>';
+}
+function foreignNote(){
+ return '<p class="refnote">英语资料与韩语玩家心得已整理成中文。实况链接按作者标注的章节跳转，部分英文版画面有差异。<button class="inlineBtn" data-page="battles">查看八馆与联盟对战 →</button></p>'
+}
+function adjustTheme(){
+ const root=document.documentElement;
+ const value=root.dataset.theme||'auto';
+ const dark=value==='dark'||(value==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);
+ root.dataset.palette=dark?'dark':'light';
+ $('themeMeta').content=dark?'#0e1e20':'#f6f8f4';
+ $('theme').innerHTML=icon(value==='auto'?'auto':dark?'moon':'sun');
+ const title='外观 · '+({auto:'跟随系统',light:'浅色',dark:'深色'}[value]);
+ $('theme').setAttribute('aria-label',title+'，点击切换');$('theme').title=title;
+ return title;
+}
+adjustTheme();
+matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',adjustTheme);
+function switchTheme(){
+ const root=document.documentElement;
+ const mode=root.dataset.theme||'auto';
+ const isDark=matchMedia('(prefers-color-scheme: dark)').matches;
+ const pair=isDark?['light','dark']:['dark','light'];
+ const theme=mode==='auto'?pair[0]:mode===pair[0]?pair[1]:'auto';
+ root.dataset.theme=theme;
+ try{localStorage.setItem('azoth.133.theme',theme)}catch{}
+ notify(adjustTheme())
+}
+function switchFight(id){
+ const row=battles.find(b=>b.id===id);
+ if(!row)return;
+ openPage('battles',false,true,row.kind,id);
+ requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}));
+}
+
 function card(r){
+ if(r.type==='battles')return fightCard(r);
  const t=esc(r.title),id=r.id,op=expanded.has(id);
  if(r.type==='guides'){
- const src=a(r.url,'查看出处')+(r.links||[]).map(pair=>a(pair[1],pair[0])).join('')+(r.p?a(video+'?p='+r.p,'视频 P'+r.p):'');
- return '<article class="card qa '+(op?'open':'')+'" id="'+id+'"><button class="question" data-toggle="'+id+'" aria-expanded="'+op+'" aria-controls="a'+id+'"><span class="meta"><b>'+esc(r.category)+'</b>'+esc(r.area)+'</span><strong>'+t+'</strong>'+icon('down')+'</button>'+star(r)+'<div class="answer" id="a'+id+'" '+(op?'':'hidden')+'>'+r.answer.split('\n').map(p=>'<p>'+esc(p)+'</p>').join('')+'<div class="links">'+src+'</div></div></article>'
+ const src=a(r.url,r.area.includes('英文')?'英文原文':'查看出处')+(r.links||[]).map(pair=>a(pair[1],pair[0])).join('')+(r.p?a(video+'?p='+r.p,'视频 P'+r.p):'');
+ return '<article class="card qa '+(op?'open':'')+'" id="'+id+'"><button class="question" data-toggle="'+id+'" aria-expanded="'+op+'" aria-controls="a'+id+'"><span class="meta"><b>'+esc(r.category)+'</b>'+esc(r.area)+(r.foreign&&!r.area.includes('英文')?'<em>'+esc(r.foreign)+'</em>':'')+'</span><strong>'+t+'</strong>'+icon('down')+'</button>'+star(r)+'<div class="answer" id="a'+id+'" '+(op?'':'hidden')+'>'+r.answer.split('\n').map(p=>'<p>'+esc(p)+'</p>').join('')+'<div class="links">'+src+'</div></div></article>'
  }
  if(r.type==='cheats'){
  const n=r.code.split('\n').length,warn=r.kind==='资源',cb=r.format==='CodeBreaker';
@@ -490,28 +752,61 @@ function card(r){
 }
 function side(){
  $('starTotal').textContent=stars.size;
+ $('starTotal').hidden=stars.size===0;
+ $('badges').innerHTML=deck(true);
+ $('spotlight').innerHTML=tab==='guides'&&!query&&filter==='全部'?deck():'';
+
  const done=vids.filter(v=>seen.has(v.id)).length, v=vids.find(v=>!seen.has(v.id));
  $('progress').textContent='已看 '+done+' / '+vids.length+' 集视频';
  $('fill').style.width=done*100/vids.length+'%';
  $('next').textContent=v?'下一集 · P'+v.p+' '+v.title:'全部看完，再看一遍 ↗';$('next').dataset.next=v?v.id:'v1';
 }
 $('useful').innerHTML=resources.map(pair=>a(pair[1],pair[0])).join('');
+function progressPanel(){
+ return '<section class="box" id="transfer"><h3>迁移手册进度</h3><p>重新添加主屏幕图标或换设备前，在旧入口复制进度码。到新入口的「工具」粘贴并合并。仅包含收藏、胜场和视频标记，不含游戏存档。</p><input type="text" id="moveData" placeholder="在此粘贴进度码" aria-label="进度码" autocorrect="off" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="4000"><div class="links"><button id="sendProgress">'+icon('copy')+'复制进度码</button><button id="getProgress">合并进度</button></div><p id="moved" role="status"></p></section>'
+}
+const progressParts=[[stars,'stars',all],[won,'won',battles],[seen,'watched',vids]];
+async function exportData(){
+ const record='AZ133:'+progressParts.map(([set,,allowed])=>allowed.filter(r=>set.has(r.id)).map(r=>r.id).join(',')).join('|');
+ $('moveData').value=record;
+ try{await navigator.clipboard.writeText(record);$('moved').textContent='已复制。到新入口的工具页粘贴并合并。'}
+ catch{$('moveData').focus();$('moveData').select();$('moved').textContent='进度码已选中，请手动复制。'}
+}
+function importData(){
+ const s=$('moveData').value.trim(), chunks=s.slice(6).split('|');
+ if(!s.startsWith('AZ133:')||chunks.length!==3||chunks.some((c,i)=>c&&c.split(',').some(id=>!progressParts[i][2].some(r=>id===r.id)))){
+   $('moved').textContent='无法识别这段进度码，请检查是否完整。';return;
+ }
+ let ok=true;
+ chunks.forEach((c,i)=>{
+  const [set,k]=progressParts[i];
+  for (const id of c.split(',').filter(Boolean))set.add(id);
+  if(!save(k,set))ok=false;
+ });
+ side();
+ $('moved').textContent=(ok?'已合并。':'浏览器限制存储，本次打开期间有效。')+'收藏 '+stars.size+' 项，击败 '+won.size+' 位，看过 '+seen.size+' 集。';
+}
 function renderTools(){
  return '<section class="box"><h3>你的游戏是主线 FC 1.33 吗？</h3><p>选择解压后的 .gba，系统会在本机比对版本，不上传、不改写文件。无需选择 .sav。主线公告标为 1.3.3，文件大小应为 33,554,432 字节。</p><code id="romhash">5ffb1cbd5c28cda9b987b3b445da68e0</code><input id="file" type="file" hidden><button class="primary" data-pick '+(checking?'disabled':'')+'>选择 .gba 核对</button><p role="status" id="verdict" class="'+romClass+'">'+esc(rom)+'</p><div class="links"><button data-page="cheats">查看金手指</button>'+a(git+'blob/main/CHANGELOG.md','校验依据')+'</div></section>'+
+ progressPanel()+
  '<section class="box"><h3>领取配信与整理盒子</h3><p>先拿到皮丘并备份游戏内存档。在配信页挑选精灵，进入水银 HOME 后移入游戏盒子。保存更新并重新从标题页继续。</p><div class="links">'+a('distribution/','领取配信')+a('home/','打开 HOME')+'<button data-query="圆陆鲨">分步教程</button></div></section>'+
  '<section class="box"><h3>游戏百科</h3><div class="toolGrid">'+resources.concat([['版本公告','news/'],['地图与对战','locations/content/']]).map(v=>a(v[1],v[0])).join('')+'</div></section>'+
  '<section class="box"><h3>模拟器与桌面编辑器</h3><p>制作组推荐 iOS 使用 Delta，PC 使用 mGBA。使用 Manic EMU 可先试 mGBA 核心。桌面工具还可以按具体版本生成指定遇敌等代码。</p><div class="links">'+a('https://manicemu.site/zh-cn/guides/import/','游戏导入')+a('https://manicemu.site/zh-cn/guides/cheats/','金手指设置')+a(git+'blob/main/README.zh-CN.md','修改器说明')+'</div></section>'
 }
 function score(r,q){
- const segs=[r.title,r.tags,r.area,r.kind,r.answer,r.code,r.format,titles[r.type],r.type==='videos'?'P'+r.p+' P'+String(r.p).padStart(2,'0'):''].map(letters);
+ const segs=[r.title,r.tags,r.area,r.kind,r.answer,r.foreign,r.code,r.format,titles[r.type],r.type==='videos'?'P'+r.p+' P'+String(r.p).padStart(2,'0'):''].map(letters);
  const mix=segs.join('|');
  if(/^p0*\d+$/.test(q))return r.type==='videos'&&r.p===Number(q.slice(1))?100:0;
  const terms=q.split(/\s+/).filter(Boolean);
  let s=0;
  for(let token of terms){
-   const word=letters(token).replace(/(?:怎么|怎样|如何|在哪里|在哪儿|哪里|在哪|哪儿)(?:才能|可以|能)?(?:获得|获取|拿到|拿|捕捉|抓到|抓|找到|找|用|开启|解锁|领取|领|进化|得到|得|学)?|什么时候(?:出现|能抓|抓)?|几率|请问|为什么|多少|获得|获取|几级|能不能|可以|拿到|有没有|的|吗|呢|呀/g,'')||letters(token);
+   const word=letters(token).replace(/(?:怎么|怎样|如何|在哪里|在哪儿|哪里|在哪|哪儿)(?:才能|可以|能)?(?:打败|打过|打|过|获得|获取|拿到|拿|捕捉|抓到|抓|找到|找|用|开启|解锁|领取|领|进化|得到|得|学)?|怎么配招|如何配招|什么时候(?:出现|能抓|抓)?|几率|请问|为什么|多少|获得|获取|几级|能不能|可以|拿到|有没有|的|吗|呢|呀/g,'')||letters(token);
    if(!word)return 0;
    let best=segs.findIndex(seg=>seg.includes(word));
+   if(best===-1&&word.length>=3){
+    const base=word.replace(/(?:怎么)?(?:打法|配队|配招|对策|阵容|打败|打过|打|攻略|等级|招式|队伍|视频|多少级|进化|卡关|领取|位置|金手指|代码)$/,'');
+    if(base&&base!==word&&mix.includes(base))best=segs.findIndex(seg=>seg.includes(base))
+   }
    if(best===-1&&word.length>=3){const pieces=word.split(/(进化|金手指|代码|捕捉|获取|任务|位置|攻略|视频|时间|领取)/).filter(Boolean);if(pieces.length>1&&pieces.every(x=>mix.includes(x)))best=5}
    if(best===-1)return 0;
    s+=best===0?40:best===1?25:10;
@@ -523,15 +818,17 @@ function warning(){
 }
 function render(){
  const search=!!query, saved=tab==='saved';
+ document.body.dataset.tab=tab;
+ document.body.classList.toggle('searching',search);
  $('clear').hidden=!search;
- document.querySelectorAll('[data-page]').forEach(btn=>btn.setAttribute('aria-pressed',!search&&btn.dataset.page===tab?'true':'false'));
+ document.querySelectorAll('nav [data-page],header [data-page]').forEach(btn=>btn.setAttribute('aria-pressed',!search&&btn.dataset.page===tab?'true':'false'));
  side();
  let groups={},body='',head=search?'搜索结果':titles[tab],count='';
  const no='<div class="empty box"><h3>'+(saved?'还没有收藏':'没找到相关内容')+'</h3><p>'+(saved?'点亮条目旁的星标，常用攻略、代码和视频就会出现在这里。':'试试精灵名、道具名或分集号，如「乘龙」「红线」「P17」。')+'</p><button class="soft" data-page="guides">浏览攻略</button></div>';
  if(search||saved){
    let hits=search?all.map(r=>[r,score(r,query.toLowerCase())]).filter(x=>x[1]>0).sort((x,y)=>y[1]-x[1]).map(x=>x[0]):all.filter(r=>stars.has(r.id));
    count=hits.length+' 条';
-   if(search&&mode==='')expanded=new Set(hits.filter(x=>x.type==='guides').slice(0,1).map(x=>x.id));
+   if(search&&mode==='')expanded=new Set(hits.filter(x=>['guides','battles'].includes(x.type)).slice(0,1).map(x=>x.id));
    mode='ready';
    if(hits.length){
     for(const r of hits)(groups[r.type]??=[]).push(r);
@@ -540,25 +837,36 @@ function render(){
    if(saved&&!search)body='<p class="muted">收藏保存在当前浏览器中。</p>'+body;
  }else if(tab==='tools')body=renderTools();
  else{
-   const items=pages[tab],opts=tab==='guides'?['全部','开荒','流程','收集','养成','道具']:tab==='cheats'?['全部','捕捉','培育','便利','战斗','资源']:['全部','主线','支线','养成','收集','未看'];
-   let view=items.filter(el=>filter==='全部'||(filter==='未看'?!seen.has(el.id):el.kind===filter));
-   count=view.length+(tab==='videos'?' 集':tab==='cheats'?' 组':' 条');
-   body='<div class="chips">'+opts.map(c=>'<button data-filter="'+c+'" aria-pressed="'+(c===filter)+'" class="'+(c===filter?'active':'')+'">'+c+'</button>').join('')+'</div>';
+   const items=pages[tab],opts=tab==='battles'?['全部','道馆','联盟','未击败']:tab==='guides'?['全部','开荒','流程','收集','养成','道具','海外']:tab==='cheats'?['全部','捕捉','培育','便利','战斗','资源']:['全部','主线','支线','养成','收集','未看'];
+   let view=items.filter(el=>filter==='全部'||(filter==='未看'?!seen.has(el.id):filter==='未击败'?!won.has(el.id):filter==='海外'?!!el.foreign:el.kind===filter));
+   count=view.length+(tab==='videos'?' 集':tab==='cheats'?' 组':tab==='battles'?' 场':' 条');
+   body='<div class="chips chips-'+tab+'">'+opts.map(c=>'<button data-filter="'+c+'" aria-pressed="'+(c===filter)+'" class="'+(c===filter?'active':'')+'">'+c+'</button>').join('')+'</div>';
    if(tab==='cheats')body+=warning();
+   if(tab==='battles')body+=matchupInfo();
+   if(filter==='海外'){body+=foreignNote();view.sort((a,b)=>Number(b.id==='g33')-Number(a.id==='g33')||Number(b.foreign==='韩语心得')-Number(a.foreign==='韩语心得'))}
    if(tab==='videos')body+='<div class="note info">靖宇rainy · 81 集攻略。点标题前往 B 站，点圆形对勾标记已看。若跳转到第 1 集，请按 P 后的数字选集。已看 '+vids.filter(v=>seen.has(v.id)).length+' 集。</div>';
-   body+=view.length?view.map(card).join(''):'<div class="box">已看完全部视频。</div>';
+   if(tab==='battles'&&filter==='全部'){
+    body+='<h3 class="battleTitle">城都八馆</h3>'+view.slice(0,8).map(card).join('')+'<h3 class="battleTitle">四天王与冠军</h3>'+view.slice(8).map(card).join('');
+   }else body+=view.length?view.map(card).join(''):'<div class="box">'+(tab==='battles'?'所有挑战均已完成。':'已看完全部视频。')+'</div>';
  }
  $('content').innerHTML='<div class="heading"><h2>'+head+'</h2><span class="count" aria-live="polite">'+count+'</span></div>'+body;
 }
+const small=()=>matchMedia('(max-width:760px)').matches;
 function moveTop(){
- const y=$('bar').getBoundingClientRect().top+scrollY;
- const natural=document.querySelector('.hero').getBoundingClientRect().bottom+scrollY;
- window.scrollTo(0,Math.min(y,natural));
+ if(small()){
+   const y=$('main').getBoundingClientRect().top+scrollY-$('shelf').offsetHeight-12;
+   window.scrollTo(0,Math.max(0,y));
+ }else{
+   window.scrollTo(0,$('shelf').offsetTop+$('shelf').offsetHeight+document.querySelector('.hot').offsetHeight);
+ }
 }
-function openPage(page,jump=true,writeHistory=true){
- tab=page;filter='全部';mode='';query='';$('q').value='';expanded=new Set(tab==='guides'?['g0']:[]);
- if(writeHistory&&location.hash!=='#'+page)try{history.pushState(null,'','#'+page)}catch{}
- render();if(jump)moveTop();
+function openPage(page,jump=true,writeHistory=true,chosen='全部',id=''){
+ tab=page;filter=chosen;mode='';query='';$('q').value='';
+ const target=id||(tab==='guides'?'g0':tab==='battles'?(battles.find(b=>!won.has(b.id))||battles[0]).id:'');
+ expanded=new Set(target?[target]:[]);
+ const route='#'+page+(id?'/'+id:'');
+ if(writeHistory&&location.hash!==route)try{history.pushState(null,'',route)}catch{}
+ render();if(jump){if(small())window.scrollTo(0,0);else moveTop()}
 }
 function searchNow(term){
  $('q').value=term;query=term.trim();mode='';filter='全部';expanded=new Set(!query&&tab==='guides'?['g0']:[]);render();
@@ -575,10 +883,34 @@ async function copyCode(id){
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  const d=b.dataset;
+ if(b.id==='sendProgress'){exportData();return}
+ if(b.id==='getProgress'){importData();return}
+ if(b.id==='theme'){switchTheme();return}
+ if(d.fight){switchFight(d.fight);return}
+ if(d.league!==undefined){switchFight((battles.slice(8).find(r=>!won.has(r.id))||battles[8]).id);return}
+ if(d.win){
+    const enable=!won.has(d.win),y=b.getBoundingClientRect().top;
+    if(enable)won.add(d.win);else won.delete(d.win);
+    const ok=save('won',won);
+    render();const again=$(d.win)?.querySelector('.win');if(again)window.scrollBy(0,again.getBoundingClientRect().top-y);
+    notify(!ok?'当前浏览器限制存储':enable?'已记录胜场':'已取消胜场标记');return
+ }
  if(d.page){openPage(d.page,!b.classList.contains('brand'));if(b.classList.contains('brand'))window.scrollTo(0,0);if(d.next)$(d.next)?.scrollIntoView({block:'center'});return}
  if(d.query){searchNow(d.query);moveTop();return}
- if(d.filter){filter=d.filter;expanded=new Set();render();moveTop();return}
- if(d.toggle){const id=d.toggle;const show=!expanded.has(id);if(show)expanded.add(id);else expanded.delete(id);$(id).classList.toggle('open',show);$('a'+id).hidden=!show;b.setAttribute('aria-expanded',show);return}
+ if(d.filter){
+   filter=d.filter;expanded=new Set();
+   if(tab==='battles'){
+    const valid=battles.filter(r=>filter==='全部'||(filter==='未击败'?!won.has(r.id):r.kind===filter));
+    const first=valid.find(r=>!won.has(r.id))||valid[0];if(first)expanded.add(first.id);
+    try{history.replaceState(null,'','#battles')}catch{}
+   }
+   if(filter==='海外')expanded.add('g33');
+   if(tab==='guides')try{history.replaceState(null,'',filter==='海外'?'#overseas':'#guides')}catch{}
+   render();moveTop();return
+ }
+ if(d.toggle){const id=d.toggle;const show=!expanded.has(id);if(show)expanded.add(id);else expanded.delete(id);$(id).classList.toggle('open',show);$('a'+id).hidden=!show;b.setAttribute('aria-expanded',show);
+ if(!query&&tab==='battles'&&filter!=='未击败')try{history.replaceState(null,'',show?'#battles/'+id:'#battles')}catch{}
+ return}
  if(d.copy){copyCode(d.copy);return}
  if(d.star||d.seen){
    const bookmark=!!d.star, id=d.star||d.seen, set=bookmark?stars:seen,enable=!set.has(id);
@@ -593,9 +925,11 @@ document.addEventListener('click',e=>{
  if(b.id==='backtop')window.scrollTo(0,0);
  if(d.pick!==undefined)$('file').click();
 });
-$('q').addEventListener('input',e=>searchNow(e.target.value));
+$('q').addEventListener('input',e=>{searchNow(e.target.value);if(small()&&query)moveTop()});
+$('q').addEventListener('focus',()=>{if(small()&&!query)window.scrollTo(0,Math.max(0,$('shelf').getBoundingClientRect().top+scrollY))});
+
 document.addEventListener('keydown',e=>{
- if(e.isComposing)return;
+ if(e.isComposing||e.target.id==='moveData')return;
  if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&document.activeElement!==$('q')){e.preventDefault();$('find').click()}
  if(e.key==='Escape'&&query)searchNow('');
  if(e.key==='Enter'&&e.target===$('q')){$('q').blur();moveTop()}
@@ -611,9 +945,30 @@ document.addEventListener('change',async e=>{
  }catch{rom='无法读取文件，请重新选择或手动核对。';romClass='bad'}
  checking=false;render()
 });
-window.addEventListener('popstate',()=>{const k=location.hash.slice(1);openPage(Object.hasOwn(titles,k)?k:'guides',false,false)});
-const section=location.hash.slice(1);if(Object.hasOwn(titles,section))tab=section;
-render();
+
+function followRoute(){
+ const [page,id]=location.hash.slice(1).split('/');
+ if(page==='overseas')openPage('guides',false,false,'海外','g33');
+ else if(page==='battles'&&id&&battles.some(r=>r.id===id)){
+    const record=battles.find(r=>r.id===id);
+    openPage('battles',false,false,record.kind,id);requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}));
+ }else openPage(Object.hasOwn(titles,page)?page:'guides',false,false);
+}
+window.addEventListener('popstate',followRoute);
+followRoute();
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='127.0.0.1')){
+ navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'}).catch(()=>{});
+}
+let queued=false;
+const updateShelf=()=>{
+ queued=false;
+ if(small()){
+  const shelf=$('shelf');
+  shelf.classList.toggle('stuck',shelf.getBoundingClientRect().top<=parseFloat(getComputedStyle(shelf).top)+1)
+ }
+};
+const onScroll=()=>{if(!queued){queued=true;requestAnimationFrame(updateShelf)}};
+window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);updateShelf();
 
 </script>
 </body>

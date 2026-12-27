@@ -1,0 +1,17 @@
+{
+ "id": "./",
+ "name": "水银手册 · 宝可梦水银 FC 1.33",
+ "short_name":"水银手册",
+ "description":"城都攻略、八馆和联盟对策、金手指及分集索引",
+ "lang": "zh-CN",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "theme_color":"#f6f8f4",
+ "background_color":"#f6f8f4",
+ "icons":[
+   {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+   {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+   {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ]
+}
