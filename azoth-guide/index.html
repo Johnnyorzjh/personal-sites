@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f9f9f4">
+<meta name="description" content="宝可梦水银 FC 1.33 中文攻略。搜索支线、道具、精灵和视频，复制金手指，在本机核对游戏版本。">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>水银手册 · 宝可梦 水银 FC 1.33</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%20shape-rendering%3D%22crispEdges%22%3E%3Cpath%20fill%3D%22%23154b43%22%20d%3D%22M3%204h10v2h6V4h10v2h2v22H19v2h-6v-2H1V6h2Z%22%2F%3E%3Cpath%20fill%3D%22%2354a689%22%20d%3D%22M3%207h10v2h2v17h-2v-1H3Z%22%2F%3E%3Cpath%20fill%3D%22%23fff1c7%22%20d%3D%22M17%209h2V7h10v18H19v1h-2Z%22%2F%3E%3Cpath%20fill%3D%22%23e46a32%22%20d%3D%22M21%206h5v12h-2v-2h-1v2h-2Z%22%2F%3E%3Cpath%20fill%3D%22%23ffedb8%22%20d%3D%22M8%2011h2v3h3v2h-3v3H8v-3H5v-2h3Z%22%2F%3E%3C%2Fsvg%3E">
+<style>:root{--ink:#173a36;--teal:#12685c;--muted:#61746e;--soft:#e5f2eb;--paper:#f8f9f4;--line:#dfe5de;--gold:#b65322;--orange:#f68748;--white:#fff;--radius:16px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+button,input,select{font:inherit;color:inherit;border:0;background:none;padding:0}
+button,summary,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:600}
+button:hover,a:hover,summary:hover{color:var(--teal)}
+button:active{transform:scale(.98)}
+:focus-visible{outline:3px solid #e68e45;outline-offset:3px}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}
+[hidden]{display:none!important}
+h1,h2,h3,p{margin:0}
+h2{font-size:23px;letter-spacing:.01em}
+h3{font-size:16px}
+i{display:inline-flex;align-items:center;justify-content:center;flex:none}
+i svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1100px,92%);margin:auto}
+.top,.right,.brand,.savedTop,.hot,.tabs,.sidehead,.heading,.row,.chips,.links,footer,.searchbox,.actions,.bottom,.sectionline{display:flex;align-items:center}
+.top,.heading,.row,.sidehead,footer,.sectionline{justify-content:space-between}
+.top{height:74px}.brand{font-size:21px;letter-spacing:.05em;font-weight:850;gap:11px}.brand svg{width:34px;height:34px}
+.right{gap:22px}.version{font:700 13px ui-monospace,monospace;color:var(--teal);padding:6px 9px;border:1px solid #c7dfd5;border-radius:7px;background:#e8f4ec}
+.savedTop{font-size:15px;min-height:44px;gap:6px}.savedTop span{font-size:13px;color:var(--muted)}.savedTop[aria-pressed=true] i svg,.star.on i svg{fill:#ffc764;stroke:#aa5b13}
+.hero{isolation:isolate;position:relative;border:1px solid #e6e1ce;border-radius:22px;overflow:hidden;background:#fff8e7}
+.art{position:absolute;inset:0 0 0 auto;width:82%;z-index:-1;display:flex;justify-content:flex-end}
+.art>svg{height:100%;width:auto;flex:none;display:block}
+.art:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#fff8e7 0%,rgba(255,248,231,.94) 13%,rgba(255,248,231,.66) 23%,transparent 48%)}
+.lead{padding:34px 4% 28px;width:min(604px,62%)}
+.eyebrow{display:flex;align-items:center;gap:9px;font:700 12px/1.5 ui-monospace,monospace;color:#835022;letter-spacing:1.8px}
+.eyebrow span{width:8px;height:8px;background:var(--orange);box-shadow:4px 0 #fec480;transform:rotate(-45deg);margin-left:2px;margin-right:3px}
+h1{font-size:clamp(38px,4.4vw,52px);line-height:1.26;letter-spacing:.015em;margin:6px 0 5px;font-weight:900;color:#153d37}
+.lead p{font-size:15px;color:#465d54;font-weight:500}
+.searchbox{gap:11px;margin-top:22px;background:white;border:1px solid #cfdbce;box-shadow:0 4px 10px #2746390b;border-radius:13px;padding:0 15px;height:54px}
+.searchbox:focus-within{outline:2px solid var(--teal);border-color:transparent}
+input{width:100%;min-width:0;outline:none!important}
+input::placeholder{color:#78837e;font-size:15px}
+input::-webkit-search-cancel-button{display:none}
+.searchbox i svg{width:22px;height:22px}.searchbox button{min-height:40px;min-width:28px}
+kbd{font:14px monospace;color:#779085;border:1px solid var(--line);border-radius:5px;padding:2px 7px}
+#clear:not([hidden])+kbd{display:none}
+.hot{gap:17px;font-size:13px;color:#67736b;margin-top:9px}
+.hot button{min-height:32px;font-size:14px;color:#155946}
+#bar{position:sticky;top:0;z-index:6;background:var(--paper)}
+.tabs{border-bottom:1px solid #d6ded6;padding-top:8px;gap:36px}
+.tabs button{height:62px;color:#64746c;padding:0 5px;position:relative;font-size:16px}
+.tabs button[aria-pressed=true]{color:var(--teal);font-weight:750}
+.tabs button[aria-pressed=true]:after{content:'';position:absolute;height:3px;background:var(--teal);inset:auto 0 -1px;border-radius:4px}
+.tabs #find{margin-left:auto;width:42px}
+main.wrap{display:grid;grid-template-columns:minmax(0,1fr) 282px;gap:32px;padding:27px 0 30px;align-items:start;min-height:46vh}
+#main{min-width:0}
+aside{display:grid;gap:16px;position:sticky;top:90px}
+.side,.card,.note,.box{background:white;border-radius:var(--radius);border:1px solid var(--line);padding:19px 20px}
+.sidehead{margin-bottom:6px}.sidehead i{color:var(--teal)}
+.muted,.side p{font-size:14px;color:var(--muted)}
+.meter{height:7px;border-radius:8px;background:#e5eee6;margin:12px 0 0;overflow:hidden}
+#fill{height:100%;width:0;background:#2c8b71}
+#next{justify-content:flex-start;color:var(--teal);font-size:14px;width:100%;margin-top:13px;line-height:1.5;text-align:left}
+#useful{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;margin-top:10px}
+#useful a,.toolGrid a{display:flex;align-items:center;justify-content:space-between;min-height:36px;font-size:14px;text-decoration:none}
+#useful a i svg,.links i svg,.toolGrid i svg{width:15px;height:15px}
+.verifyLink{width:100%;text-align:left;gap:12px;background:var(--soft);border-color:#d3e6db;justify-content:flex-start}
+.verifyLink i:first-child svg{width:25px;height:25px}.verifyLink i:last-child{margin-left:auto}.verifyLink p{font-weight:400;font-size:13px}
+.count{font:14px ui-monospace,monospace;color:var(--muted)}
+.heading{gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.chips{gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chips button,.links a,.links button,.soft,.primary,.copy{border:1px solid var(--line);border-radius:9px;padding:8px 15px;min-height:38px;line-height:1.4;background:white;font-size:14px;font-weight:560;white-space:nowrap}
+.chips button{border-radius:28px}
+.chips button.active,.primary,.copy{background:var(--teal);border-color:var(--teal);color:#fff}
+.card,.note,.box{margin-bottom:12px}
+.card{position:relative;padding:0;scroll-margin-top:94px;overflow:hidden}
+.card:hover{border-color:#bed0c5}
+.card.open{border-color:#adcfc0}
+.question{width:100%;flex-direction:column;align-items:flex-start;gap:5px;padding:18px 94px 18px 20px;text-align:left;position:relative}
+.question strong,.vTitle,.cTitle{font-size:17px;line-height:1.52;letter-spacing:.005em}
+.question>i{position:absolute;right:58px;top:calc(50% - 10px);color:var(--muted)}
+.open .question>i{transform:rotate(180deg)}
+.meta{font-size:13px;line-height:1.5;font-weight:500;color:var(--muted)}
+.meta b{color:var(--teal);margin-right:8px;font-weight:650}
+.meta b.rare{color:#a7551a}
+.star{color:#70877d;width:41px;min-height:42px;flex:none}
+.qa>.star{position:absolute;top:22px;right:10px}
+.answer{padding:0 20px 18px;color:#334f46;font-size:15px}
+.answer p+p,.box p+p{margin-top:9px}
+.links{flex-wrap:wrap;gap:10px;margin-top:15px}
+.links a,.links button,.soft{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;background:#f2f7f2;border:1px solid transparent;color:var(--teal);text-decoration:none;border-radius:8px}
+.note{font-size:14px;line-height:1.78;background:#fff5e2;color:#79451a;border-color:#f0dfc1;padding:14px 17px}
+.note button{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.note.info{background:#eaf4ed;color:#315548;border-color:#d8eadd}
+.row{gap:10px}
+.codecard{padding:18px 20px}
+.codecard .star{margin-right:-9px}
+.codecard p,.box p{font-size:15px;margin-top:7px;color:#486056}
+.codeblock{background:#153732;color:#e2ffec;padding:11px 14px;border-radius:10px;margin-top:13px;display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.codeblock pre{margin:0;-webkit-user-select:all;user-select:all;font:15px/1.67 ui-monospace,SFMono-Regular,monospace;white-space:pre;max-height:158px;overflow:auto;padding:5px 0;flex:auto}
+.copy{min-height:36px;font-size:14px;padding:6px 10px;background:#295149;border-color:#48776c}
+.copy i svg{width:16px;height:16px}.copy:hover{color:#ccf6c1}
+.copy:disabled{opacity:.5;cursor:not-allowed}
+.video{display:flex;align-items:center;gap:10px;padding:11px 10px 11px 14px}
+.video .openEp{display:flex;gap:13px;flex:1;align-items:center;text-decoration:none;color:var(--ink)}
+.vidnum{font:700 14px ui-monospace,monospace;color:var(--teal);padding:13px 8px;background:#ecf3ed;border-radius:8px;flex:none}
+.vTitle,.cTitle{display:block;font-weight:700}
+.watched{height:40px;width:36px;flex:none;color:#748781}
+.watched.on{color:#14725f}.watched.on i svg{stroke:#fff;fill:var(--teal)}
+.video.done .vTitle{color:#667b71}
+.sectionline{margin:24px 0 10px}
+.sectionline .soft{background:transparent;padding:4px}
+.empty{padding:36px 20px;text-align:center;color:#546962}
+.empty h3{margin-bottom:10px}.empty button{margin-top:16px}
+#romhash{font:14px/1.5 ui-monospace,monospace;color:var(--teal);margin:10px 0 14px;display:block}
+#verdict.bad{color:#a44021}#verdict.good{color:#16614e}
+.toolGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;margin-top:9px}
+.toolGrid a{border-bottom:1px solid var(--line);min-height:42px}
+#toast{pointer-events:none;opacity:0;position:fixed;bottom:max(24px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);border-radius:12px;box-shadow:0 4px 18px #172b2750;background:#173a36;color:white;padding:12px 18px;font-size:14px;z-index:12;max-width:90%;width:max-content}
+#toast.show{opacity:1}
+footer{color:var(--muted);font-size:13px;gap:18px;padding:22px 0 40px;border-top:1px solid var(--line);align-items:flex-start}
+footer p{margin:12px 0}footer pre{white-space:pre-wrap;font-size:12px}
+footer details{min-width:0}#backtop{flex:none}
+@media(max-width:940px){.art{width:100%}.art:after{background:linear-gradient(90deg,#fff8e7 0%,#fff8e7e8 28%,transparent 74%)}.lead{width:66%}main.wrap{grid-template-columns:minmax(0,1fr) 242px;gap:17px}.side{padding:15px}.hot{gap:14px}.question strong,.vTitle,.cTitle{font-size:16px}}
+@media(max-width:760px){
+.wrap{width:calc(100% - 32px)}.top{height:60px}.brand{font-size:18px;gap:8px}.brand svg{width:30px;height:30px}.savedTop{font-size:14px;gap:5px}.right{gap:14px}.version{font-size:12px}
+main.wrap{display:block;padding:20px 0}.hero{border-radius:16px}.art{height:166px;top:0;overflow:hidden}.art>svg{height:100%;width:auto;min-width:100%;flex-shrink:0}
+.art:after{background:linear-gradient(0deg,#fff8e7,transparent 25%),linear-gradient(90deg,#fff8e7 0%,#fff8e7d9 20%,transparent 68%)}
+.lead{width:100%;padding:20px 17px 11px}.eyebrow{font-size:10px;letter-spacing:.7px}
+h1{font-size:31px;letter-spacing:-.01em;margin-top:8px;text-shadow:1px 1px #fff7df}
+.lead p{display:none}.searchbox{margin-top:52px;height:48px;gap:9px;padding:0 12px}.searchbox i svg{width:20px;height:20px}kbd{display:none}
+.hot{gap:14px;margin-top:6px;font-size:12px}.hot button{font-size:13px;min-height:31px}
+.tabs{justify-content:space-between;padding-top:4px;gap:0}.tabs button{height:52px;font-size:14px;padding:0 2px;gap:5px}.tabs button i svg{width:17px;height:17px}.tabs #find{margin:0;width:26px}
+aside{position:static;margin:20px 0 0;gap:12px}#useful{grid-template-columns:repeat(3,1fr);gap:0 17px}
+h2{font-size:20px}.heading{margin-bottom:12px}.chips{gap:7px;margin-bottom:14px}.chips button{padding:7px 12px;font-size:13px;min-height:35px}
+.question{padding:15px 74px 15px 15px;gap:4px}.question>i{right:46px}.qa>.star{right:3px;top:15px}
+.answer,.codecard,.box{padding:15px}.answer{padding-top:0}
+.card{border-radius:13px;margin-bottom:10px;scroll-margin-top:70px}
+.video{gap:0;padding:10px 4px 10px 10px}.video .openEp{gap:10px}.video .star{width:32px}.vTitle{font-size:15px}
+.meta{font-size:12px}.links{gap:8px}.links a,.links button{font-size:13px;min-height:37px;padding:7px 10px}
+.codeblock{padding:10px;gap:6px}.codeblock pre{font-size:14px}.copy{font-size:13px;padding:5px 8px;gap:4px}
+#romhash{font-size:13px}.chips{flex-wrap:wrap}.side p{font-size:13px}}
+@media(max-width:380px){.wrap{width:calc(100% - 24px)}.version{font-size:11px}.hot{gap:10px}.tabs button{gap:4px}.tabs button i{display:none}.tabs #find i{display:flex}.searchbox input::placeholder{font-size:13px}.chips button{padding:6px 9px}.right{gap:10px}.copy i{display:none}.codeblock pre{font-size:13px}.eyebrow{font-size:10px}h1{font-size:27px}.art>svg{height:151px}#useful{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:440px){.chips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.chips button{padding:6px 0;min-height:38px}}
+@media(max-width:310px){.chips{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="top wrap"><button class="brand" data-page="guides" aria-label="水银手册首页"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#154b43" d="M3 4h10v2h6V4h10v2h2v22H19v2h-6v-2H1V6h2Z"/><path fill="#54a689" d="M3 7h10v2h2v17h-2v-1H3Z"/><path fill="#fff1c7" d="M17 9h2V7h10v18H19v1h-2Z"/><path fill="#e46a32" d="M21 6h5v12h-2v-2h-1v2h-2Z"/><path fill="#ffedb8" d="M8 11h2v3h3v2h-3v3H8v-3H5v-2h3Z"/></svg><span>水银手册</span></button><div class="right"><button data-page="tools" id="topVer" class="version">FC 1.33</button><button class="savedTop" data-page="saved"><i data-ico="star"></i>收藏 <span id="starTotal">0</span></button></div></header>
+<div class="wrap hero">
+<div class="art"><svg aria-hidden="true" preserveAspectRatio="xMaxYMid slice" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 200" shape-rendering="crispEdges">
+<defs>
+<linearGradient id="ls-sky" x2="0" y2="1"><stop offset="0" stop-color="#79c4cc"/><stop offset="0.35" stop-color="#bde3d5"/><stop offset="0.64" stop-color="#ffe4af"/><stop offset="0.85" stop-color="#ffb383"/><stop offset="1" stop-color="#fc9678"/></linearGradient>
+<linearGradient id="ls-mist" x2="1" y2="0"><stop offset="0" stop-color="#fff8e7" stop-opacity="1"/><stop offset="0.24" stop-color="#fff8e7" stop-opacity="0.98"/><stop offset="0.37" stop-color="#fff8e7" stop-opacity="0.85"/><stop offset="0.5" stop-color="#fff8e7" stop-opacity="0.29"/><stop offset="0.61" stop-color="#fff8e7" stop-opacity="0"/></linearGradient>
+<linearGradient id="ls-lake" x2="0" y2="1"><stop offset="0" stop-color="#95d6c6"/><stop offset="0.18" stop-color="#68c2be"/><stop offset="0.52" stop-color="#389da6"/><stop offset="1" stop-color="#216886"/></linearGradient>
+<linearGradient id="ls-sun" x2="0" y2="1"><stop offset="0" stop-color="#ff9755"/><stop offset="0.6" stop-color="#ffbf63"/><stop offset="1" stop-color="#ffe996"/></linearGradient>
+<linearGradient id="ls-ref" x2="0" y2="1"><stop offset="0" stop-color="#ffdf8c" stop-opacity="1"/><stop offset="1" stop-color="#ffac73" stop-opacity="0"/></linearGradient>
+<g id="ls-cloud">
+<path fill="#ffd49c" d="M0 15h12v-3h8v-3h12v-3h6V2h14v3h5v6h15v2h6v3h17v1H0zM9 18h41v1H9zM62 19h17v1H62z"/>
+<path fill="#fff7d4" d="M0 14h10v-2h3v-2h9V7h4V6h6V4h4V1h4V0h10v2h4v2h5v4h10v2h4v2h9v2h8v1H70v-1h-8v-2h-9v-2h-8v1h-7v2H21v1H0zM-10 16h24v1h-24z"/>
+<path fill="#ffe7af" d="M27 10h5V8h8V6h2V4h9v2h4v2h4v2H49V9h-8v1h-5v1h-9zM69 15h-9v-2h-8v-1h-6v-1h9v1h7v1h7z"/>
+</g>
+<g id="ls-tree">
+<path fill="#194558" d="M-1 0h2v-5h7v-2H5v-2h2v-1H4v-3h1v-1H3v-3h1v-1H2v-3H1v-3h-2v4h-1v3h-2v1h1v2h-2v2h2v1h-3v2h2v1h-3v2h-1v1h7z"/>
+<path fill="#2c6e72" d="M-1 -23h1v6h-3v-1h1v-2h1zM-3 -15h3v2h-4v-1h1zM-4 -11h3v1h-1v1h-4v-1h2zM-6 -8h3v1h-2v1h-3v-1h2z"/>
+<path fill="#548974" d="M-1 -23h1v2h-1zM-3 -18h2v1h-2zM-4 -14h2v1h-2zM-6 -10h2v1h-2zM-7 -7h3v1h-3z"/>
+</g>
+<g id="ls-bush">
+<path fill="#15465a" d="M-10 0v-6h3v-3h4v-3h7v2h4v3h3v7z"/>
+<path fill="#33796c" d="M-10 -5v-2h2v-3h4v-3h7v2h3v3H2v-1h-3v2h-2v2h-4v2zM1 -6h4v2H1z"/>
+<path fill="#8ea84e" d="M-8 -9h3v-3h3v-1h4v2h-3v1h-2v2h-5zM-10 -6h3v1h-3zM2 -10h2v1H2z"/>
+</g>
+<g id="ls-home">
+<path fill="#2c3b4c" d="M-12 0v-11H-16v-2h3v-2h3v-3h2v-1H7v2h3v2h2v2h3v2h-3V0z"/>
+<path fill="#91443c" d="M-11 -10H2v9h-13zM4 -11v10h7v-10z"/>
+<path fill="#d46d44" d="M-11 -9H1v8h-12zM0 -13v-2h2v-2h2v2h2v2z"/>
+<path fill="#3c6371" d="M-14 -13h3v-2h2v-2h2v-1H2v2H0v2h-2v1z"/>
+<path fill="#708484" d="M-12 -14h2v-2h2v-2H3v1H-7v2h-2v2h-3z"/>
+<path fill="#ffd87a" d="M-10 -7h3v4h-3zM-6 -7h3v4h-3zM6 -7h2v3h-2z"/>
+<path fill="#9a453b" d="M-10 -6h7v1h-7z"/>
+<path fill="#ffac62" d="M-14 -12h12v1h-12zM-8 -19h12v1h-12z"/>
+</g>
+<g id="ls-roof">
+<path fill="#112d47" d="M-21 0h1v1h5v-1h5v-2h4v-2h3v-2h2v-2h2v2h2v2h3v2h4v2h5v1h5V0h1v3h-2v1h-3v2h-3v1h-26v-1h-3v-2h-3V3h-2z"/>
+<path fill="#2c5167" d="M-20 2h5V1h6v-2h4v-2h3v-2h4v2h3v2h4v2h6v1h5v1h-40z"/>
+<path fill="#5e8085" d="M-20 1h5V0h5v-2h4v-2h3v-2h2v-2h2v3h-3v2h-3v2h-4v2h-5v1h-8z"/>
+<path fill="#ffaf5a" d="M-21 0h1v2h-1zM-18 4h6v1h-6zM-12 5h12v1h-12zM-1 -9h2v2h-2z"/>
+<path fill="#f07546" d="M0 5h12v1H0zM12 4h6v1h-6zM20 0h1v2h-1z"/>
+</g>
+<g id="ls-floor">
+<path fill="#472d41" d="M-12 -10h24v14h-24z"/>
+<path fill="#912d37" d="M-11 -9h22v10h-22z"/>
+<path fill="#d84934" d="M-11 -7h10v9h-10zM1 -6h8v7h-8z"/>
+<path fill="#ffc868" d="M-9 -7h3v7h-3zM-4 -7h3v7h-3zM1 -7h3v7h-3zM6 -7h3v7h-3z"/>
+<path fill="#ffe694" d="M-9 -7h3v4h-3zM-4 -7h3v4h-3z"/>
+<path fill="#a73935" d="M-10 -5h20v1h-20z"/>
+<path fill="#652c38" d="M-14 -3h1v4h-1zM-10 -3h1v4h-1zM-6 -3h1v4h-1zM-2 -3h1v4h-1zM2 -3h1v4h-1zM6 -3h1v4h-1zM10 -3h1v4h-1zM13 -3h1v4h-1z"/>
+<path fill="#ed5136" d="M-15 -3h30v1h-30zM-16 0h32v2h-32z"/>
+<path fill="#ffb05c" d="M-15 -3h12v1h-12zM-16 0h17v1h-17zM-14 -4h1v3h-1z"/>
+<path fill="#622c34" d="M-15 2h30v1h-30z"/>
+</g>
+</defs>
+<path fill="url(#ls-sky)" d="M0 0h560v133h-560z"/>
+<path fill="#fff4be" d="M295 62h95v1h-95zM312 65h75v1h-75zM352 60h44v1h-44zM370 58h60v1h-60zM208 26h46v1h-46zM231 23h16v1h-16zM407 33h21v1h-21zM499 31h35v1h-35zM372 31h16v1h-16zM275 46h45v1h-45zM347 92h18v1h-18z"/>
+<path fill="#ffe9a6" d="M336 41h19v2h5v2h4v3h4v5h3v5h2v18h-2v6h-3v4h-5v4h-6v2h-22v-2h-5v-3h-4v-4h-4v-5h-3V58h2v-5h3v-4h3v-3h4v-3h5z" opacity=".7"/>
+<path fill="url(#ls-sun)" d="M340 44h12v1h4v2h4v2h3v3h2v3h2v4h2v4h1v10h-1v4h-2v4h-2v3h-3v3h-4v2h-5v2h-14v-1h-4v-2h-4v-2h-3v-3h-2v-3h-2v-5h-2V61h2v-5h2v-3h2v-3h3v-2h3v-2h6z"/>
+<use xlink:href="#ls-cloud" transform="translate(236 21) scale(.89 .82)"/>
+<use xlink:href="#ls-cloud" transform="translate(417 13) scale(.66 .52)"/>
+<use xlink:href="#ls-cloud" transform="translate(497 34) scale(.96 .9)"/>
+<use xlink:href="#ls-cloud" transform="translate(366 47) scale(.78 .68)"/>
+<use xlink:href="#ls-cloud" transform="translate(287 63) scale(.67 .55)"/>
+<use xlink:href="#ls-cloud" transform="translate(131 17) scale(1.1 1.4)"/>
+<use xlink:href="#ls-cloud" transform="translate(459 51) scale(-.5 .5)"/>
+<path fill="#fff2b5" d="M324 75h27v1h-27zM333 79h35v1h-35zM351 77h32v1h-32zM361 74h40v1h-40zM383 76h24v1h-24zM287 59h24v1h-24zM307 56h11v1h-11z"/>
+<path fill="#446276" d="M370 30h3v1h2v1h1v-2h3v-1h3v1h-2v1h-2v2h-3v-1h-2v-1h-3zM388 37h2v1h2v-1h2v-1h2v1h-2v1h-1v1h-2v-1h-3zM400 23h3v1h2v2h1v-2h1v-1h3v-1h2v2h-3v1h-1v2h-3v-1h-2v-1h-3z"/>
+<path fill="#d39b9a" d="M100 133V80H104V78H108V78H112V79H116V78H120V78H124V76H128V75H132V77H136V76H140V76H144V74H148V75H152V73H156V72H160V73H164V71H168V72H172V70H176V70H180V71H184V69H186V69H190V71H194V73H198V75H202V78H206V79H210V81H214V85H218V86H222V89H223V88H227V87H231V85H235V86H239V84H243V82H247V81H251V81H255V78H259V79H263V78H267V75H271V74H273V75H277V77H281V78H285V80H289V83H293V87H297V88H301V90H305V92H309V95H313V96H317V96H321V92H323V92H327V95H331V97H335V100H338V101H342V98H346V94H350V92H354V88H358V85H362V82H366V80H370V79H374V76H378V71H382V69H386V66H390V64H394V66H398V68H402V71H406V74H410V75H414V79H418V80H422V83H426V87H430V89H433V90H437V89H441V85H445V84H449V81H453V80H457V77H461V75H465V72H469V68H473V66H477V65H481V62H485V59H489V62H493V63H497V67H501V69H505V71H509V73H513V75H517V78H521V80H525V80H527V83H531V79H535V78H539V75H543V74H547V72H551V70H555V69H559V66H560V133z"/>
+<path fill="#f4ba9a" d="M350 94v-5h8v-4h6v-4h5v-4h5v-4h4v-2h4v-3h3v-3h5v-2h5v3h-4v3h-2v3h-5v4h-4v3h-4v3h-2v4h-6v5h-4v3z"/>
+<path fill="#828ca2" d="M105 133V96H109V95H113V95H117V92H121V92H125V90H129V89H133V85H137V85H141V84H145V81H149V80H153V80H157V77H161V76H165V73H169V73H173V72H177V69H181V69H185V70H189V75H193V78H197V81H201V82H205V86H209V88H213V92H217V93H221V97H225V100H229V102H233V106H237V109H241V111H243V112H247V109H251V107H255V106H259V102H260V101H264V102H268V102H272V104H276V104H280V104H284V107H288V103H292V102H296V99H300V99H304V96H308V94H312V92H313V90H317V94H321V95H325V97H329V99H333V101H337V100H341V103H345V104H349V106H353V108H355V109H359V105H363V104H367V102H371V97H375V95H379V92H380V91H384V90H388V90H392V88H396V87H398V86H402V88H406V90H410V90H414V94H415V92H419V91H423V91H427V89H431V91H435V88H439V89H443V86H447V87H451V84H452V85H456V84H460V81H464V80H468V78H472V75H476V74H480V71H484V69H488V69H492V67H496V65H500V62H504V61H508V59H510V57H514V61H518V61H522V64H526V65H530V65H534V68H538V70H542V70H546V74H550V74H554V77H558V77H560V133z"/>
+<path fill="#f0b394" d="M322 100h60v1h-60zM299 102h59v1h-59zM330 104h44v1h-44zM306 106h90v1h-90zM315 108h47v1h-47zM394 87h25v1h-25zM402 85h19v1h-19z"/>
+<path fill="#57869a" d="M155 133V107H158V106H161V106H164V105H167V102H170V100H173V102H176V99H179V98H182V97H185V94H188V93H191V92H194V91H197V90H200V90H203V86H206V84H209V85H212V82H215V82H218V80H221V82H224V84H227V88H230V89H233V92H236V92H239V95H242V96H245V100H248V99H251V100H254V103H257V104H260V109H263V108H266V112H269V112H272V117H275V119H278V115H281V114H284V116H287V114H290V113H293V112H294V112H297V113H300V113H303V114H306V114H309V118H312V117H313V118H316V116H319V119H322V116H325V118H328V115H331V118H334V116H337V117H340V116H343V115H346V116H349V115H351V114H354V113H357V114H360V113H363V112H366V108H369V110H372V110H375V106H377V106H380V105H383V106H386V106H389V103H392V104H395V105H397V105H400V103H403V101H406V100H409V98H412V99H415V96H418V93H421V92H424V93H427V92H430V89H433V89H436V89H439V85H440V87H443V86H446V86H449V87H452V88H455V92H458V90H461V91H464V94H467V95H470V97H473V95H476V97H479V99H482V100H485V99H488V101H491V104H494V102H497V103H500V107H503V106H506V103H509V99H512V97H515V93H518V89H521V86H524V83H527V81H530V74H533V72H536V69H539V64H542V64H545V58H548V56H551V56H554V57H557V58H560V133z"/>
+<path fill="#397687" d="M200 133V98H203V102H206V102H209V105H212V101H215V106H218V106H221V106H224V108H227V110H230V110H233V110H236V108H239V109H242V113H245V112H248V116H249V113H252V114H255V114H258V117H261V114H264V117H267V116H270V119H273V120H276V121H279V118H282V120H285V120H288V122H291V124H294V121H297V124H300V122H303V125H306V125H309V128H312V125H313V128H316V129H319V128H322V126H325V126H328V126H331V124H334V124H337V127H340V126H343V127H346V125H349V124H352V127H355V128H358V125H361V123H364V125H367V125H370V126H372V127H375V124H378V119H381V118H384V116H387V114H390V114H391V112H394V112H397V111H400V114H403V110H406V110H409V111H412V113H415V113H418V110H421V112H424V108H427V107H430V105H433V106H436V103H439V104H442V102H445V98H448V100H451V97H454V97H457V96H460V97H463V97H466V94H469V95H472V92H475V94H478V92H481V93H484V90H487V92H490V91H493V93H496V92H499V89H502V89H505V89H508V86H511V87H514V83H517V78H520V76H523V74H526V74H529V71H532V69H535V68H538V66H540V64H543V63H546V63H549V63H552V68H555V67H558V65H560V133z"/>
+<path fill="#ffd79a" d="M290 119h86v1h-86zM312 121h68v1h-68zM335 117h48v1h-48zM364 115h26v1h-26z"/>
+<path fill="url(#ls-lake)" d="M0 130h560v70h-560z"/>
+<path fill="url(#ls-ref)" d="M322 130h45v1h-45zM333 131h23v1h-23zM336 132h21v1h-21zM335 133h22v1h-22zM333 134h27v1h-27zM336 135h23v1h-23zM331 136h31v1h-31zM338 137h22v1h-22zM328 138h37v1h-37zM339 139h23v1h-23zM326 140h41v1h-41zM332 141h22v1h-22zM323 142h47v1h-47zM333 143h23v1h-23zM321 144h39v1h-39zM335 145h22v1h-22zM318 146h45v1h-45zM336 147h23v1h-23zM332 148h33v1h-33zM329 149h22v1h-22zM329 150h39v1h-39zM330 151h23v1h-23zM327 152h43v1h-43zM332 153h22v1h-22zM324 154h49v1h-49zM333 155h23v1h-23zM322 156h41v1h-41zM335 157h35v1h-35zM319 158h47v1h-47zM327 159h36v1h-36zM317 160h51v1h-51zM329 161h35v1h-35zM314 162h57v1h-57zM330 163h36v1h-36zM328 164h45v1h-45zM332 165h35v1h-35zM325 166h51v1h-51zM324 167h36v1h-36zM323 168h43v1h-43zM326 169h35v1h-35zM320 170h49v1h-49zM327 171h36v1h-36zM318 172h53v1h-53zM329 173h35v1h-35zM315 174h59v1h-59zM330 175h36v1h-36zM313 176h63v1h-63zM310 178h69v1h-69zM324 180h45v1h-45zM322 182h49v1h-49zM319 184h55v1h-55zM317 186h59v1h-59zM314 188h65v1h-65z" opacity=".9"/>
+<path fill="#96d5ce" d="M249 171h3v1h-3zM443 149h9v1h-9zM388 181h4v1h-4zM368 155h11v1h-11zM310 168h13v1h-13zM304 182h16v1h-16zM372 183h12v1h-12zM237 167h7v1h-7zM499 187h13v1h-13zM490 153h3v1h-3zM338 149h6v1h-6zM286 191h17v1h-17zM343 193h6v1h-6zM446 189h4v1h-4zM317 153h9v1h-9zM268 133h2v1h-2zM344 149h12v1h-12zM325 171h4v1h-4zM322 154h15v1h-15zM278 155h11v1h-11zM482 133h11v1h-11zM360 188h10v1h-10zM257 134h7v1h-7zM484 188h10v1h-10zM363 183h18v1h-18zM349 166h14v1h-14zM517 192h3v1h-3zM400 178h10v1h-10zM282 174h2v1h-2z"/>
+<path fill="#285d77" d="M419 160h7v1h-7zM478 166h21v1h-21zM502 169h17v1h-17zM470 161h14v1h-14zM509 137h10v1h-10zM388 136h8v1h-8zM446 147h3v1h-3zM463 162h15v1h-15zM466 171h12v1h-12zM493 169h16v1h-16zM436 168h2v1h-2zM432 152h3v1h-3zM434 163h3v1h-3zM480 162h11v1h-11zM502 161h14v1h-14zM444 151h18v1h-18zM482 167h16v1h-16zM421 168h14v1h-14zM424 141h5v1h-5zM482 170h7v1h-7zM462 168h14v1h-14zM411 171h5v1h-5zM501 161h6v1h-6zM415 166h16v1h-16zM411 153h9v1h-9zM497 159h19v1h-19zM507 142h3v1h-3zM472 170h21v1h-21zM434 158h7v1h-7zM501 147h16v1h-16zM454 166h11v1h-11zM477 136h22v1h-22zM474 167h19v1h-19zM443 181h3v1h-3z"/>
+<path fill="#ffbe77" d="M369 164h11v1h-11zM312 163h20v1h-20zM325 132h4v1h-4zM360 148h8v1h-8zM369 136h10v1h-10zM339 131h15v1h-15zM334 150h7v1h-7zM328 149h17v1h-17zM312 144h7v1h-7zM346 167h21v1h-21zM309 153h3v1h-3zM345 159h12v1h-12zM345 171h10v1h-10zM355 129h24v1h-24zM353 137h24v1h-24zM364 147h18v1h-18zM313 170h16v1h-16zM340 148h23v1h-23zM367 133h15v1h-15zM317 164h8v1h-8zM348 165h4v1h-4zM320 146h16v1h-16zM318 155h6v1h-6zM347 132h20v1h-20zM345 160h14v1h-14z"/>
+<path fill="#ffedad" d="M321 157h17v1h-17zM343 151h2v1h-2zM320 154h8v1h-8zM323 153h15v1h-15zM322 163h5v1h-5zM326 130h8v1h-8zM337 137h13v1h-13zM326 167h15v1h-15zM323 149h6v1h-6zM343 170h4v1h-4zM348 133h7v1h-7zM332 161h14v1h-14zM326 142h3v1h-3zM340 164h11v1h-11zM347 163h9v1h-9zM342 153h4v1h-4zM350 132h18v1h-18zM345 141h17v1h-17zM333 149h18v1h-18zM335 169h6v1h-6zM335 153h15v1h-15zM331 134h8v1h-8zM336 139h5v1h-5zM336 150h15v1h-15zM332 168h15v1h-15zM320 135h11v1h-11zM335 152h18v1h-18z"/>
+<path fill="#fff6cc" d="M350 176h6v1h-6zM320 161h5v1h-5zM350 184h6v1h-6zM328 178h2v1h-2zM328 158h7v1h-7zM349 160h7v1h-7zM351 140h3v1h-3zM361 158h6v1h-6zM326 173h3v1h-3zM330 146h6v1h-6zM343 163h7v1h-7zM328 141h7v1h-7zM343 164h9v1h-9zM364 148h2v1h-2zM330 148h2v1h-2zM361 156h8v1h-8zM341 186h7v1h-7zM332 184h2v1h-2zM318 148h3v1h-3zM356 170h3v1h-3zM324 159h4v1h-4zM346 168h2v1h-2zM352 142h4v1h-4zM331 168h7v1h-7zM336 179h5v1h-5zM355 157h7v1h-7zM318 149h9v1h-9zM363 161h7v1h-7zM336 149h5v1h-5zM349 154h4v1h-4zM320 183h4v1h-4z"/>
+<path fill="#ffebbc" d="M217 146h4v1h-4zM286 138h6v1h-6zM238 148h6v1h-6zM324 151h3v1h-3zM285 180h4v1h-4zM243 183h4v1h-4zM316 136h2v1h-2zM264 175h2v1h-2zM283 142h5v1h-5zM391 140h7v1h-7zM393 139h4v1h-4zM370 145h2v1h-2zM224 138h8v1h-8zM347 165h6v1h-6zM287 138h2v1h-2zM276 136h8v1h-8zM355 139h3v1h-3zM373 182h2v1h-2zM334 175h2v1h-2zM282 164h8v1h-8zM310 135h5v1h-5zM302 181h7v1h-7zM221 144h7v1h-7zM210 168h2v1h-2zM318 171h7v1h-7zM332 172h3v1h-3zM312 162h7v1h-7zM269 152h3v1h-3zM391 144h2v1h-2zM226 137h8v1h-8zM247 148h3v1h-3zM208 154h8v1h-8zM393 173h8v1h-8zM254 176h6v1h-6zM280 168h2v1h-2z"/>
+<path fill="#5db4b2" d="M372 165h11v1h-11zM328 184h3v1h-3zM331 155h2v1h-2zM284 169h7v1h-7zM291 146h9v1h-9zM281 156h12v1h-12zM309 173h10v1h-10zM355 166h7v1h-7zM355 159h6v1h-6zM361 163h6v1h-6zM282 175h10v1h-10zM372 186h2v1h-2zM317 177h11v1h-11zM300 175h4v1h-4zM294 146h12v1h-12zM330 152h2v1h-2zM312 176h8v1h-8zM282 155h9v1h-9zM320 149h11v1h-11zM364 174h6v1h-6zM309 149h7v1h-7zM304 165h4v1h-4z"/>
+<path fill="#fff9db" d="M347 148v3h3v1h-3v3h-1v-3h-3v-1h3v-3zM359 164v2h2v1h-2v3h-1v-3h-2v-1h2v-2zM318 137v2h2v1h-2v2h-1v-2h-2v-1h2v-2zM294 157v2h2v1h-2v2h-1v-2h-2v-1h2v-2z"/>
+<use xlink:href="#ls-tree" transform="translate(376 125) scale(0.95)"/>
+<use xlink:href="#ls-tree" transform="translate(391 125) scale(0.93)"/>
+<use xlink:href="#ls-tree" transform="translate(406 125) scale(0.95)"/>
+<use xlink:href="#ls-tree" transform="translate(421 123) scale(0.86)"/>
+<use xlink:href="#ls-tree" transform="translate(436 124) scale(1.03)"/>
+<use xlink:href="#ls-tree" transform="translate(451 125) scale(1.1)"/>
+<use xlink:href="#ls-tree" transform="translate(466 124) scale(0.86)"/>
+<use xlink:href="#ls-tree" transform="translate(481 125) scale(0.91)"/>
+<use xlink:href="#ls-tree" transform="translate(496 125) scale(1.1)"/>
+<use xlink:href="#ls-tree" transform="translate(511 124) scale(0.83)"/>
+<use xlink:href="#ls-tree" transform="translate(526 119) scale(0.65)"/>
+<use xlink:href="#ls-tree" transform="translate(541 123) scale(0.57)"/>
+<path fill="#1c545b" d="M368 134V131H373V128H378V128H383V125H384V124H389V122H394V122H399V119H404V119H409V118H414V118H419V116H424V113H428V114H433V114H438V112H443V113H448V113H453V112H458V110H463V112H466V111H471V111H476V108H481V108H486V108H491V107H496V105H501V105H506V105H511V102H516V103H521V102H526V101H529V100H534V98H539V99H544V97H549V96H554V94H559V93H560V134z"/>
+<path fill="#2c7078" d="M371 135h46v2h12v2h40v2h-11v3h-15v2h15v1h-3v3h3v1h-8v2h12v1h-3v2h-4v2h8v1h-5v3h-5v1h10v2h-2v1h9v-3h-6v-2h4v-1h4v-3h-8v-2h11v-3h-3v-1h8v-4h5v-3h24v-4h35v-11H376z" opacity=".67"/>
+<path fill="#9c6460" d="M444 141h22v1h-22zM450 144h10v1h-10zM448 147h18v1h-18zM457 151h5v1h-5zM450 155h11v1h-11zM455 159h9v1h-9zM410 139h22v1h-22zM414 142h11v1h-11z"/>
+<path fill="#78c9b3" d="M382 136h15v1h-15zM393 137h30v1h-30zM409 141h30v1h-30zM445 143h20v1h-20zM452 146h22v1h-22zM441 149h16v1h-16zM457 156h28v1h-28zM447 159h10v1h-10zM459 167h12v1h-12z"/>
+<path fill="#184258" d="M354 133h13v-3h13v-4h8v-2h26v-6h17v-4h46v-4h36v-7h47v39H428v-3h-20v-2h-38v-2h-16z"/>
+<path fill="#698450" d="M369 131h11v-3h11v-3h18v-2h22v-6h49v-2h14v-4h66v7h-33v2h-25v3h-19v2h-30v-3h-15v4h-25v3h-23v2h-10v1h-11z"/>
+<path fill="#de9b60" d="M367 132h14v1h-14zM381 130h10v1h-10zM398 125h13v1h-13zM403 128h7v1h-7zM382 133h12v1h-12zM417 130h19v1h-19z"/>
+<use xlink:href="#ls-tree" transform="translate(488 110) scale(1.75)"/>
+<use xlink:href="#ls-tree" transform="translate(497 115) scale(1.1)"/>
+<use xlink:href="#ls-tree" transform="translate(505 112) scale(1.4)"/>
+<use xlink:href="#ls-tree" transform="translate(521 118) scale(1.8)"/>
+<use xlink:href="#ls-tree" transform="translate(529 116) scale(1.95)"/>
+<use xlink:href="#ls-tree" transform="translate(540 118) scale(2.3)"/>
+<use xlink:href="#ls-tree" transform="translate(552 117) scale(2)"/>
+<path fill="#40313b" d="M453 13h2v26h-2zM450 22h8v1h-8zM451 19h6v1h-6zM449 25h10v1h-10zM449 28h10v1h-10zM450 31h8v1h-8z"/>
+<path fill="#ffae45" d="M453 12h2v3h-2zM452 16h4v2h-4zM451 21h5v1h-5zM450 24h7v1h-7zM450 27h6v1h-6zM451 30h6v1h-6zM452 33h4v3h-4z"/>
+<path fill="#1a3346" d="M432 118h44v8h-44z"/>
+<path fill="#94716c" d="M432 118h44v2h-44zM430 121h48v2h-48zM428 125h52v2h-52z"/>
+<use xlink:href="#ls-floor" transform="translate(454 119) scale(1.25 1)"/>
+<use xlink:href="#ls-roof" transform="translate(454 106) scale(1.25 1)"/>
+<use xlink:href="#ls-floor" transform="translate(454 103) scale(1.12 1)"/>
+<use xlink:href="#ls-roof" transform="translate(454 90) scale(1.12 1)"/>
+<use xlink:href="#ls-floor" transform="translate(454 87) scale(1 1)"/>
+<use xlink:href="#ls-roof" transform="translate(454 74) scale(1 1)"/>
+<use xlink:href="#ls-floor" transform="translate(454 71) scale(0.93 1)"/>
+<use xlink:href="#ls-roof" transform="translate(454 58) scale(0.93 1)"/>
+<use xlink:href="#ls-floor" transform="translate(454 55) scale(0.83 1)"/>
+<use xlink:href="#ls-roof" transform="translate(454 42) scale(0.83 1)"/>
+<path fill="#e34930" d="M448 112h12v9h-12z"/>
+<path fill="#311f33" d="M450 113h8v8h-8z"/>
+<path fill="#ffb346" d="M450 114h1v6h-1zM453 113h1v8h-1z"/>
+<use xlink:href="#ls-tree" transform="translate(431 121) scale(.98 1.35)"/>
+<use xlink:href="#ls-tree" transform="translate(419 122) scale(1.12 1.2)"/>
+<use xlink:href="#ls-home" transform="translate(406 127) scale(.82)"/>
+<use xlink:href="#ls-home" transform="translate(427 132)"/>
+<use xlink:href="#ls-home" transform="translate(491 128) scale(1.22)"/>
+<use xlink:href="#ls-bush" transform="translate(384 131) scale(0.6)"/>
+<use xlink:href="#ls-bush" transform="translate(394 129) scale(0.7)"/>
+<use xlink:href="#ls-bush" transform="translate(410 134) scale(0.6)"/>
+<use xlink:href="#ls-bush" transform="translate(414 134) scale(0.81)"/>
+<use xlink:href="#ls-bush" transform="translate(444 134) scale(0.76)"/>
+<use xlink:href="#ls-bush" transform="translate(473 129) scale(0.7)"/>
+<use xlink:href="#ls-bush" transform="translate(508 136) scale(1.5)"/>
+<use xlink:href="#ls-bush" transform="translate(518 132) scale(1.25)"/>
+<use xlink:href="#ls-bush" transform="translate(536 132) scale(1.35)"/>
+<path fill="#215069" d="M396 132h95v3h-2v6h-3v-6h-18v7h-3v-7h-11v7h-3v-7h-14v5h-3v-5h-16v4h-3v-4h-19z"/>
+<path fill="#efa758" d="M397 131h55v1h-55zM464 131h29v1h-29zM414 133h28v1h-28zM437 130h9v1h-9z"/>
+<path fill="#9f644a" d="M425 134h35v1h-35zM465 134h20v1h-20z"/>
+<path fill="#f9e0a0" d="M432 133h14v1h-14zM483 133h6v1h-6zM466 131h8v1h-8z"/>
+<path fill="#143f50" d="M560 141v59H327v-3h24v-2h21v-2h15v-4h11v-4h14v-2h15v-5h8v-1h26v-5h9v-14h8v-9h9v-5h31v-6h26v3z"/>
+<path fill="#31625c" d="M535 129h25v62h-49v5H394v-4h10v-4h12v-3h13v-6h25v-6h18v-7h8v-15h19v-8h13v-9h23z"/>
+<path fill="#63904d" d="M560 147h-66v2h-14v11h-10v8h-6v8h-16v3h-21v4h18v3h-18v3h48v-8h13v-4h20v-5h23v-7h29z"/>
+<path fill="#e49554" d="M406 200v-4h21v-4h16v-4h17v-5h20v-4h18v-3h11v-4h-3v-2h-19v-4h-15v-6h4v-3h11v-4h12v-4h12v-4h7v-4h-2v-5h-11v-4h-15v-1h18v1h9v3h6v8h-3v3h-5v5h-8v5h-9v4h-5v3h10v2h13v3h17v4h4v5h-8v5h-12v6h-11v3h-6v4h-5v5z"/>
+<path fill="#ffce78" d="M406 200v-4h21v-4h16v-4h17v-5h20v-4h18v-3h6v4h-6v3h-9v3h-12v2h-14v4h-14v4h-18v4zM472 160h4v-3h11v-4h12v-4h12v-4h5v5h-8v3h-7v2h-7v2h-7v3h-4v3h-11z"/>
+<path fill="#ad5f44" d="M474 166h15v2h-15zM490 167h11v2h-11zM506 169h17v2h-17zM513 171h20v2h-20zM512 175h12v1h-12zM460 195h23v2h-23zM486 187h15v2h-15zM503 182h12v2h-12z"/>
+<path fill="#ffe5a0" d="M437 197h11v1h-11zM458 190h9v1h-9zM472 191h4v1h-4zM480 183h8v1h-8zM512 174h4v1h-4zM483 162h6v1h-6zM493 155h6v1h-6zM507 152h4v1h-4zM515 146h3v1h-3z"/>
+<path fill="#143647" d="M374 177h96v-3h6v-5h-91v1h-11zM381 176h4v12h-4zM398 176h4v10h-4zM417 176h3v7h-3zM440 176h4v7h-4z"/>
+<path fill="#b75c3c" d="M375 173h7v-2h6v-2h7v-2h9v-2h70v4h7v4h-16v2h-90z"/>
+<path fill="#ffb264" d="M375 173h88v1h-88zM383 171h91v1h-91zM390 169h77v1h-77zM396 167h70v1h-70zM403 165h75v1h-75z"/>
+<path fill="#573548" d="M387 162h3v13h-3z"/>
+<path fill="#f78943" d="M387 162h1v10h-1zM387 162h3v1h-3z"/>
+<path fill="#573548" d="M406 162h3v13h-3z"/>
+<path fill="#f78943" d="M406 162h1v10h-1zM406 162h3v1h-3z"/>
+<path fill="#573548" d="M425 162h3v13h-3z"/>
+<path fill="#f78943" d="M425 162h1v10h-1zM425 162h3v1h-3z"/>
+<path fill="#573548" d="M444 162h3v13h-3z"/>
+<path fill="#f78943" d="M444 162h1v10h-1zM444 162h3v1h-3z"/>
+<path fill="#573548" d="M463 162h3v13h-3z"/>
+<path fill="#f78943" d="M463 162h1v10h-1zM463 162h3v1h-3z"/>
+<path fill="#632f3b" d="M386 163h84v2h-84z"/>
+<path fill="#ffb05d" d="M386 163h81v1h-81z"/>
+<path fill="#275770" d="M360 185h42v1h-42zM374 187h12v1h-12zM392 183h36v1h-36z"/>
+<path fill="#9f503e" d="M395 178h32v1h-32zM407 181h21v1h-21zM370 180h15v1h-15z"/>
+<g transform="translate(507 148)">
+<path fill="#402833" d="M-15 -35h5v36h-5zM10 -35h5v36h-5zM-21 -36h42v6h-42zM-20 -26h40v4h-40zM-2 -32h4v8h-4z"/>
+<path fill="#b63b2e" d="M-15 -34h4v34h-4zM10 -34h4v34h-4zM-21 -34h42v3h-42zM-20 -26h40v3h-40zM-2 -31h3v6h-3z"/>
+<path fill="#fe703c" d="M-15 -34h2v34h-2zM10 -34h2v34h-2zM-21 -34h42v1h-42zM-20 -26h40v1h-40z"/>
+<path fill="#15374b" d="M-26 -40h4v1h6v1h32v-1h6v-1h4v3h-4v2h-44v-2h-4zM-16 -7h6v9h-6zM9 -7h6v9h-6zM-17 -2h8v4h-8zM8 -2h8v4h-8z"/>
+<path fill="#6ca09a" d="M-25 -40h4v1h-4zM-21 -39h5v1h-5zM-16 -38h20v1h-20zM-16 -7h2v6h-2zM9 -7h2v6h-2z"/>
+<path fill="#ffcb68" d="M-14 -32h1v6h-1zM10 -23h1v15h-1zM-15 -22h1v15h-1zM-1 -30h1v4h-1z"/>
+</g>
+<use xlink:href="#ls-bush" transform="translate(469 165) scale(0.58)"/>
+<use xlink:href="#ls-bush" transform="translate(481 155) scale(0.7)"/>
+<use xlink:href="#ls-bush" transform="translate(530 153) scale(1.17)"/>
+<use xlink:href="#ls-bush" transform="translate(544 162) scale(1.78)"/>
+<use xlink:href="#ls-bush" transform="translate(551 148) scale(2)"/>
+<use xlink:href="#ls-bush" transform="translate(428 198) scale(1)"/>
+<use xlink:href="#ls-bush" transform="translate(406 201) scale(1.25)"/>
+<use xlink:href="#ls-bush" transform="translate(385 204) scale(1.08)"/>
+<use xlink:href="#ls-bush" transform="translate(532 203) scale(1.4)"/>
+<use xlink:href="#ls-bush" transform="translate(507 205) scale(1.13)"/>
+<use xlink:href="#ls-bush" transform="translate(556 209) scale(1.9)"/>
+<use xlink:href="#ls-tree" transform="translate(556 149) scale(2.95 5.1)"/>
+<use xlink:href="#ls-tree" transform="translate(538 157) scale(1.7 3.13)"/>
+<path fill="#0d3747" d="M560 153v47h-69v-4h4v-4h8v-3h10v-2h6v-3h8v-9h9v-6h4v-8h9v-8zM358 200v-4h16v-4h17v4h24v4z"/>
+<use xlink:href="#ls-bush" transform="translate(513 199) scale(1)"/>
+<use xlink:href="#ls-bush" transform="translate(524 197) scale(1.25)"/>
+<use xlink:href="#ls-bush" transform="translate(541 184) scale(1.13)"/>
+<use xlink:href="#ls-bush" transform="translate(550 187) scale(1.3)"/>
+<use xlink:href="#ls-bush" transform="translate(560 174) scale(1.4)"/>
+<path fill="#ffc155" d="M523 183h3v2h-3zM534 178h3v2h-3zM435 179h2v2h-2zM451 177h3v2h-3zM411 188h2v2h-2zM416 186h3v3h-3zM493 193h2v2h-2z"/>
+<path fill="#ff7254" d="M536 176h3v3h-3zM540 173h2v2h-2zM429 184h2v2h-2zM441 177h2v3h-2zM397 188h2v2h-2z"/>
+<path fill="#fffabb" d="M511 186h1v2h-1zM437 180h2v1h-2zM461 172h1v2h-1zM303 169h1v1h-1zM532 180h2v1h-2zM546 160h2v2h-2zM408 192h1v2h-1z"/>
+<path fill="url(#ls-mist)" d="M0 0h560v200h-560z"/>
+</svg>
+</div>
+<div class="lead">
+<div class="eyebrow"><span></span> JOHTO　/　冒险指南</div>
+<h1>宝可梦 水银</h1>
+<p>从若叶镇出发，查路线、找精灵、领道具。</p>
+<div class="searchbox"><i data-ico="search"></i><input type="search" aria-label="全站搜索" placeholder="搜索精灵、地点、道具或金手指" id="q" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"><button id="clear" aria-label="清除搜索" hidden><i data-ico="close"></i></button><kbd>/</kbd></div>
+<div class="hot">常查 <button data-query="大师球">大师球</button><button data-query="圆陆鲨">圆陆鲨</button><button data-query="必闪">必闪</button><button data-query="进化">进化</button></div>
+</div></div>
+<nav id="bar"><div class="wrap tabs"><button data-page="guides"><i data-ico="book"></i>攻略</button><button data-page="cheats"><i data-ico="bolt"></i>金手指</button><button data-page="videos"><i data-ico="play"></i>视频</button><button data-page="tools"><i data-ico="box"></i>工具</button><button id="find" aria-label="返回搜索框"><i data-ico="search"></i></button></div></nav>
+<main class="wrap">
+<section id="main">
+<div id="content"></div>
+<noscript>请在浏览器中启用 JavaScript 以搜索本站，或打开<a href="https://sum-light.github.io/azoth-wiki/">水银百科</a>。</noscript>
+</section>
+<aside id="aside">
+<div class="side"><div class="sidehead"><h3>旅途进度</h3><i data-ico="flag"></i></div>
+<p class="muted" id="progress"></p><div class="meter"><div id="fill"></div></div><button data-page="videos" id="next"></button></div>
+<div class="side"><h3>水银百科</h3><div id="useful"></div></div>
+<button class="side verifyLink" data-page="tools"><i data-ico="check"></i><div><h3>核对游戏版本</h3><p class="muted">本地识别 FC 1.33 文件</p></div><i data-ico="right"></i></button>
+</aside>
+</main>
+<div class="wrap"><footer><details><summary>资料来源与开源许可</summary>
+<p>独立整理的非官方攻略，更新于 2026 年 12 月 27 日。本站不提供游戏文件。收藏与观看标记仅保存在当前浏览器，清除网站数据会丢失。</p>
+<p><a href="https://sum-light.github.io/azoth-wiki/news/">水银百科与制作组公告</a>　<a href="https://www.bilibili.com/video/BV1Bqad6TEm1/">靖宇rainy 的流程视频</a>　<a href="https://manicemu.site/zh-cn/guides/cheats/">Manic EMU 指南</a></p>
+<p>版本专用码依据 <a href="https://github.com/g0dw5/gen3-save-editor/blob/main/CHANGELOG.md">Gen III ROM Hack Editor 0.3.1</a> 的 FC 1.33 版本数据整理。<a href="https://github.com/g0dw5/gen3-save-editor/blob/main/crates/gen3-core/src/cheats.rs">生成规则</a>　<a href="https://github.com/g0dw5/gen3-save-editor/blob/main/docs/cheats.md">使用说明</a>　<a href="https://www.bilibili.com/video/BV1zb4F6qEnq/">社区代码来源</a>　<a href="https://github.com/mgba-emu/mgba/blob/master/src/gba/cheats/codebreaker.c">CodeBreaker 格式</a></p>
+<pre>MIT License
+
+Copyright (c) 2026 gen3-save-editor contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</pre><p><a href="https://github.com/emn178/js-md5">本地文件校验 · js-md5</a></p><pre>Copyright 2014-2026 Chen, Yi-Cyuan
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+&quot;Software&quot;), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+</pre>
+</details><button id="backtop">回到顶部 ↑</button></footer></div>
+<div role="status" id="toast" aria-live="polite"></div>
+<script>/**
+ * [js-md5]{@link https://github.com/emn178/js-md5}
+ *
+ * @namespace md5
+ * @version 0.11.0
+ * @author Chen, Yi-Cyuan [emn178@gmail.com]
+ * @copyright Chen, Yi-Cyuan 2014-2026
+ * @license MIT
+ */
+!function(){var t="input is invalid type",r="object"==typeof window,e=r?window:{};e.JS_MD5_NO_WINDOW&&(r=!1);var i="undefined"!=typeof WorkerGlobalScope&&"undefined"!=typeof self&&self instanceof WorkerGlobalScope,s=!e.JS_MD5_NO_NODE_JS&&!r&&"object"==typeof process&&process.versions&&process.versions.node;s?e=global:i&&(e=self);var h=!e.JS_MD5_NO_COMMON_JS&&"object"==typeof module&&module.exports,n="function"==typeof define&&define.amd,o=!e.JS_MD5_NO_ARRAY_BUFFER&&"undefined"!=typeof ArrayBuffer,a="0123456789abcdef".split(""),f=[128,32768,8388608,-2147483648],u=[0,8,16,24],y=["hex","array","digest","arrayBuffer"];y.push("buffer"),y.push("base64");var c,p="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".split(""),d=[];if(o){var l=new ArrayBuffer(68);c=new Uint8Array(l),d=new Uint32Array(l)}var b=Array.isArray;!e.JS_MD5_NO_NODE_JS&&b||(b=function(t){return"[object Array]"===Object.prototype.toString.call(t)});var v=o?ArrayBuffer.isView:null;!o||!e.JS_MD5_NO_ARRAY_BUFFER_IS_VIEW&&v||(v=function(t){return"object"==typeof t&&t.buffer&&t.buffer.constructor===ArrayBuffer});var w=function(r){var e=typeof r;if("string"===e)return[r,!0];if("object"!==e||null===r)throw new Error(t);if(o&&r.constructor===ArrayBuffer)return[new Uint8Array(r),!1];if(b(r))return[r,!1];if(!o||!v(r))throw new Error(t);return[new Uint8Array(r.buffer,r.byteOffset,r.byteLength),!1]},A=function(t){return function(r){return new g(!0).update(r)[t]()}},_=function(r){var i=require("crypto"),s=require("buffer").Buffer,h=s.from;!e.JS_MD5_NO_BUFFER_FROM&&h||(h=function(t){return new s(t)});return function(e){if("string"==typeof e)return i.createHash("md5").update(e,"utf8").digest("hex");if(null==e)throw new Error(t);return e.constructor===ArrayBuffer?e=new Uint8Array(e):o&&v(e)&&e.constructor!==s&&(e=new Uint8Array(e.buffer,e.byteOffset,e.byteLength)),b(e)||v(e)||e.constructor===s?i.createHash("md5").update(h(e)).digest("hex"):r(e)}},B=function(t){return function(r,e){return new O(r,!0).update(e)[t]()}};function g(t){if(t)d[0]=d[16]=d[1]=d[2]=d[3]=d[4]=d[5]=d[6]=d[7]=d[8]=d[9]=d[10]=d[11]=d[12]=d[13]=d[14]=d[15]=0,this.blocks=d,this.buffer8=c;else if(o){var r=new ArrayBuffer(68);this.buffer8=new Uint8Array(r),this.blocks=new Uint32Array(r)}else this.blocks=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];this.h0=this.h1=this.h2=this.h3=this.start=this.bytes=this.hBytes=0,this.finalized=this.hashed=!1,this.first=!0}function O(t,r){var e,i=w(t);if(t=i[0],i[1]){var s,h,n=[],o=t.length,a=0;for(e=0;e<o;++e)(s=t.charCodeAt(e))<128?n[a++]=s:s<2048?(n[a++]=192|s>>>6,n[a++]=128|63&s):s<55296||s>=57344?(n[a++]=224|s>>>12,n[a++]=128|s>>>6&63,n[a++]=128|63&s):s<56320&&(h=t.charCodeAt(e+1))>=56320&&h<57344?(++e,s=65536+((1023&s)<<10|1023&h),n[a++]=240|s>>>18,n[a++]=128|s>>>12&63,n[a++]=128|s>>>6&63,n[a++]=128|63&s):(n[a++]=239,n[a++]=191,n[a++]=189);t=n}t.length>64&&(t=new g(!0).update(t).array());var f=[],u=[];for(e=0;e<64;++e){var y=t[e]||0;f[e]=92^y,u[e]=54^y}g.call(this,r),this.update(u),this.oKeyPad=f,this.inner=!0,this.sharedMemory=r}g.prototype.update=function(t){if(this.finalized)throw new Error("finalize already called");var r=w(t);t=r[0];for(var e,i,s,h=r[1],n=0,a=t.length,f=this.blocks,y=this.buffer8;n<a;){if(this.hashed&&(this.hashed=!1,f[0]=f[16],f[16]=f[1]=f[2]=f[3]=f[4]=f[5]=f[6]=f[7]=f[8]=f[9]=f[10]=f[11]=f[12]=f[13]=f[14]=f[15]=0),h)if(o)for(s=this.start;n<a&&s<64;++n)(e=t.charCodeAt(n))<128?y[s++]=e:e<2048?(y[s++]=192|e>>>6,y[s++]=128|63&e):e<55296||e>=57344?(y[s++]=224|e>>>12,y[s++]=128|e>>>6&63,y[s++]=128|63&e):e<56320&&(i=t.charCodeAt(n+1))>=56320&&i<57344?(++n,e=65536+((1023&e)<<10|1023&i),y[s++]=240|e>>>18,y[s++]=128|e>>>12&63,y[s++]=128|e>>>6&63,y[s++]=128|63&e):(y[s++]=239,y[s++]=191,y[s++]=189);else for(s=this.start;n<a&&s<64;++n)(e=t.charCodeAt(n))<128?f[s>>>2]|=e<<u[3&s++]:e<2048?(f[s>>>2]|=(192|e>>>6)<<u[3&s++],f[s>>>2]|=(128|63&e)<<u[3&s++]):e<55296||e>=57344?(f[s>>>2]|=(224|e>>>12)<<u[3&s++],f[s>>>2]|=(128|e>>>6&63)<<u[3&s++],f[s>>>2]|=(128|63&e)<<u[3&s++]):e<56320&&(i=t.charCodeAt(n+1))>=56320&&i<57344?(++n,e=65536+((1023&e)<<10|1023&i),f[s>>>2]|=(240|e>>>18)<<u[3&s++],f[s>>>2]|=(128|e>>>12&63)<<u[3&s++],f[s>>>2]|=(128|e>>>6&63)<<u[3&s++],f[s>>>2]|=(128|63&e)<<u[3&s++]):(f[s>>>2]|=239<<u[3&s++],f[s>>>2]|=191<<u[3&s++],f[s>>>2]|=189<<u[3&s++]);else if(o)for(s=this.start;n<a&&s<64;++n)y[s++]=t[n];else for(s=this.start;n<a&&s<64;++n)f[s>>>2]|=t[n]<<u[3&s++];this.lastByteIndex=s,this.bytes+=s-this.start,s>=64?(this.start=s-64,this.hash(),this.hashed=!0):this.start=s}return this.bytes>4294967295&&(this.hBytes+=this.bytes/4294967296|0,this.bytes=this.bytes%4294967296),this},g.prototype.finalize=function(){if(!this.finalized){this.finalized=!0;var t=this.blocks,r=this.lastByteIndex;t[r>>>2]|=f[3&r],r>=56&&(this.hashed||this.hash(),t[0]=t[16],t[16]=t[1]=t[2]=t[3]=t[4]=t[5]=t[6]=t[7]=t[8]=t[9]=t[10]=t[11]=t[12]=t[13]=t[14]=t[15]=0),t[14]=this.bytes<<3,t[15]=this.hBytes<<3|this.bytes>>>29,this.hash()}},g.prototype.hash=function(){var t,r,e,i,s,h,n=this.blocks;this.first?r=((r=((t=((t=n[0]-680876937)<<7|t>>>25)-271733879|0)^(e=((e=(-271733879^(i=((i=(-1732584194^2004318071&t)+n[1]-117830708)<<12|i>>>20)+t|0)&(-271733879^t))+n[2]-1126478375)<<17|e>>>15)+i|0)&(i^t))+n[3]-1316259209)<<22|r>>>10)+e|0:(t=this.h0,r=this.h1,e=this.h2,r=((r+=((t=((t+=((i=this.h3)^r&(e^i))+n[0]-680876936)<<7|t>>>25)+r|0)^(e=((e+=(r^(i=((i+=(e^t&(r^e))+n[1]-389564586)<<12|i>>>20)+t|0)&(t^r))+n[2]+606105819)<<17|e>>>15)+i|0)&(i^t))+n[3]-1044525330)<<22|r>>>10)+e|0),r=((r+=((t=((t+=(i^r&(e^i))+n[4]-176418897)<<7|t>>>25)+r|0)^(e=((e+=(r^(i=((i+=(e^t&(r^e))+n[5]+1200080426)<<12|i>>>20)+t|0)&(t^r))+n[6]-1473231341)<<17|e>>>15)+i|0)&(i^t))+n[7]-45705983)<<22|r>>>10)+e|0,r=((r+=((t=((t+=(i^r&(e^i))+n[8]+1770035416)<<7|t>>>25)+r|0)^(e=((e+=(r^(i=((i+=(e^t&(r^e))+n[9]-1958414417)<<12|i>>>20)+t|0)&(t^r))+n[10]-42063)<<17|e>>>15)+i|0)&(i^t))+n[11]-1990404162)<<22|r>>>10)+e|0,r=((r+=((t=((t+=(i^r&(e^i))+n[12]+1804603682)<<7|t>>>25)+r|0)^(e=((e+=(r^(i=((i+=(e^t&(r^e))+n[13]-40341101)<<12|i>>>20)+t|0)&(t^r))+n[14]-1502002290)<<17|e>>>15)+i|0)&(i^t))+n[15]+1236535329)<<22|r>>>10)+e|0,r=((r+=((i=((i+=(r^e&((t=((t+=(e^i&(r^e))+n[1]-165796510)<<5|t>>>27)+r|0)^r))+n[6]-1069501632)<<9|i>>>23)+t|0)^t&((e=((e+=(t^r&(i^t))+n[11]+643717713)<<14|e>>>18)+i|0)^i))+n[0]-373897302)<<20|r>>>12)+e|0,r=((r+=((i=((i+=(r^e&((t=((t+=(e^i&(r^e))+n[5]-701558691)<<5|t>>>27)+r|0)^r))+n[10]+38016083)<<9|i>>>23)+t|0)^t&((e=((e+=(t^r&(i^t))+n[15]-660478335)<<14|e>>>18)+i|0)^i))+n[4]-405537848)<<20|r>>>12)+e|0,r=((r+=((i=((i+=(r^e&((t=((t+=(e^i&(r^e))+n[9]+568446438)<<5|t>>>27)+r|0)^r))+n[14]-1019803690)<<9|i>>>23)+t|0)^t&((e=((e+=(t^r&(i^t))+n[3]-187363961)<<14|e>>>18)+i|0)^i))+n[8]+1163531501)<<20|r>>>12)+e|0,r=((r+=((i=((i+=(r^e&((t=((t+=(e^i&(r^e))+n[13]-1444681467)<<5|t>>>27)+r|0)^r))+n[2]-51403784)<<9|i>>>23)+t|0)^t&((e=((e+=(t^r&(i^t))+n[7]+1735328473)<<14|e>>>18)+i|0)^i))+n[12]-1926607734)<<20|r>>>12)+e|0,r=((r+=((h=(i=((i+=((s=r^e)^(t=((t+=(s^i)+n[5]-378558)<<4|t>>>28)+r|0))+n[8]-2022574463)<<11|i>>>21)+t|0)^t)^(e=((e+=(h^r)+n[11]+1839030562)<<16|e>>>16)+i|0))+n[14]-35309556)<<23|r>>>9)+e|0,r=((r+=((h=(i=((i+=((s=r^e)^(t=((t+=(s^i)+n[1]-1530992060)<<4|t>>>28)+r|0))+n[4]+1272893353)<<11|i>>>21)+t|0)^t)^(e=((e+=(h^r)+n[7]-155497632)<<16|e>>>16)+i|0))+n[10]-1094730640)<<23|r>>>9)+e|0,r=((r+=((h=(i=((i+=((s=r^e)^(t=((t+=(s^i)+n[13]+681279174)<<4|t>>>28)+r|0))+n[0]-358537222)<<11|i>>>21)+t|0)^t)^(e=((e+=(h^r)+n[3]-722521979)<<16|e>>>16)+i|0))+n[6]+76029189)<<23|r>>>9)+e|0,r=((r+=((h=(i=((i+=((s=r^e)^(t=((t+=(s^i)+n[9]-640364487)<<4|t>>>28)+r|0))+n[12]-421815835)<<11|i>>>21)+t|0)^t)^(e=((e+=(h^r)+n[15]+530742520)<<16|e>>>16)+i|0))+n[2]-995338651)<<23|r>>>9)+e|0,r=((r+=((i=((i+=(r^((t=((t+=(e^(r|~i))+n[0]-198630844)<<6|t>>>26)+r|0)|~e))+n[7]+1126891415)<<10|i>>>22)+t|0)^((e=((e+=(t^(i|~r))+n[14]-1416354905)<<15|e>>>17)+i|0)|~t))+n[5]-57434055)<<21|r>>>11)+e|0,r=((r+=((i=((i+=(r^((t=((t+=(e^(r|~i))+n[12]+1700485571)<<6|t>>>26)+r|0)|~e))+n[3]-1894986606)<<10|i>>>22)+t|0)^((e=((e+=(t^(i|~r))+n[10]-1051523)<<15|e>>>17)+i|0)|~t))+n[1]-2054922799)<<21|r>>>11)+e|0,r=((r+=((i=((i+=(r^((t=((t+=(e^(r|~i))+n[8]+1873313359)<<6|t>>>26)+r|0)|~e))+n[15]-30611744)<<10|i>>>22)+t|0)^((e=((e+=(t^(i|~r))+n[6]-1560198380)<<15|e>>>17)+i|0)|~t))+n[13]+1309151649)<<21|r>>>11)+e|0,r=((r+=((i=((i+=(r^((t=((t+=(e^(r|~i))+n[4]-145523070)<<6|t>>>26)+r|0)|~e))+n[11]-1120210379)<<10|i>>>22)+t|0)^((e=((e+=(t^(i|~r))+n[2]+718787259)<<15|e>>>17)+i|0)|~t))+n[9]-343485551)<<21|r>>>11)+e|0,this.first?(this.h0=t+1732584193|0,this.h1=r-271733879|0,this.h2=e-1732584194|0,this.h3=i+271733878|0,this.first=!1):(this.h0=this.h0+t|0,this.h1=this.h1+r|0,this.h2=this.h2+e|0,this.h3=this.h3+i|0)},g.prototype.hex=function(){this.finalize();var t=this.h0,r=this.h1,e=this.h2,i=this.h3;return a[t>>>4&15]+a[15&t]+a[t>>>12&15]+a[t>>>8&15]+a[t>>>20&15]+a[t>>>16&15]+a[t>>>28&15]+a[t>>>24&15]+a[r>>>4&15]+a[15&r]+a[r>>>12&15]+a[r>>>8&15]+a[r>>>20&15]+a[r>>>16&15]+a[r>>>28&15]+a[r>>>24&15]+a[e>>>4&15]+a[15&e]+a[e>>>12&15]+a[e>>>8&15]+a[e>>>20&15]+a[e>>>16&15]+a[e>>>28&15]+a[e>>>24&15]+a[i>>>4&15]+a[15&i]+a[i>>>12&15]+a[i>>>8&15]+a[i>>>20&15]+a[i>>>16&15]+a[i>>>28&15]+a[i>>>24&15]},g.prototype.toString=g.prototype.hex,g.prototype.digest=function(){this.finalize();var t=this.h0,r=this.h1,e=this.h2,i=this.h3;return[255&t,t>>>8&255,t>>>16&255,t>>>24&255,255&r,r>>>8&255,r>>>16&255,r>>>24&255,255&e,e>>>8&255,e>>>16&255,e>>>24&255,255&i,i>>>8&255,i>>>16&255,i>>>24&255]},g.prototype.array=g.prototype.digest,g.prototype.arrayBuffer=function(){this.finalize();var t=new ArrayBuffer(16),r=new Uint32Array(t);return r[0]=this.h0,r[1]=this.h1,r[2]=this.h2,r[3]=this.h3,t},g.prototype.buffer=g.prototype.arrayBuffer,g.prototype.base64=function(){for(var t,r,e,i="",s=this.array(),h=0;h<15;)t=s[h++],r=s[h++],e=s[h++],i+=p[t>>>2]+p[63&(t<<4|r>>>4)]+p[63&(r<<2|e>>>6)]+p[63&e];return t=s[h],i+=p[t>>>2]+p[t<<4&63]+"=="},O.prototype=new g,O.prototype.finalize=function(){if(g.prototype.finalize.call(this),this.inner){this.inner=!1;var t=this.array();g.call(this,this.sharedMemory),this.update(this.oKeyPad),this.update(t),g.prototype.finalize.call(this)}};var S=function(){var t=A("hex");s&&(t=_(t)),t.create=function(){return new g},t.update=function(r){return t.create().update(r)};for(var r=0;r<y.length;++r){var e=y[r];t[e]=A(e)}return t}();S.md5=S,S.md5.hmac=function(){var t=B("hex");t.create=function(t){return new O(t)},t.update=function(r,e){return t.create(r).update(e)};for(var r=0;r<y.length;++r){var e=y[r];t[e]=B(e)}return t}(),h?module.exports=S:(e.md5=S,n&&define(function(){return S}))}();
+</script>
+<script>
+const DATA={"guides":[{"title":"开局先开哪些设置？","category":"开荒","area":"若叶镇","answer":"开启「明雷」和「快速战斗」。等级比地图上的野生宝可梦高至少 5 级，就可以在场外快速战胜并拿奖励。\n切换「虚拟时钟」后，可在菜单用「消磨时间」跨到指定时段，别改设备时间。打开任务页按 SELECT 查看进度。","tags":"新手 入门 速度 快速升级 早晨 黄昏 夜晚 调时间 跳过战斗 进度 任务概览","url":"news/","p":1},{"title":"竹兰的 6V 圆陆鲨怎么领？","category":"开荒","area":"配信中心","answer":"先在主线拿到皮丘，正常保存，留一份备份并关闭游戏。进「配信」选竹兰的圆陆鲨，点领取进入水银 HOME。这只 Lv.5 圆陆鲨是固执性格、粗糙皮肤，自带龙之舞。\n网页玩家用同一浏览器读 FC 1.33 网页存档。模拟器玩家导入 .sav 副本。在 HOME 中点选它，再点游戏盒子的空格。\n网页玩家点「保存到浏览器」。模拟器玩家点「保存 HOME 和 SAV」并导回新存档。重开后从标题页继续，别读旧即时档。","tags":"领取 精灵 烈咬陆鲨 地龙 礼物 赠送 梦特 个体值 神秘礼物 开局 下载","url":"distribution/","links":[["水银 HOME","home/"]]},{"title":"小猫怪在哪抓？给少年看完还能留吗？","category":"开荒","area":"29 号道路","answer":"夜晚在 29 号道路草丛里找，遭遇概率 14%，黄昏只有 5%。给短裤少年展示即可，小猫怪可以留下。\n奖励为 3,000 元和 5 个橙橙果。","tags":"小猫怪的耳朵 015 刷钱 赚钱 夜间 夜里","url":"sidequests/015/","links":[["遭遇表","locations/map_3_79/"]],"p":6},{"title":"绿毛虫委托怎么拿 5,000 元？","category":"开荒","area":"吉野市","answer":"进吉野市女孩家接任务，白天到 30 号道路草丛捕捉绿毛虫，概率 20%。交给女孩后可获得 5,000 元和 2 颗经验糖果 XS。\n这次要送出宝可梦，想自己养就多抓一只。","tags":"021 要进化的绿毛虫 赚钱 刷钱 吉野市","url":"sidequests/021/","links":[["30 号道路","locations/map_3_82/"]],"p":6},{"title":"单机怎么让鬼斯通进化成耿鬼？","category":"养成","area":"30 号道路","answer":"找精灵爷爷接「精灵爷爷的实验」，先领 1 根通信电缆。1.33 可以直接领，不必等到第三枚徽章。\n对鬼斯通使用，带进化后的耿鬼回去展示，还能再拿 3 根电缆。","tags":"通信进化 通讯 交换 联机 鬼斯 耿鬼 电线 017","url":"sidequests/017/","links":[["版本公告","news/"]],"p":9},{"title":"遗失的玩偶在哪？怎么拿大师球？","category":"道具","area":"满金市","answer":"到满金地下商业街的玩偶与挂件店接任务。先去游戏城拿皮可西玩偶，交给少爷辨认，听到垃圾桶提示后才开始调查。\n查商业区（57，11）的垃圾桶，拿到卡比玩偶后交回。奖励有大师球、金色王冠和 10,000 元。\n顺路查（57，33）拿银色王冠、（9，53）拿吃剩的东西，每个桶只能领一次。","tags":"剩饭 金冠 银冠 大师球 056 满金地下街 垃圾桶 卡比兽 刷钱 赚钱","url":"sidequests/056/","links":[["商业区地图","locations/map_3_76/"]],"p":20},{"title":"金色王冠在哪用？","category":"养成","area":"桔梗市","answer":"到桔梗市宝可梦中心找阿始。从「阿始的新节目」开始，接着做「阿始的极限秀」与「最后的大哥秀」。\n完成后会拿到金色王冠，并能用金色或银色王冠为 50 级以上宝可梦做极限特训。","tags":"金冠 银冠 银色王冠 个体值 极限训练 031 032 033 6v","url":"sidequests/033/","links":[["第 1 阶段","sidequests/031/"],["第 2 阶段","sidequests/032/"]],"p":33},{"title":"怎样避免通关时把努力值练乱？","category":"养成","area":"游戏设置","answer":"打开将战斗努力值转为羽毛的选项，之后再用羽毛定向培养。携带学习装置时，羽毛数量还会按队伍宝可梦数相乘。\n调整努力值会优先消耗已有的努力药，不足部分用对应羽毛补。快速战斗也有概率掉落羽毛。","tags":"EV 分配 能力值 羽毛 学习装置 练级","url":"news/"},{"title":"除了圆陆鲨，还有哪些 6V 配信？","category":"收集","area":"配信中心","answer":"想要火系可选内敛、猛火的呆火鳄。想要草系可选固执、变换自如的新叶喵。\n另外两只是慎重、大力士的芭瓢虫和内敛、共生的永恒之花花叶蒂。这四只均为 Lv.5、6V。领取后记得移入游戏盒子并保存。","tags":"新叶猫 魔幻假面喵 骨纹巨声鳄 神秘礼物 花叶蒂 梦特 御三家","url":"distribution/","links":[["水银 HOME","home/"]]},{"title":"iPhone 上怎么导入游戏和存档？","category":"开荒","area":"Manic EMU","answer":"主线公告写作 1.3.3，文件常标 1.33。对战塔 3.0 只包含战斗设施。\n在 Manic EMU 选择「导入 → 文件」，选择 .7z 或解压出的 .gba。可先试 mGBA 核心。制作组在 iOS 上推荐 Delta。\n在游戏菜单里正常存档，备份 .sav 后再使用金手指或整理盒子。网页端可从「更多」导出和导入存档。","tags":"iOS 苹果手机 安装 模拟器 不能打开 死机 卡顿 存档 sav GBA 游戏版本","url":"https://manicemu.site/zh-cn/guides/import/","links":[["版本公告","news/"],["核心说明","https://manicemu.site/zh-cn/changelog/"]]},{"title":"金手指怎么加？没有生效怎么办？","category":"开荒","area":"Manic EMU","answer":"先在战斗外正常保存并备份 .sav。在准备页或游戏内打开「金手指编辑」，每次粘贴一组，保存，回列表启用。\nGameShark Advance V1/V2 条目按整组开启，重启后从游戏内存档继续。关闭整组后也要重启。CodeBreaker 的持续守住可在战斗中开启，战后关闭。\n如果没有生效，先停用，确认版本、代码类型和行数。不要用读回旧即时档的方式刷新，也不要将旧版火红的代码混用。","tags":"作弊码 无效 卡死 自动识别 教程 代码 游戏鲨 金手指加","url":"https://manicemu.site/zh-cn/guides/cheats/","links":[["格式说明","https://github.com/g0dw5/gen3-save-editor/blob/main/docs/cheats.md"]]},{"title":"想指定野生精灵、修改性格或背包？","category":"养成","area":"桌面工具","answer":"在电脑上用三代改版修改器打开精确匹配的 FC 1.33 游戏文件。想指定野生种类和等级，点「金手指」选目标再复制整组代码。关闭暂停随机遇敌后才会遇见。\n要改性格、个体值、招式、背包道具或神奇糖果，另载入 .sav 副本，核对差异后导出。工具支持 Apple Silicon Mac 与 Windows，发行包未做商业签名。","tags":"修改器 生成 遇宠 大师球 经验糖果 神奇糖果 无限道具 传送 改精灵 野生指定","url":"https://github.com/g0dw5/gen3-save-editor/blob/main/README.zh-CN.md","links":[["金手指说明","https://github.com/g0dw5/gen3-save-editor/blob/main/docs/cheats.md"]]},{"title":"桐树林祠堂没反应，怎么遇到刺刺耳皮丘？","area":"桐树林","category":"流程","answer":"在若叶镇接下寻找玩伴的委托后，先去吉野市找黄马尾的小黄。夜晚去 29 号道路草丛抓咕咕（25%），带回去给她看。听完线索，把皮丘放进队伍，调查桐树林祠堂并选择放出皮丘，便能收下 Lv.5 刺刺耳皮丘。","tags":"皮丘的旅途 咕咕 小黄 祠堂 没反应","url":"https://sum-light.github.io/azoth-wiki/sidequests/001/","p":6},{"title":"怎么完成「进化之谜」拿月之石？","area":"若叶镇","category":"养成","answer":"去进化研究员的家找女孩，接过她的 Lv.5 皮皮。目标是让她看到皮宝宝，可以在 34 号道路培育屋让皮皮和百变怪产蛋，再把孵出的皮宝宝带回去展示。完成后获得月之石和 4,000 元。","tags":"皮可西 皮宝宝 皮皮 孵蛋 进化石 培育屋","url":"https://sum-light.github.io/azoth-wiki/sidequests/013/","p":7},{"title":"为什么带了小火焰猴还交不了任务？","area":"29 号道路","category":"收集","answer":"「红色火球之谜」会检查捕获地点。按委托提示，周四夜间在 29 号道路开启明雷并播放「神奥之声」，小火焰猴占该广播遭遇池的 20%。带在这里抓的那只给男子看，交任务不受星期和时段限制，奖励金珠 2 个。","tags":"火球 红色火球之谜 神奥 广播 收音机 星期四 烈焰猴 金珠 29号道路","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_79/","p":14},{"title":"神奇糖果、特性胶囊和王冠用多少积分？","area":"吉野市","category":"养成","answer":"在宝可梦中心（6，4）找协会柜台，选择「兑换道具」。PP 提升剂 12 点、神奇糖果 18 点、银色王冠 24 点、特性胶囊 48 点、金色王冠 64 点，均可重复兑换。这里使用协会积分（BracerPoints），「学习招式」另行解锁。","tags":"协会点数 BP 稀有糖果 奇异甜食 大糖 金冠 银冠 金王冠 银王冠 特性切换 刷级","url":"https://sum-light.github.io/azoth-wiki/locations/map_45_0/"},{"title":"护符金币能在哪里拿？","area":"连接洞","category":"道具","answer":"护送同行者穿过连接洞，到入口主洞道下方（25，54）或（26，54）附近完成告别剧情。金币由同行者在告别时赠送，两处坐标对应不同站位，只能领一枚。","tags":"赚钱 刷钱 双倍金钱 护符金币 互连洞 联结洞","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_86/"},{"title":"拉普拉斯什么时候出现，怎么找到水池？","area":"连接洞","category":"收集","answer":"先在入口主洞道（10，46）找收集者接「洞穴深处的回响」。学会冲浪后等到周五，在地下分岔水道找（29，44）的出口，进入深处水池。抓到拉普拉斯后带回去展示，拿潮湿岩石和 4,000 元。","tags":"乘龙 星期五 周五 互连洞 B2F 冲浪 水池","url":"https://sum-light.github.io/azoth-wiki/sidequests/038/","p":70},{"title":"情书交给谁能同时拿红线和讲究眼镜？","area":"桧皮镇","category":"道具","answer":"先在桧皮镇（17，20）找青年领信，再到满金市伊布姐妹的公寓。第一次就交给室内（7，7）的二姐，能拿红线和讲究眼镜。若先送错人，仍能完成任务拿红线，但会失去眼镜。","tags":"传达情书 送信 满金市 伊布五姐妹 孵蛋 遗传 红线 讲究眼镜","url":"https://sum-light.github.io/azoth-wiki/locations/map_50_32/"},{"title":"百变怪在哪抓，什么时候概率高？","area":"34 号道路","category":"养成","answer":"到满金市住宅区南面的 34 号道路，找培育屋旁的草丛。Lv.10–12 百变怪白天和黄昏的遭遇率均为 4%，夜晚升至 14%。抓到后可就近去（17，25）的培育屋配对。","tags":"孵蛋 生蛋 育成屋 寄养屋 百变怪 捕捉 夜晚 34号道路","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_88/"},{"title":"想每天领树果，要准备多少树果汁？","area":"30 号道路","category":"道具","answer":"去树果大叔家接「口渴的大叔」。在满金地下商业街服饰与餐饮区（21，30）进入树果汁店，每瓶 500 元，买齐 30 瓶共需 15,000 元。一次交齐拿 3 个金珠，之后每天回来可领 1 颗树果。","tags":"树果汁 树果店 金珠 每日 口渴的大叔 满金市 30号道路","url":"https://sum-light.github.io/azoth-wiki/sidequests/016/","p":8},{"title":"36 号道路的树怎么移开，碎岩在哪里领？","area":"36 号道路","category":"流程","answer":"击败满金道馆的小茜拿到徽章后，去满金商业区（38，48）的花店领取杰尼龟喷壶，并接下「奇怪的树」。对拦路的树才怪使用喷壶，解决后找附近男子领 HM06 碎岩。回花店向女孩交任务，还能拿树果培育皿。","tags":"胡说树 树才怪 喷水壶 洒水壶 果树 浇水 满金花店 碎岩术 岩碎 36号道路","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_85/","p":16},{"title":"火斑喵的蛋和强制锻炼器怎么拿？","area":"满金市","category":"收集","answer":"在阿罗拉移居家庭公寓接「家乡的味道」，备齐刺角果、椰木果、瓜西果各 5 个，可去花店或周二地下街找。交给老人做出大马拉萨达后，分给住宅区（40，43）的火斑喵，收下蛋。另带一份到亲密度评定人的家给孙女，领取强制锻炼器。","tags":"炽焰咆哮虎 火猫 甜点 孵蛋 大马拉萨达 强制训练器 练努力值 树果","url":"https://sum-light.github.io/azoth-wiki/sidequests/047/","p":19},{"title":"满金游戏城能换哪些宝可梦？","area":"满金市","category":"收集","answer":"拿到代币盒后，到商业区（39，31）的游戏城，找宝可梦兑换柜台。穿山鼠要 500 枚、六尾 1,000 枚、滑滑小子 2,800 枚、木棉球 5,500 枚、Lv.26 宝贝龙 9,999 枚。可重复兑换，队伍或寄存箱要留空位。","tags":"宝贝龙 暴飞龙 暴蝾螈 血翼飞龙 六尾 木棉球 代币 游戏币 兑换","url":"https://sum-light.github.io/azoth-wiki/locations/map_50_20/"},{"title":"正辉送的伊布为什么进化成了仙子伊布？","area":"满金市","category":"养成","answer":"正辉回家后，在住宅区（10，34）进屋，留出队伍空位并答应照顾伊布，可得 Lv.20 伊布。亲密度达到 220 且会妖精招式时，升级会优先进化为仙子伊布。想要太阳伊布或月亮伊布，先忘掉妖精招式，再分别于白天（04:00–20:00）或夜晚升级。水、火、雷、叶、冰五种形态可直接用对应进化石。","tags":"亲密度 月精灵 太阳精灵 月亮伊布 火伊布 叶伊布 冰伊布 水伊布 雷伊布 仙子精灵 正辉 进化","url":"https://sum-light.github.io/azoth-wiki/pokemon/0133_%E4%BC%8A%E5%B8%83/","p":76},{"title":"同步器怎么拿？两只皮皮该选哪只？","area":"满金市","category":"流程","answer":"在正辉家找妹妹接任务，往 43 号道路（35，47）问小诚，再回去报告，跟妹妹去花店和游戏城，最后回正辉家。选一直指着电脑的皮皮，再操作电脑分离。首次选对可拿 25 点协会积分和 10,000 元，选错也能拿同步器。","tags":"消失的正辉 同步器 皮皮 牛奶 电脑 小诚 妹妹 43号道路","url":"https://sum-light.github.io/azoth-wiki/sidequests/064/","p":79},{"title":"阿露福遗迹抓齐 26 种未知图腾后怎么办？","area":"阿露福遗迹","category":"流程","answer":"在遗迹听过神秘电波后，解开 3 间石室的拼图，收齐 26 种字母形态，回研究所向研究员汇报。按石室墙上图案的提示进入秘密房间，再汇报一次。最后找齐「！」和「？」两种符号形态，回去交任务。","tags":"阿尔夫 遗迹 未知图腾 未知图腾笔记 谜题 石板 拼图 收音机 化石 秘密琥珀","url":"https://sum-light.github.io/azoth-wiki/sidequests/034/","p":31},{"title":"探宝器和回家的钥匙在哪里？","area":"缘朱市","category":"道具","answer":"加入协会后，在市内（27，26）接「遗失的钥匙」，接取时就能拿到探宝器。到（63，26）调查隐藏道具，拿到钥匙后交还给委托人，领取 TM56 和经验糖果 S。","tags":"探测器 寻宝器 探宝仪 钥匙 遗失的钥匙 隐藏物品 圆朱市","url":"https://sum-light.github.io/azoth-wiki/locations/map_3_70/","p":41},{"title":"幸运蛋怎么拿？三份外卖分别送到哪里？","area":"浅葱市","category":"养成","answer":"找浅葱市食堂老板接单，每送完一单都要回店再领下一单。第一单去浅葱港口候船室（12，3），第二单去武术修行者的家（8，4），第三单去 40 号水路海滩（29，18）。最后回店领取幸运蛋和 3,000 元。","tags":"练级 刷经验 外卖订单 配送 送餐 港口 武术 40号水路","url":"https://sum-light.github.io/azoth-wiki/sidequests/078/","p":44},{"title":"利欧路的蛋和路卡利欧的 Mega 怎么解锁？","area":"寂静之丘","category":"养成","answer":"在寂静之丘与亚玄同行，完成山顶试炼及合影，队伍留空位，在告别时收下利欧路的蛋。孵出后把亲密度提升到 220，白天（04:00–20:00）升级进化。带进化后的路卡利欧回到山顶修炼区找亚玄，完成对战解锁超级进化波动。","tags":"利欧路 路卡利欧 鲁卡里奥 亚玄的修炼 波导的勇者 超进化 亲密度 白天 孵蛋","url":"https://sum-light.github.io/azoth-wiki/sidequests/092/","p":59}],"codes":[{"key":"catch","title":"野生宝可梦必捕","kind":"捕捉","tags":"必抓 必中 100% 捕获率 抓宠 必捉 捉宠","note":"只对允许捕获的野生目标生效，仍消耗所选的球。","format":"GameShark V1/V2","code":"5204BE71 4866A15C"},{"key":"shiny","title":"普通野生必闪","kind":"捕捉","tags":"异色 闪光 闪光精灵 刷闪 shiny","note":"只影响新遇到的普通野生宝可梦。务必完整粘贴 129 行，若模拟器截断内容，请勿开启。","format":"GameShark V1/V2","code":"8AFC0725 5FBEFF7B\nB1C4A352 C0560B55\n7333D57C 9950D170\n99C56D4D 72589ACE\n5E7CF631 49BD8EE7\nEE1A45F0 1D26D8A6\nEDF5B7EB FDD37632\n12027D00 EDFBB79A\nB8C0F3DA C465E554\n431FE08F 56B49E3A\nF6E68225 5B5DB5BD\n7B7DD610 B2F7BC47\n0E20B789 6DBD0682\nD0197728 D0476AB3\nA999822F BFBFF5B7\n0D8F5E16 6F793DC6\n04EF5C8B FBEBA1BE\nC44A566E BA14C4A3\n6252BF6B 08949DAC\n292F3688 A4C1FAFE\n56ED9447 DFD86955\nBB7518AE 5A61F085\n26B982D8 B0B5722C\nE489D400 E87DEF6B\nBEF4861C 20D7098B\nC38FACE9 C97E78EE\n164EDCE9 AF46BAFE\n6BD7DA8F A90F8D67\n4C104422 6E0F9724\nE3943CE5 19627A77\nDC787BD8 DD9A038E\n63DA04DD 9D10EB7B\n1C1EC12C 6AAACC77\nD8F68156 464997D1\n21C284A3 AC741A37\n6FE9EF37 6F96D16B\n03AF15DA 3AF90078\nB54DD784 49CF0FA3\nFC8CC39E 85792FCF\n4E18C672 934B0DDA\nA9E28C21 1EE85CFA\n3D22955A 8EFE66B3\n72B3AE53 0D0072D0\n591475A6 41F17612\n1F209EEA 3ABB3228\nF8FFDF5B 8F40DFBB\n2A2F6772 B71DFFEC\nA8F43149 160FCBF4\n9089F7BF 06C38E77\n394F6F75 4123047C\nF3636DD6 2231254A\n08393650 EA0F4A74\n33C05243 203897BC\nEC76C66E 97C1CA5D\nC2957053 720A4128\nF6032C5E 97EA71EC\nC86387F4 1C981B10\nD426520E 0E898F14\n9AEF43C1 712A2B49\nB2FD3E2E AB89DDBB\n257AB9D0 D81AF26D\n85E9EF38 C7DF0365\n847C7EFB 4DE670A2\n8EDA33E8 802EE2FB\nF72521A1 F50DD906\n16E0DE4C B2552F8C\nAF6D282F E3057515\n3EB68AFF 10344E5C\n1E8047FE 8AF37511\n7E0DC3BE 047E25F3\n1F74278E 5C5FEB9D\n4C15D048 51F83956\n49CB8444 92F205F4\nAA1FFFEE CC8807CE\nDA5B89AD CF5B638A\n8BF3A599 D96C20DE\n56D5EC4D 8882C313\nDB9E1C75 C951625B\n44081C96 7798A844\n90AECEA2 D7909D29\n1EF0757F CE1F59CC\n2F1F1A84 A9984CEA\n789DB2F8 4A00F830\n58905887 A99D1B9F\n2F35BB1A 579748A8\nF60E3CB9 E66A7096\n4D64910C 627D09B4\nAE59ECA6 AD8234BD\nF8DAE9BE 1D8FD80C\nDC4AE466 66B79730\n508913CE 67165C34\nE522A259 F1D69B8E\n4D09BFFF DC917FF8\n4F46FB0D CD43F82C\nFBDAA0C4 F2FC6242\n71285810 1AACC5F4\n18C1AB69 8C9233B5\nBC86B76F 818DA44A\nD3C72D98 3D0B0266\n1D29A744 9FA406C0\nF1E0D92E 638340DE\n762BCB53 88DAFA51\n9C55F5C3 F8944D81\n3AA790AD 0081FE94\n2185FB3C 7E60E531\nB233AEB7 C624B8F9\nD1A7AF0C A1E53081\n0C8274C0 4975324A\n786FAB66 AAA90B20\n41AA9547 DABA61EA\n7AD0BE56 CBC0CC97\n67030317 BE622AB8\n66F4C3AA 2A23FE11\n472915C3 5B1D2745\n6C08AA74 7E6B371E\n0C376BAE 26029CF9\n7F77A8DF 95A83C3D\n4AC74289 057F5D45\n25246880 F8D63557\nBD17A040 C165A221\n61B2BE3E 0A45D920\n2BFC12AF 40D220AC\n76983884 678F9CC6\n25CE9C63 2ADD7CB6\n157A2B26 2538CD38\n721DCDDA 6CF39C74\nC073D7C6 33C29A56\nD380E870 5C3010DF\n97B713E6 EEFA17D4"},{"key":"pause","title":"暂停随机遇敌","kind":"便利","tags":"不遇怪 免遇敌 走路 骑车 冲浪 无遇敌","note":"行走、骑车和冲浪时暂停随机遇敌。仍可触发钓鱼、碎岩、甜甜香气和剧情战。","format":"GameShark V1/V2","code":"BB50617A 183A08BA"},{"key":"pc","title":"随身电脑","kind":"便利","tags":"仓库 盒子 pc 存取 远程电脑","note":"在能自由行走的地图按 SELECT，临时占用登记道具的快捷键。正常退出电脑后再关码。","format":"GameShark V1/V2","code":"81C7D09C 924EBD21\n649553ED B170C19B\nBCF6CC28 3AF503F0\nDC2E1F2A DBFEB247\nEF59A005 7F9AFC99\nD7AFDE3E AD7C8988\nB7336FE6 EADC3ECA"},{"key":"hatch","title":"快速孵蛋","kind":"培育","tags":"孵化 生蛋 孵蛋 育成屋","note":"将蛋放进队伍后继续走路，加快孵化进度。盒子里的蛋不受影响。","format":"GameShark V1/V2","code":"196E6BF6 8FF1CF0E"},{"key":"egg","title":"相容组合必定产蛋","kind":"培育","tags":"生蛋 孵蛋 产蛋 亲代 孵化 培育屋","note":"在正常检查点生效。先取走已有的蛋，配对不相容时仍不会产蛋。","format":"GameShark V1/V2","code":"A6D80178 3791CE14"},{"key":"protect","title":"己方持续守住","kind":"战斗","tags":"保护 防御 无敌 免伤","note":"拦下原本可被守住的招式。天气伤害、混乱自伤及穿透守住的招式仍生效，联机及伙伴战不要用。","format":"CodeBreaker","code":"A3004F84 0000\n22023E8C 0001\nA3004F84 0000\n22023EAC 0001"},{"key":"bp","title":"BP 100 点","kind":"资源","tags":"BP 点数 积分","note":"玩家分享的原码为 0203B5DE:0064，下方已转为 CodeBreaker 格式。只选一种格式。","format":"CodeBreaker","code":"8203B5DE 0064"},{"key":"coin","title":"游戏币 30,000","kind":"资源","tags":"代币 游戏城 硬币 金币 赌场","note":"游戏币和商店现金分开。玩家分享的原码为 0203B814:7530，下方已转为 CodeBreaker 格式。","format":"CodeBreaker","code":"8203B814 7530"},{"key":"sale","title":"卖出物品时修改金额","kind":"资源","tags":"金钱 无限钱 刷钱 999万 金币 现金","note":"视频标注为 999 万。用廉价物品试卖，异常就立即停用，并还原备份。","format":"CodeBreaker","code":"830050A8 FFFF"}],"videos":[{"p":1,"title":"选初始搭档，迎战小银","kind":"主线","time":"14:52","tags":"开局 若叶镇 御三家 皮丘 劲敌"},{"p":2,"title":"飞行馆与喇叭芽塔路线","kind":"主线","time":"08:20","tags":"桔梗市 生日礼物 飞行道馆 喇叭芽之塔 阿速"},{"p":3,"title":"波克比与大牙狸委托","kind":"支线","time":"01:31","tags":"少女的烦恼 不变之石 若叶镇"},{"p":4,"title":"穿过连接洞，寻找菊草叶和钓竿","kind":"主线","time":"05:35","tags":"御三家 菊叶草 鱼竿"},{"p":5,"title":"虫系馆与呆呆兽传说","kind":"主线","time":"07:54","tags":"桧皮镇 阿笔 虫系道馆 水滴石板"},{"p":6,"title":"桐树林路线与三只精灵的委托","kind":"主线","time":"05:06","tags":"皮丘 小猫怪 绿毛虫 支线"},{"p":7,"title":"收音机、妖精馆与皮皮进化","kind":"主线","time":"06:56","tags":"满金市 妖精道馆 进化之谜 小茜"},{"p":8,"title":"帮大叔解渴，领取每日树果","kind":"支线","time":"01:21","tags":"口渴的大叔 树果汁"},{"p":9,"title":"通信进化与鬼斯任务","kind":"养成","time":"02:54","tags":"通信电缆 通讯电缆 耿鬼 鬼斯通 精灵爷爷 红色碎片"},{"p":10,"title":"训练家学校谜团与大嘴娃","kind":"支线","time":"05:00","tags":"七大不可思议 训练家第一步 帅与可爱"},{"p":11,"title":"塔中修行与毛头小鹰","kind":"收集","time":"01:05","tags":"修行的难题 喇叭芽之塔"},{"p":12,"title":"寻找姆克儿，参加阿始的节目","kind":"支线","time":"01:24","tags":"桔梗市 阿始的新节目"},{"p":13,"title":"桧皮镇到桐树林的委托","kind":"支线","time":"04:18","tags":"桧皮镇 桐树林"},{"p":14,"title":"调查道路上的红色火球","kind":"支线","time":"00:45","tags":"29号道路 红色火球之谜 小火焰猴"},{"p":15,"title":"寻找失约的朋友与一般系特训","kind":"支线","time":"01:53","tags":"满金市 如期未至的朋友 一般属性大师"},{"p":16,"title":"碎岩与拦路树的处理方法","kind":"支线","time":"02:22","tags":"碎岩术 奇怪的树 奇异的树 36号道路 哈欠"},{"p":17,"title":"调整特性、性格与遗传招式","kind":"养成","time":"02:47","tags":"蛋招式 改性格 改特性 遗传技能 孩子一生平安 时拉比"},{"p":18,"title":"自行车与阿球的朝圣行程","kind":"收集","time":"02:14","tags":"单车 头号球迷 钢铁先生"},{"p":19,"title":"火斑喵与强制锻炼器","kind":"养成","time":"01:33","tags":"家乡的味道 故乡的味道 大马拉萨达"},{"p":20,"title":"满金地下街的玩偶和代币盒","kind":"收集","time":"05:55","tags":"遗失的玩偶 大师球 金色王冠 闪耀的一等星 游戏币"},{"p":21,"title":"参加满金市的装扮大会","kind":"支线","time":"03:31","tags":"Cosplay Cos大会 岩铁 8bit"},{"p":22,"title":"刷游戏币与聂梓签名","kind":"收集","time":"03:28","tags":"无限金币 代币 满金市 游戏城"},{"p":23,"title":"平息黑暗洞穴的暴动","kind":"支线","time":"01:39","tags":"狂暴宝可梦 黑暗穴"},{"p":24,"title":"调查公寓绿光与寻找失踪的父亲","kind":"支线","time":"01:48","tags":"满金市 桐树林 玛琳"},{"p":25,"title":"找回过动猿，收集黄色头巾","kind":"收集","time":"05:38","tags":"失散的过动猿 怯场的男友 华丽大赛"},{"p":26,"title":"为美发师寻找时髦精灵","kind":"支线","time":"00:58","tags":"时髦的宝可梦 美发兄弟"},{"p":27,"title":"满金大楼的挖矿与分布工具","kind":"收集","time":"04:32","tags":"满金综合大楼 百货大楼 挖矿套装 挖掘 道路分布器"},{"p":28,"title":"自然公园与极巨喇叭芽","kind":"主线","time":"05:28","tags":"碧绿石板 极巨化"},{"p":29,"title":"夏日祭与走失的小锯鳄","kind":"主线","time":"17:34","tags":"迷路的小锯鳄 小巨鳄 迷途"},{"p":30,"title":"怪力术与冰系馆路线","kind":"主线","time":"06:16","tags":"冰系道馆 卡吉镇 柳伯"},{"p":31,"title":"遗迹收集与化石研究","kind":"收集","time":"07:25","tags":"阿露福遗迹 研究所"},{"p":32,"title":"卡吉镇解谜与地下偶像的委托","kind":"主线","time":"13:27","tags":"闪耀的电波 闪耀的暗影 爱"},{"p":33,"title":"阿始的后续节目与金色王冠","kind":"养成","time":"04:38","tags":"极限特训 极限秀 最后的大哥秀 金冠"},{"p":34,"title":"解锁超级进化与潮旋","kind":"主线","time":"03:31","tags":"Mega 进化 钥石 漩涡 寻找百合"},{"p":35,"title":"追查超级进化失控事件（一）","kind":"支线","time":"03:58","tags":"失控超级进化 1 Mega"},{"p":36,"title":"大食花的超级进化路线","kind":"养成","time":"01:36","tags":"痛苦的大食花 Mega 桔梗市"},{"p":37,"title":"灯塔救援与攀岩路线","kind":"主线","time":"19:15","tags":"浅葱市 雷电石板 攀岩术"},{"p":38,"title":"钢系馆挑战超级大钢蛇","kind":"主线","time":"03:07","tags":"钢系道馆 Mega"},{"p":39,"title":"格斗馆挑战与飞翔解锁","kind":"主线","time":"02:03","tags":"格斗道馆 Mega 姆克鹰 飞空术"},{"p":40,"title":"送信与追查假货商人","kind":"支线","time":"01:38","tags":"传递信件 奸商 缘朱市 35号道路 31号道路"},{"p":41,"title":"找到舞伴，用探宝器找钥匙","kind":"收集","time":"01:35","tags":"花舞鸟 遗失的钥匙 舞者 缘朱市"},{"p":42,"title":"图书逾期与烧焦塔的气球","kind":"支线","time":"01:17","tags":"缘朱市 周三 气球宝可梦"},{"p":43,"title":"赴约与照料牧场大奶罐","kind":"支线","time":"02:30","tags":"遥远的约定 哞哞牧场 没精神"},{"p":44,"title":"海边外卖与粉红头巾","kind":"收集","time":"02:58","tags":"彼岸的宝可梦 浅葱市 粉色头巾"},{"p":45,"title":"电气鼠聚会与电视里的洛托姆","kind":"收集","time":"03:34","tags":"深夜电视异闻录 电气鼠派对 洋馆"},{"p":46,"title":"探访洋馆，寻找幽灵石板","kind":"收集","time":"02:05","tags":"森之洋馆"},{"p":47,"title":"白裙女孩与沙奈朵","kind":"收集","time":"00:41","tags":"浅葱市 灯塔 周二 白色长裙"},{"p":48,"title":"好钓竿与宝石海星的超级进化","kind":"养成","time":"01:46","tags":"鱼竿 Mega 海星连接宇宙"},{"p":49,"title":"海上传说与蓝色头巾","kind":"收集","time":"04:55","tags":"海之传说 神兽 黑色千针鱼 41号水路"},{"p":50,"title":"追查超级进化失控事件（二）","kind":"支线","time":"05:31","tags":"失控超级进化 2 Mega"},{"p":51,"title":"凑齐五色头巾，找红绿两色","kind":"收集","time":"01:59","tags":"五彩斑斓的头巾 红色头巾 绿色头巾 梅丽莎"},{"p":52,"title":"追寻服装店梦中的银色精灵","kind":"支线","time":"02:35","tags":"如梦似幻般的银"},{"p":53,"title":"追查超级进化失控事件（三）","kind":"支线","time":"03:22","tags":"失控超级进化 3 Mega"},{"p":54,"title":"帕底亚商人与忍者捉迷藏","kind":"支线","time":"02:00","tags":"卡吉镇 帕迪亚 礼物梦 忍法"},{"p":55,"title":"异界气息与忍者的错位修行","kind":"支线","time":"01:57","tags":"擂钵山 周日 非现世的气息 错位的忍道"},{"p":56,"title":"龙系馆挑战与龙穴解谜","kind":"主线","time":"12:57","tags":"龙系道馆 龙之石板 龙穴危机"},{"p":57,"title":"愤怒之湖和卡吉镇基地","kind":"主线","time":"08:48","tags":"闪光暴鲤龙 红色暴鲤龙 火箭队"},{"p":58,"title":"寂静之丘的失控事件（四）","kind":"支线","time":"06:25","tags":"失控超级进化 4 Mega"},{"p":59,"title":"亚玄的试炼与波导之力","kind":"养成","time":"05:25","tags":"波导的勇者 利欧路 路卡利欧 孵蛋"},{"p":60,"title":"火箭队事件与三圣兽的考验","kind":"主线","time":"28:14","tags":"洛奇亚 黑化 三神兽"},{"p":61,"title":"凤王拼图与幽灵馆路线","kind":"主线","time":"11:15","tags":"凤王解谜 幽灵道馆 散华"},{"p":62,"title":"跨越一百五十年的故事结局","kind":"主线","time":"12:37","tags":"致150年后的你 最终章"},{"p":63,"title":"夺回精灵与调配能量餐","kind":"支线","time":"00:50","tags":"湛蓝市 被抢走的宝可梦 药店 完美的能量餐"},{"p":64,"title":"追查太阳珊瑚不安的原因","kind":"支线","time":"01:59","tags":"湛蓝市 极巨好坏星"},{"p":65,"title":"解除封印与化解宝石误会","kind":"支线","time":"02:33","tags":"楔石 黑暗洞穴 勾魂眼 小碎钻"},{"p":66,"title":"遗忘爷爷与招式回忆","kind":"养成","time":"01:03","tags":"被遗忘的遗忘 回忆技能 遗忘招式"},{"p":67,"title":"集齐五色玻璃哨与属性宝石","kind":"收集","time":"02:44","tags":"无限属性宝石 玻璃笛"},{"p":68,"title":"追踪三只精灵的山顶之旅","kind":"支线","time":"04:44","tags":"水与火的修罗场 山顶的秘密 来自未来的回响 木木枭 水水獭 火球鼠"},{"p":69,"title":"龙穴里捣乱的圆陆鲨","kind":"收集","time":"00:59","tags":"周六 是谁在捣乱 烈咬陆鲨"},{"p":70,"title":"连接洞深处寻找拉普拉斯","kind":"收集","time":"01:34","tags":"周五 乘龙 洞穴深处的回响"},{"p":71,"title":"阿速与大比鸟的超级进化","kind":"养成","time":"03:34","tags":"向往天空的理由 Mega 比雕"},{"p":72,"title":"柳伯与雪妖女的超级进化","kind":"养成","time":"04:41","tags":"无法冻结的时间 Mega 冰天地"},{"p":73,"title":"桐树林与巨钳螳螂的超级进化","kind":"养成","time":"02:23","tags":"阿笔 钢铁与黑曜 黑曜与钢铁 Mega"},{"p":74,"title":"小茜与皮可西的超级进化","kind":"养成","time":"02:37","tags":"霓虹灯外的月光 Mega"},{"p":75,"title":"追查希鲁夫遗产与多边兽进化","kind":"支线","time":"06:01","tags":"连接未来的牵绊 精灵爷爷 黑暗穴"},{"p":76,"title":"呆壳兽的超级进化与伊布","kind":"养成","time":"02:01","tags":"异样的呆呆兽 呆呆兽之井 Mega"},{"p":77,"title":"追踪被海浪卷走的乌波","kind":"支线","time":"01:37","tags":"漆黑的魅影 吉野市 51号水路"},{"p":78,"title":"胡桃的摄影委托与闪光催眠貘","kind":"收集","time":"03:10","tags":"风景特辑 拍照"},{"p":79,"title":"寻找正辉，解锁同步器","kind":"收集","time":"03:54","tags":"消失的正辉"},{"p":80,"title":"一周目联盟决战与初始伙伴","kind":"主线","time":"25:16","tags":"联盟冠军 御三家 通关"},{"p":81,"title":"通关后的对战开拓区","kind":"主线","time":"01:53","tags":"完结 对战塔"}]};
+'use strict';
+const $=id=>document.getElementById(id);
+const paths={
+ star:'M12 2 15 8.5 22 9.3 17 14.3 18.3 21.5 12 18 5.7 21.5 7 14.3 2 9.3 9 8.5Z',
+ search:'M20.5 20.5 16.3 16.3M18.5 10.8A7.7 7.7 0 1 1 3.1 10.8A7.7 7.7 0 1 1 18.5 10.8Z',
+ close:'M6 6 18 18M18 6 6 18',
+ book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21',
+ bolt:'M13 2 3 14H11L10 22 21 9H13Z',
+ play:'M3 4.5H21V19.5H3ZM10 8.5 15.5 12 10 15.5Z',
+ box:'M3 7H21V20H3ZM8 7V4H16V7M3 12H21M10 12V14H14V12',
+ down:'M6 9 12 15 18 9',right:'M9 6 15 12 9 18',
+ flag:'M5 22V3M5 4Q9 2 13 4T21 4V14Q17 16 13 14T5 14',
+ check:'M20 5 12 2 4 5V12Q4 18 12 22Q20 18 20 12ZM8.5 12 11 14.5 16 9.5',
+ external:'M5 19 19 5M6 5H19V18',copy:'M9 8H21V21H9ZM15 5V3H3V15H6',
+ seen:'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12ZM7.5 12 11 15.5 17 9'
+};
+const svg=name=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[name]+'"/></svg>';
+const icon=name=>'<i>'+svg(name)+'</i>';
+document.querySelectorAll('[data-ico]').forEach(el=>el.innerHTML=svg(el.dataset.ico));
+const wiki='https://sum-light.github.io/azoth-wiki/',video='https://www.bilibili.com/video/BV1Bqad6TEm1/',git='https://github.com/g0dw5/gen3-save-editor/';
+const resources=[['野生分布','locations/'],['道具获取','items/'],['精灵图鉴','pokemon/'],['支线任务','sidequests/'],['城都地图','locations/atlas/'],['时间事件','events/'],['配信中心','distribution/'],['水银 HOME','home/']];
+const titles={guides:'攻略问答',cheats:'金手指',videos:'流程视频',tools:'实用工具',saved:'我的收藏'};
+const esc=x=>String(x).replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]));
+const a=(url,t)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url.startsWith('https://')?url:wiki+url)+'">'+esc(t)+icon('external')+'</a>';
+const letters=x=>String(x||'').toLowerCase().normalize('NFKC').replace(/[\s，,。!?？：:、·“”「」~#]/g,'');
+const guides=DATA.guides.map((g,i)=>({...g,id:'g'+i,type:'guides',kind:g.category}));
+const codes=DATA.codes.map(c=>({...c,id:'c'+c.key,type:'cheats'}));
+const vids=DATA.videos.map(v=>({...v,id:'v'+v.p,type:'videos',url:video+'?p='+v.p}));
+const all=[...guides,...codes,...vids], pages={guides,cheats:codes,videos:vids};
+let tab='guides',filter='全部',query='',expanded=new Set(['g0']),mode='',rom='',romClass='',checking=false;
+function read(key){
+ try{const list=JSON.parse(localStorage.getItem('azoth.133.'+key)||'[]');return new Set(Array.isArray(list)?list:[])}catch{return new Set()}
+}
+const stars=read('stars'),seen=read('watched');
+function save(key,list){
+ try{localStorage.setItem('azoth.133.'+key,JSON.stringify([...list]));return true}catch{return false}
+}
+function notify(msg){
+ $('toast').textContent=msg;$('toast').className='show';clearTimeout(notify.timeout);
+ notify.timeout=setTimeout(()=>$('toast').className='',2400)
+}
+const star=r=>'<button class="star '+(stars.has(r.id)?'on':'')+'" data-star="'+r.id+'" aria-pressed="'+stars.has(r.id)+'" aria-label="收藏'+esc(r.title)+'">'+icon('star')+'</button>';
+function card(r){
+ const t=esc(r.title),id=r.id,op=expanded.has(id);
+ if(r.type==='guides'){
+ const src=a(r.url,'查看出处')+(r.links||[]).map(pair=>a(pair[1],pair[0])).join('')+(r.p?a(video+'?p='+r.p,'视频 P'+r.p):'');
+ return '<article class="card qa '+(op?'open':'')+'" id="'+id+'"><button class="question" data-toggle="'+id+'" aria-expanded="'+op+'" aria-controls="a'+id+'"><span class="meta"><b>'+esc(r.category)+'</b>'+esc(r.area)+'</span><strong>'+t+'</strong>'+icon('down')+'</button>'+star(r)+'<div class="answer" id="a'+id+'" '+(op?'':'hidden')+'>'+r.answer.split('\n').map(p=>'<p>'+esc(p)+'</p>').join('')+'<div class="links">'+src+'</div></div></article>'
+ }
+ if(r.type==='cheats'){
+ const n=r.code.split('\n').length,warn=r.kind==='资源',cb=r.format==='CodeBreaker';
+ return '<article class="card codecard" id="'+id+'"><div class="row"><div><span class="meta"><b class="'+(warn?'rare':'')+'">'+(warn?'社区 · 版本未确认':'FC 1.33')+'</b>'+r.format+'</span><strong class="cTitle">'+t+'</strong></div>'+star(r)+'</div><p>'+esc(r.note)+'</p><div class="codeblock"><pre tabindex="0" id="text'+id+'">'+esc(r.code)+'</pre><button data-copy="'+id+'" class="copy" aria-label="复制'+t+'" '+(romClass==='bad'?'disabled':'')+'>'+icon('copy')+'复制'+(n>1?' '+n+' 行':'')+'</button></div><p class="meta">'+(warn?'只在备份副本测试。实际效果未确认。':cb?'整组开启，战斗后关闭。':'整组启用后重启，从游戏内存档继续。用完关码再重启。')+'</p></article>'
+ }
+ const watched=seen.has(id);
+ return '<article class="card video '+(watched?'done':'')+'" id="'+id+'"><a class="openEp" href="'+r.url+'" target="_blank" rel="noopener noreferrer"><span class="vidnum">P'+String(r.p).padStart(2,'0')+'</span><span><span class="vTitle">'+t+'</span><span class="meta">'+r.kind+'　'+r.time+'　B 站 ↗</span></span></a><button class="watched '+(watched?'on':'')+'" aria-pressed="'+watched+'" aria-label="标记第'+r.p+'集已看" data-seen="'+id+'">'+icon('seen')+'</button>'+star(r)+'</article>'
+}
+function side(){
+ $('starTotal').textContent=stars.size;
+ const done=vids.filter(v=>seen.has(v.id)).length, v=vids.find(v=>!seen.has(v.id));
+ $('progress').textContent='已看 '+done+' / '+vids.length+' 集视频';
+ $('fill').style.width=done*100/vids.length+'%';
+ $('next').textContent=v?'下一集 · P'+v.p+' '+v.title:'全部看完，再看一遍 ↗';$('next').dataset.next=v?v.id:'v1';
+}
+$('useful').innerHTML=resources.map(pair=>a(pair[1],pair[0])).join('');
+function renderTools(){
+ return '<section class="box"><h3>你的游戏是主线 FC 1.33 吗？</h3><p>选择解压后的 .gba，系统会在本机比对版本，不上传、不改写文件。无需选择 .sav。主线公告标为 1.3.3，文件大小应为 33,554,432 字节。</p><code id="romhash">5ffb1cbd5c28cda9b987b3b445da68e0</code><input id="file" type="file" hidden><button class="primary" data-pick '+(checking?'disabled':'')+'>选择 .gba 核对</button><p role="status" id="verdict" class="'+romClass+'">'+esc(rom)+'</p><div class="links"><button data-page="cheats">查看金手指</button>'+a(git+'blob/main/CHANGELOG.md','校验依据')+'</div></section>'+
+ '<section class="box"><h3>领取配信与整理盒子</h3><p>先拿到皮丘并备份游戏内存档。在配信页挑选精灵，进入水银 HOME 后移入游戏盒子。保存更新并重新从标题页继续。</p><div class="links">'+a('distribution/','领取配信')+a('home/','打开 HOME')+'<button data-query="圆陆鲨">分步教程</button></div></section>'+
+ '<section class="box"><h3>游戏百科</h3><div class="toolGrid">'+resources.concat([['版本公告','news/'],['地图与对战','locations/content/']]).map(v=>a(v[1],v[0])).join('')+'</div></section>'+
+ '<section class="box"><h3>模拟器与桌面编辑器</h3><p>制作组推荐 iOS 使用 Delta，PC 使用 mGBA。使用 Manic EMU 可先试 mGBA 核心。桌面工具还可以按具体版本生成指定遇敌等代码。</p><div class="links">'+a('https://manicemu.site/zh-cn/guides/import/','游戏导入')+a('https://manicemu.site/zh-cn/guides/cheats/','金手指设置')+a(git+'blob/main/README.zh-CN.md','修改器说明')+'</div></section>'
+}
+function score(r,q){
+ const segs=[r.title,r.tags,r.area,r.kind,r.answer,r.code,r.format,titles[r.type],r.type==='videos'?'P'+r.p+' P'+String(r.p).padStart(2,'0'):''].map(letters);
+ const mix=segs.join('|');
+ if(/^p0*\d+$/.test(q))return r.type==='videos'&&r.p===Number(q.slice(1))?100:0;
+ const terms=q.split(/\s+/).filter(Boolean);
+ let s=0;
+ for(let token of terms){
+   const word=letters(token).replace(/(?:怎么|怎样|如何|在哪里|在哪儿|哪里|在哪|哪儿)(?:才能|可以|能)?(?:获得|获取|拿到|拿|捕捉|抓到|抓|找到|找|用|开启|解锁|领取|领|进化|得到|得|学)?|什么时候(?:出现|能抓|抓)?|几率|请问|为什么|多少|获得|获取|几级|能不能|可以|拿到|有没有|的|吗|呢|呀/g,'')||letters(token);
+   if(!word)return 0;
+   let best=segs.findIndex(seg=>seg.includes(word));
+   if(best===-1&&word.length>=3){const pieces=word.split(/(进化|金手指|代码|捕捉|获取|任务|位置|攻略|视频|时间|领取)/).filter(Boolean);if(pieces.length>1&&pieces.every(x=>mix.includes(x)))best=5}
+   if(best===-1)return 0;
+   s+=best===0?40:best===1?25:10;
+ }
+ return s;
+}
+function warning(){
+ return '<div class="note"><strong>先备份 .sav，每次只试一组。</strong> 7 组按 FC 1.33 的开源规则整理，3 条资源码版本未确认。均未在 Manic EMU 实机验证。<br><button data-page="tools">核对版本</button>　<button data-query="金手指怎么加">使用方法</button>　'+a(git+'blob/main/docs/cheats.md','代码说明')+(romClass==='bad'?'<br>文件不匹配，已暂停快捷复制。请重新核对游戏文件。':'')+'</div>'
+}
+function render(){
+ const search=!!query, saved=tab==='saved';
+ $('clear').hidden=!search;
+ document.querySelectorAll('[data-page]').forEach(btn=>btn.setAttribute('aria-pressed',!search&&btn.dataset.page===tab?'true':'false'));
+ side();
+ let groups={},body='',head=search?'搜索结果':titles[tab],count='';
+ const no='<div class="empty box"><h3>'+(saved?'还没有收藏':'没找到相关内容')+'</h3><p>'+(saved?'点亮条目旁的星标，常用攻略、代码和视频就会出现在这里。':'试试精灵名、道具名或分集号，如「乘龙」「红线」「P17」。')+'</p><button class="soft" data-page="guides">浏览攻略</button></div>';
+ if(search||saved){
+   let hits=search?all.map(r=>[r,score(r,query.toLowerCase())]).filter(x=>x[1]>0).sort((x,y)=>y[1]-x[1]).map(x=>x[0]):all.filter(r=>stars.has(r.id));
+   count=hits.length+' 条';
+   if(search&&mode==='')expanded=new Set(hits.filter(x=>x.type==='guides').slice(0,1).map(x=>x.id));
+   mode='ready';
+   if(hits.length){
+    for(const r of hits)(groups[r.type]??=[]).push(r);
+    body=Object.entries(groups).map(([key,list])=>'<div class="sectionline"><h3>'+titles[key]+' · '+list.length+'</h3><button class="soft" data-page="'+key+'">查看全部 →</button></div>'+(key==='cheats'?warning():'')+list.map(card).join('')).join('');
+   }else body=no;
+   if(saved&&!search)body='<p class="muted">收藏保存在当前浏览器中。</p>'+body;
+ }else if(tab==='tools')body=renderTools();
+ else{
+   const items=pages[tab],opts=tab==='guides'?['全部','开荒','流程','收集','养成','道具']:tab==='cheats'?['全部','捕捉','培育','便利','战斗','资源']:['全部','主线','支线','养成','收集','未看'];
+   let view=items.filter(el=>filter==='全部'||(filter==='未看'?!seen.has(el.id):el.kind===filter));
+   count=view.length+(tab==='videos'?' 集':tab==='cheats'?' 组':' 条');
+   body='<div class="chips">'+opts.map(c=>'<button data-filter="'+c+'" aria-pressed="'+(c===filter)+'" class="'+(c===filter?'active':'')+'">'+c+'</button>').join('')+'</div>';
+   if(tab==='cheats')body+=warning();
+   if(tab==='videos')body+='<div class="note info">靖宇rainy · 81 集攻略。点标题前往 B 站，点圆形对勾标记已看。若跳转到第 1 集，请按 P 后的数字选集。已看 '+vids.filter(v=>seen.has(v.id)).length+' 集。</div>';
+   body+=view.length?view.map(card).join(''):'<div class="box">已看完全部视频。</div>';
+ }
+ $('content').innerHTML='<div class="heading"><h2>'+head+'</h2><span class="count" aria-live="polite">'+count+'</span></div>'+body;
+}
+function moveTop(){
+ const y=$('bar').getBoundingClientRect().top+scrollY;
+ const natural=document.querySelector('.hero').getBoundingClientRect().bottom+scrollY;
+ window.scrollTo(0,Math.min(y,natural));
+}
+function openPage(page,jump=true,writeHistory=true){
+ tab=page;filter='全部';mode='';query='';$('q').value='';expanded=new Set(tab==='guides'?['g0']:[]);
+ if(writeHistory&&location.hash!=='#'+page)try{history.pushState(null,'','#'+page)}catch{}
+ render();if(jump)moveTop();
+}
+function searchNow(term){
+ $('q').value=term;query=term.trim();mode='';filter='全部';expanded=new Set(!query&&tab==='guides'?['g0']:[]);render();
+}
+async function copyCode(id){
+ const node=$('text'+id);const content=node.textContent;
+ try{await navigator.clipboard.writeText(content);notify('已复制 '+content.split('\n').length+' 行代码')}
+ catch{
+   let range=document.createRange();range.selectNodeContents(node);let sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);
+   let ok=false;try{ok=document.execCommand('copy')}catch{}
+   notify(ok?'复制成功':'已选中整组，请长按复制');
+ }
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const d=b.dataset;
+ if(d.page){openPage(d.page,!b.classList.contains('brand'));if(b.classList.contains('brand'))window.scrollTo(0,0);if(d.next)$(d.next)?.scrollIntoView({block:'center'});return}
+ if(d.query){searchNow(d.query);moveTop();return}
+ if(d.filter){filter=d.filter;expanded=new Set();render();moveTop();return}
+ if(d.toggle){const id=d.toggle;const show=!expanded.has(id);if(show)expanded.add(id);else expanded.delete(id);$(id).classList.toggle('open',show);$('a'+id).hidden=!show;b.setAttribute('aria-expanded',show);return}
+ if(d.copy){copyCode(d.copy);return}
+ if(d.star||d.seen){
+   const bookmark=!!d.star, id=d.star||d.seen, set=bookmark?stars:seen,enable=!set.has(id);
+   if(enable)set.add(id);else set.delete(id);
+   const ok=save(bookmark?'stars':'watched',set);
+   if((!bookmark&&tab==='videos'&&!query)||(bookmark&&tab==='saved'&&!query))render();
+   else{b.classList.toggle('on',enable);b.setAttribute('aria-pressed',enable);if(!bookmark)$(id).classList.toggle('done',enable);side()}
+   notify(ok?(bookmark?(enable?'已收藏':'已取消收藏'):(enable?'标记为已看':'已取消观看标记')):'浏览器限制存储，本次打开期间有效');return;
+ }
+ if(b.id==='clear'){searchNow('');$('q').focus();return}
+ if(b.id==='find'){window.scrollTo(0,0);$('q').focus();$('q').select();return}
+ if(b.id==='backtop')window.scrollTo(0,0);
+ if(d.pick!==undefined)$('file').click();
+});
+$('q').addEventListener('input',e=>searchNow(e.target.value));
+document.addEventListener('keydown',e=>{
+ if(e.isComposing)return;
+ if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&document.activeElement!==$('q')){e.preventDefault();$('find').click()}
+ if(e.key==='Escape'&&query)searchNow('');
+ if(e.key==='Enter'&&e.target===$('q')){$('q').blur();moveTop()}
+});
+document.addEventListener('change',async e=>{
+ if(e.target.id!=='file')return;
+ const file=e.target.files[0];if(!file)return;
+ checking=true;romClass='';rom='正在本地核对…';render();
+ try{
+  if(!file.name.toLowerCase().endsWith('.gba')){rom='请解压并选择 .gba 文件。';romClass='bad'}
+  else if(file.size!==33554432){rom='文件大小不匹配，请确认主线版本。';romClass='bad'}
+  else{const real=md5(await file.arrayBuffer());const pass=real==='5ffb1cbd5c28cda9b987b3b445da68e0';rom=pass?'匹配主线 FC 1.33。使用前仍请备份存档。':'与目标版本不匹配。当前 MD5 为 '+real;romClass=pass?'good':'bad'}
+ }catch{rom='无法读取文件，请重新选择或手动核对。';romClass='bad'}
+ checking=false;render()
+});
+window.addEventListener('popstate',()=>{const k=location.hash.slice(1);openPage(Object.hasOwn(titles,k)?k:'guides',false,false)});
+const section=location.hash.slice(1);if(Object.hasOwn(titles,section))tab=section;
+render();
+
+</script>
+</body>
+</html>
