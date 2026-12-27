@@ -59,14 +59,14 @@ function showMine(){
  $('#mine').innerHTML='<div class="over">MY PICKS</div><h2>我的清单</h2>'+warning()+'<p class="intro">勾选感兴趣的地方，再挑最多 3 处「最想去」。未标星的地点也会计入票数。</p>'+
  (ready2send?'<div class="panel"><div class="row"><h3>想去 '+state.picks.length+' 处</h3><b>最想去 '+state.stars.length+' / 3</b></div>'+state.picks.map(k=>{
  const a=card[k],star=state.stars.includes(k);
- return '<div class="minirow">'+img(a.imgs[0])+btn('info',k,'<strong>'+a.title+'</strong><small>'+groups.find(g=>g[0]===a.group)[1]+' · '+a.time+'</small>','desc')+btn('star',k,ic('star')+'最想去','star '+(star?'on':''),'aria-pressed="'+star+'"')+btn('pickremove',k,ic('close'),'remove','aria-label="移除'+a.title+'"')+'</div>'
+ return '<div class="minirow">'+img(a.imgs[0])+btn('info',k,'<strong>'+a.title+'</strong><small>'+groups.find(g=>g[0]===a.group)[1]+' · '+a.time+'</small>'+smallRating(a),'desc')+btn('star',k,ic('star')+'最想去','star '+(star?'on':''),'aria-pressed="'+star+'"')+btn('pickremove',k,ic('close'),'remove','aria-label="移除'+a.title+'"')+'</div>'
  }).join('')+'</div><div class="panel"><h3>交给家人汇总</h3><label class="field">怎么称呼你？<input id="nickname" type="text" maxlength="12" autocomplete="off" value="'+esc(state.name)+'" placeholder="可用昵称，留空将自动生成代号"></label><p class="small">选票含称呼、选择和随机编号，拿到链接的人都能看见。普通图鉴链接不含选票。</p>'+(old?'<p class="notice">'+(isDirty()?'改过选择，请生成新版并重新发给汇总人。':'本机已记下这份选票，分享后请让汇总人打开并确认。')+'</p>':'')+'<div class="actions">'+btn('send','',ic('share')+(old&&!isDirty()?'再发一次选票':'生成选票链接'),'primary')+btn('go','atlas','继续挑选','outline')+'</div></div>':empty('还没有选择景点','看照片时点「想去」，这里会收好你的选择。'))+
  (old?'<div class="actions">'+btn('go','summary','查看本机汇总','minor')+btn('another','','同一部手机替家人填','outline')+'</div>':'')+
  '<p class="hint">选择只存在当前浏览器。换手机或清除缓存前，请保留已分享的选票链接。</p>';
  const f=$('#nickname');if(f)f.oninput=()=>{state.name=f.value;persist()}
 }
 function ranking(rows){
- return rows.map(r=>{const a=card[r.key];return '<div class="minirow">'+img(a.imgs[0])+'<div class="rank"><div class="row">'+btn('info',a.id,'<strong>'+a.title+'</strong>')+'<b>'+r.names.length+' / '+state.votes.length+' 人</b></div><div class="bar"><i style="width:'+(r.names.length/state.votes.length*100)+'%"></i></div><small>'+r.names.map(esc).join('、')+(r.stars.length?'　★ 最想去 '+r.stars.map(esc).join('、'):'')+'</small></div></div>'}).join('')
+ return rows.map(r=>{const a=card[r.key];return '<div class="minirow">'+img(a.imgs[0])+'<div class="rank"><div class="row">'+btn('info',a.id,'<strong>'+a.title+'</strong>')+'<b>'+r.names.length+' / '+state.votes.length+' 人</b></div><div class="bar"><i style="width:'+(r.names.length/state.votes.length*100)+'%"></i></div>'+smallRating(a)+'<small>'+r.names.map(esc).join('、')+(r.stars.length?'　★ 最想去 '+r.stars.map(esc).join('、'):'')+'</small></div></div>'}).join('')
 }
 const filteredRanks=(next)=>Ballot.ranks(state.votes).filter(r=>(card[r.key].group==='au')===next);
 function showSummary(){
@@ -77,7 +77,7 @@ function showSummary(){
  '<div class="votegrid"><div class="panel"><strong>'+vs.length+' 份</strong>已汇入选票</div><div class="panel"><strong>'+(vs.length>1?cons.length+' 处':'待汇入')+'</strong>本次所有人都想去</div></div>'+
  '<div class="panel"><h3>收家人的选票</h3><textarea id="incoming" rows="3" aria-label="粘贴选票" placeholder="可直接粘贴包含多条选票链接的聊天记录"></textarea><div class="actions">'+btn('import','','核对并汇入','primary')+btn('share','','发空白图鉴','outline')+'</div><p class="small" style="margin-top:10px">同一编号只保留最新版本。建议固定在同一部手机、同一个浏览器汇总。</p></div>'+
  (vs.length?'<div class="panel"><div class="row"><h3>已收到</h3>'+btn('results','','复制汇总','minor')+'</div><div class="people">'+vs.map(b=>btn('person',b.id,esc(b.name)+' · '+b.picks.length+' 处')).join('')+'</div><p class="small" style="margin-top:10px">点称呼查看明细或移除误收的选票。</p></div>'+
- '<div class="panel"><h3>本次自驾 · '+cur.length+' 处</h3><p class="small">按想去人数排序，同票优先看标星人数。★ 表示最想去。</p>'+(cur.length?ranking(cur):'<p>目前只收到了另程收藏。</p>')+'</div>'+
+ '<div class="panel"><h3>本次自驾 · '+cur.length+' 处</h3><p class="small">按想去人数排序，同票优先看标星人数。★ 表示最想去。游客口碑不影响票数和排序。</p>'+(cur.length?ranking(cur):'<p>目前只收到了另程收藏。</p>')+'</div>'+
  '<div class="panel"><h3>沿途分布</h3><p class="small">按墨尔本、沿海各段、悉尼及其他支线排列。人数按该段选过任意景点的成员去重。</p>'+[['墨尔本','arc ngv garden zoo rail heales stk'],['菲利普岛与威尔逊岬','phillip wilsons'],['吉普斯兰湖区至马拉库塔','metung raymond lakes malla'],['伊登至纳鲁马','eden narooma'],['佩布利海滩至杰维斯湾','batemans jervis'],['凯阿马至海崖大桥','kiama bridge'],['悉尼及蓝山','harbour opera manly bondi fish blue'],['内陆备选','beechworth albury canberra'],['西向大洋路','lorne apollo apostles']].map(([t,ks])=>{let ids=ks.split(' '),incl=vs.filter(b=>b.picks.some(k=>ids.includes(k)));if(!incl.length)return '';return '<div class="line"><div><b>'+t+' · '+incl.length+' 人</b><p class="small">'+ids.filter(k=>cur.some(r=>r.key===k)).map(k=>card[k].short).join('、')+'</p></div></div>'}).join('')+'</div>'+
  (later.length?'<div class="panel"><h3>另程收藏 · '+later.length+' 处</h3>'+ranking(later)+'</div>':'')+
  '<div class="actions">'+btn('results','','复制规划用汇总','primary')+btn('backup','','备份选票','outline')+'</div>':empty('等大家选好，再一起看','每个成员从「我的清单」生成选票链接，再发给负责汇总的人。'));

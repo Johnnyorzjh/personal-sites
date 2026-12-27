@@ -1,0 +1,708 @@
+{
+  "checked": "2026-12-27",
+  "items": {
+    "arc": {
+      "scope": "布洛克拱廊",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.5,
+          "n": 3478,
+          "url": "https://wanderlog.com/place/details/2001/the-block-arcade",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 5125,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g255100-d531649-Reviews-The_Block_Arcade-Melbourne_Victoria.html"
+        }
+      ]
+    },
+    "ngv": {
+      "scope": "维州国立美术馆",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 26607,
+          "url": "https://wanderlog.com/place/details/1995/national-gallery-of-victoria",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.6,
+          "n": 5685,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g255100-d256558-Reviews-National_Gallery_of_Victoria-Melbourne_Victoria.html"
+        }
+      ]
+    },
+    "garden": {
+      "scope": "墨尔本皇家植物园",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.8,
+          "n": 20075,
+          "url": "https://wanderlog.com/place/details/1993",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.7,
+          "n": 11177,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g255100-d256846-Reviews-Royal_Botanic_Gardens_Victoria-Melbourne_Victoria.html"
+        }
+      ]
+    },
+    "zoo": {
+      "scope": "墨尔本动物园",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.3,
+          "n": 7490,
+          "url": "https://wanderlog.com/place/details/32206/melbourne-zoo",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.4,
+          "n": 6777,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g255100-d256557-Reviews-Melbourne_Zoo-Melbourne_Victoria.html"
+        }
+      ]
+    },
+    "rail": {
+      "scope": "普芬比利蒸汽火车",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.6,
+          "n": 10250,
+          "url": "https://wanderlog.com/place/details/20452/puffing-billy-railway",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 1891,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g552138-d318720-Reviews-Puffing_Billy_Railway-Belgrave_Yarra_Valley_Victoria.html"
+        }
+      ]
+    },
+    "heales": {
+      "scope": "希尔斯维尔动物保护区",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.6,
+          "n": 11728,
+          "url": "https://wanderlog.com/place/details/32292",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.4,
+          "n": 2167,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g552181-d258136-Reviews-Healesville_Sanctuary-Healesville_Yarra_Valley_Victoria.html"
+        }
+      ]
+    },
+    "stk": {
+      "scope": "圣基尔达栈桥",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.6,
+          "n": 4959,
+          "url": "https://wanderlog.com/place/details/20468",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.4,
+          "n": 639,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g255360-d6632814-Reviews-St_Kilda_Pier-St_Kilda_Port_Phillip_Greater_Melbourne_Victoria.html"
+        }
+      ],
+      "note": "游客评价覆盖整个栈桥，能否看到企鹅还受季节、时段和开放安排影响。"
+    },
+    "phillip": {
+      "scope": "菲利普岛企鹅归巢",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.4,
+          "n": 12670,
+          "url": "https://wanderlog.com/place/details/32176",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.3,
+          "n": 5103,
+          "url": "https://www.tripadvisor.com/Attraction_Review-g6694217-d544747-Reviews-Penguin_Parade-Summerlands_Phillip_Island_Victoria.html"
+        }
+      ]
+    },
+    "wilsons": {
+      "scope": "威尔逊岬响沙滩",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.8,
+          "n": 1121,
+          "url": "https://wanderlog.com/place/details/564931",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.7,
+          "n": 270,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g679085-d2489497-Reviews-Squeaky_Beach-Wilsons_Promontory_National_Park_Gippsland_Victoria.html"
+        }
+      ]
+    },
+    "metung": {
+      "scope": "梅通湖滨栈道",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Airial",
+          "rating": 4.6,
+          "n": 303,
+          "url": "https://airial.travel/attractions/australia/metung/metung-boardwalk--LiRoa3r"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.7,
+          "n": 14,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g552211-d21513705-Reviews-Metung_Boardwalk-Metung_Gippsland_Victoria.html"
+        }
+      ]
+    },
+    "raymond": {
+      "scope": "雷蒙德岛考拉步道",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 647,
+          "url": "https://wanderlog.com/place/details/2144074/koala-trail",
+          "via": "Wanderlog"
+        }
+      ]
+    },
+    "lakes": {
+      "scope": "湖口镇 Cunninghame 人行桥",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 228,
+          "url": "https://wanderlog.com/place/details/182308/cunninghame-arm-foot-bridge",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.6,
+          "n": 36,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g255354-d13331683-Reviews-or10-Cunninghame_Arm_Footbridge-Lakes_Entrance_Gippsland_Victoria.html"
+        }
+      ]
+    },
+    "malla": {
+      "scope": "马拉库塔入海口",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Mindtrip",
+          "rating": 5,
+          "n": 4,
+          "url": "https://mindtrip.ai/attraction/mallacoota-victoria/mallacoota-inlet/at-WI2d1Swe"
+        }
+      ]
+    },
+    "eden": {
+      "scope": "伊登观景台与扶轮公园",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.6,
+          "n": 1956,
+          "url": "https://wanderlog.com/place/details/185582/eden-lookout-and-rotary-park",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.2,
+          "n": 51,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g494969-d13817732-Reviews-Eden_Lookout_and_Rotary_Park-Eden_New_South_Wales.html"
+        }
+      ]
+    },
+    "narooma": {
+      "scope": "澳洲岩与 Bar Rock 观景台",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 1606,
+          "url": "https://wanderlog.com/drive/between/82859/83170/eden-to-mogo-drive",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 114,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g529005-d10121931-Reviews-Bar_Rock_Lookout_and_Australia_Rock-Narooma_Eurobodalla_New_South_Wales.html"
+        }
+      ],
+      "note": "Google 评价澳洲岩，Tripadvisor 将相邻的 Bar Rock 观景台一并列入。"
+    },
+    "batemans": {
+      "scope": "佩布利海滩",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.8,
+          "n": 212,
+          "url": "https://wanderlog.com/place/details/8551612",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.6,
+          "n": 155,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g529023-d544987-Reviews-Pebbly_Beach-Shoalhaven_New_South_Wales.html"
+        }
+      ],
+      "note": "评价对象是海滩，分数与看到野生袋鼠的概率无关。"
+    },
+    "jervis": {
+      "scope": "杰维斯湾海姆斯海滩",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 259,
+          "url": "https://wanderlog.com/place/details/4535423",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.7,
+          "n": 636,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g1761608-d1643530-Reviews-Hyams_Beach-Hyams_Beach_Jervis_Bay_Shoalhaven_New_South_Wales.html"
+        }
+      ]
+    },
+    "kiama": {
+      "scope": "凯阿马喷水洞",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 1654,
+          "url": "https://wanderlog.com/place/details/539012",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.3,
+          "n": 1513,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g528977-d2403088-Reviews-Kiama_Blowhole-Kiama_Kiama_Municipality_New_South_Wales.html"
+        }
+      ]
+    },
+    "bridge": {
+      "scope": "海崖大桥",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.8,
+          "n": 4547,
+          "url": "https://wanderlog.com/place/details/84030/sea-cliff-bridge",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 235,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g5993611-d5990338-Reviews-Sea_Cliff_Bridge-Coalcliff_New_South_Wales.html"
+        }
+      ]
+    },
+    "harbour": {
+      "scope": "环形码头",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Trip.com",
+          "rating": 4.6,
+          "n": 275,
+          "url": "https://us.trip.com/travel-guide/attraction/sydney/circular-quay-13412901"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 4409,
+          "url": "https://www.tripadvisor.com/Attraction_Review-g255060-d592200-Reviews-Circular_Quay-Sydney_New_South_Wales.html"
+        }
+      ],
+      "note": "取沿港散步的起点环形码头。歌剧院内的演出另列。"
+    },
+    "opera": {
+      "scope": "《Great Opera Hits》演出及购票体验",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Tripadvisor",
+          "rating": 4.2,
+          "n": 37,
+          "url": "https://www.tripadvisor.com/AttractionProductReview-g255060-d15187096-Great_Opera_Hits_at_the_Sydney_Opera_House-Sydney_New_South_Wales.html"
+        }
+      ],
+      "note": "只反映这场演出及购票体验，场馆建筑的评价未计入。"
+    },
+    "manly": {
+      "scope": "曼利海滩",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 3741,
+          "url": "https://wanderlog.com/place/details/28523/manly-beach",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 7864,
+          "url": "https://www.tripadvisor.com/Attraction_Review-g255060-d257487-Reviews-Manly_Beach-Sydney_New_South_Wales.html"
+        }
+      ],
+      "note": "只评价曼利海滩，渡轮体验另计。"
+    },
+    "bondi": {
+      "scope": "邦迪海滩",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.6,
+          "n": 5795,
+          "url": "https://wanderlog.com/place/details/20703/bondi-beach",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.3,
+          "n": 6923,
+          "url": "https://www.tripadvisor.com/Attraction_Review-g255060-d257354-Reviews-Bondi_Beach-Sydney_New_South_Wales.html"
+        }
+      ],
+      "note": "只评价邦迪海滩，泳池设施未单独计分。"
+    },
+    "fish": {
+      "scope": "悉尼鱼市",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.2,
+          "n": 30974,
+          "url": "https://wanderlog.com/place/details/32285/sydney-fish-market",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.2,
+          "n": 2797,
+          "url": "https://www.tripadvisor.com/Attraction_Review-g255060-d257405-Reviews-Sydney_Fish_Market-Sydney_New_South_Wales.html"
+        }
+      ],
+      "note": "新旧址评价未分开，不能单凭这个分数判断新馆。"
+    },
+    "blue": {
+      "scope": "回声角三姐妹峰观景台",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 12504,
+          "url": "https://wanderlog.com/place/details/376940",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 1717,
+          "url": "https://www.tripadvisor.com/Attraction_Review-g261618-d4886987-Reviews-Echo_Point_Lookout_Three_Sisters-Katoomba_Blue_Mountains_New_South_Wales.html"
+        }
+      ]
+    },
+    "beechworth": {
+      "scope": "比奇沃思历史法院",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.6,
+          "n": 263,
+          "url": "https://wanderlog.com/place/details/289983",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 324,
+          "url": "https://www.tripadvisor.com/Attraction_Review-g552137-d265849-Reviews-Beechworth_Historic_Courthouse-Beechworth_Victoria.html"
+        }
+      ],
+      "note": "取历史街区中的旧法院，镇上的餐饮和其他场馆未计入。"
+    },
+    "albury": {
+      "scope": "奥尔伯里 Noreuil 河滨公园",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 628,
+          "url": "https://wanderlog.com/place/details/560069",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.6,
+          "n": 202,
+          "url": "https://www.tripadvisor.com/Attraction_Review-g255314-d3821130-Reviews-Noreuil_Park-Albury_New_South_Wales.html"
+        }
+      ]
+    },
+    "canberra": {
+      "scope": "澳大利亚国会大厦",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.5,
+          "n": 2103,
+          "url": "https://wanderlog.com/place/details/17619",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 3943,
+          "url": "https://www.tripadvisor.com/Attraction_Review-g255057-d257668-Reviews-or10-Parliament_of_Australia-Canberra_Australian_Capital_Territory.html"
+        }
+      ]
+    },
+    "lorne": {
+      "scope": "洛恩海滩",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 3915,
+          "url": "https://wanderlog.com/place/details/313807",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.6,
+          "n": 474,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g261659-d7728986-Reviews-Lorne_Beach-Lorne_Victoria.html"
+        }
+      ]
+    },
+    "apollo": {
+      "scope": "阿波罗湾海滩",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 188,
+          "url": "https://wanderlog.com/place/details/783402",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 6,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g261654-d23549780-Reviews-Apollo_Bay_Beach-Apollo_Bay_Victoria.html"
+        }
+      ]
+    },
+    "apostles": {
+      "scope": "十二门徒",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 19655,
+          "url": "https://wanderlog.com/place/details/32180/twelve-apostles",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.7,
+          "n": 2328,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g1579866-d258570-Reviews-The_Twelve_Apostles-Princetown_Victoria.html"
+        }
+      ]
+    },
+    "cairns": {
+      "scope": "凯恩斯大堡礁",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Trip.com",
+          "rating": 4.6,
+          "n": 949,
+          "url": "https://www.trip.com/travel-guide/attraction/cairns/great-barrier-reef-81297?curr=USD&locale=en-US&poiType=3&rankingId=100000027330"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.6,
+          "n": 176,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g255069-d16726681-Reviews-Great_Barrier_Reef-Cairns_Cairns_Region_Queensland.html"
+        }
+      ],
+      "note": "评价对象是大堡礁，具体出海运营商和行程会影响体验。"
+    },
+    "kakadu": {
+      "scope": "黄水湿地游船",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 755,
+          "url": "https://wanderlog.com/place/details/844931/yellow-water-cruises",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.7,
+          "n": 1714,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g256202-d2225557-Reviews-Yellow_Water_Cruises-Kakadu_National_Park_Top_End_Northern_Territory.html"
+        }
+      ],
+      "note": "对应 Yellow Water Cruises 游船，无法代表卡卡杜全园。"
+    },
+    "uluru": {
+      "scope": "乌鲁鲁",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.6,
+          "n": 3828,
+          "url": "https://wanderlog.com/place/details/19430/uluru",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.7,
+          "n": 4581,
+          "url": "https://www.tripadvisor.com/Attraction_Review-g256205-d256763-Reviews-Uluru-Uluru_Kata_Tjuta_National_Park_Red_Centre_Northern_Territory.html"
+        }
+      ]
+    },
+    "perth": {
+      "scope": "罗特尼斯岛",
+      "proxy": false,
+      "scores": [
+        {
+          "site": "携程",
+          "rating": 4.6,
+          "n": 196,
+          "url": "https://you.ctrip.com/sight/rottnestisland16918/25729.html"
+        }
+      ]
+    },
+    "adelaide": {
+      "scope": "巴罗萨谷",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 433,
+          "url": "https://wanderlog.com/place/details/92104/barossa-valley",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Trip.com",
+          "rating": 4.1,
+          "n": 43,
+          "url": "https://www.trip.com/travel-guide/attraction/flaxman-valley/barossa-98491?poiType=3&scene=gsDestination"
+        }
+      ]
+    },
+    "gold": {
+      "scope": "冲浪者天堂海滩",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.7,
+          "n": 1778,
+          "url": "https://wanderlog.com/place/details/17656/surfers-paradise-beach",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.5,
+          "n": 5997,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g255072-d524199-Reviews-Surfers_Paradise_Beach-Surfers_Paradise_Gold_Coast_Queensland.html"
+        }
+      ]
+    },
+    "tas": {
+      "scope": "酒杯湾观景台",
+      "proxy": true,
+      "scores": [
+        {
+          "site": "Google",
+          "rating": 4.8,
+          "n": 2076,
+          "url": "https://wanderlog.com/place/details/280796",
+          "via": "Wanderlog"
+        },
+        {
+          "site": "Tripadvisor",
+          "rating": 4.7,
+          "n": 2270,
+          "url": "https://www.tripadvisor.com.au/Attraction_Review-g504300-d2509568-Reviews-Wineglass_Bay_Lookout-Coles_Bay_Freycinet_Glamorgan_Spring_Bay_Tasmania.html"
+        }
+      ]
+    }
+  }
+}
